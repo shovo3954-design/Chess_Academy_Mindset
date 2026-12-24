@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: chess-academy
+    runtime: python
+    plan: free
+    region: singapore
+    buildCommand: pip install -r requirements.txt && flask --app backend.app db upgrade && flask --app backend.app seed-content
+    startCommand: gunicorn "backend.app:create_app()" --workers 1 --threads 4 --timeout 60 --bind 0.0.0.0:$PORT
+    healthCheckPath: /healthz
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: SECRET_KEY
+        generateValue: true
+      - key: DATABASE_URL   # paste the Neon connection string in the Render dashboard
+        sync: false
+      - key: LICHESS_TOKEN  # optional
+        sync: false

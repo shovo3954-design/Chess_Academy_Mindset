@@ -1,0 +1,1515 @@
+[
+ {
+  "id": "italian-game",
+  "title": "Italian Game: Giuoco Piano and Pianissimo",
+  "level": "intermediate",
+  "category": "Italian Game",
+  "summary": "The main road after 3...Bc5: the slow d3 plan and the sharp d4 centre.",
+  "ideas": [
+   "Choose your centre: d3 keeps tension and manoeuvres, d4 opens the game at once.",
+   "c3 has two jobs: it prepares d4 and gives the c4 bishop a retreat on c2 or b3.",
+   "Position to remember: pawns c3, d3, e4 with a knight on f1 heading to g3 or e3.",
+   "In the d4 lines, a knight on d5 blockading an isolated d4 pawn is Black's main asset."
+  ],
+  "plans": {
+   "white": [
+    "Castle, play Re1, then Nbd2-f1-g3.",
+    "Take space with a4 and b4 when Black's bishop sits on a7.",
+    "Break with d4 only once your pieces are ready."
+   ],
+   "black": [
+    "Put the bishop safe on a7 before White gains time on it.",
+    "Meet slow play with ...d6, ...h6 and ...Be6.",
+    "If White is slow, break with ...d5."
+   ]
+  },
+  "mistakes": [
+   "Playing d4 without checking that e4 stays defended.",
+   "Taking the c3 knight in the Greco line and grabbing everything: the queen and bishop attack f7.",
+   "Castling and then allowing Bg5 with a knight ready to jump to d5."
+  ],
+  "tactics": [
+   "Qb3 hitting f7 and b2/b4",
+   "The d5 wedge in the Møller Attack",
+   "Rooks on the open e-file against an uncastled king"
+  ],
+  "lines": [
+   {
+    "name": "1. Pianissimo: the main plan",
+    "moves": [
+     [
+      "e4",
+      "Takes the centre and opens the queen and bishop."
+     ],
+     [
+      "e5",
+      "Claims an equal share of the centre."
+     ],
+     [
+      "Nf3",
+      "Develops and attacks e5."
+     ],
+     [
+      "Nc6",
+      "Defends e5 while developing."
+     ],
+     [
+      "Bc4",
+      "The Italian bishop aims at f7, the square only Black's king defends."
+     ],
+     [
+      "Bc5",
+      "Black develops the bishop actively, eyeing f2."
+     ],
+     [
+      "c3",
+      "Prepares d4."
+     ],
+     [
+      "Nf6",
+      "Attacks e4."
+     ],
+     [
+      "d3",
+      "The quiet Pianissimo: defend e4 first, expand later."
+     ],
+     "d6",
+     "O-O",
+     "O-O",
+     [
+      "Re1",
+      "Supports e4 and frees f1 for the knight."
+     ],
+     [
+      "a6",
+      "Makes a home for the bishop on a7."
+     ],
+     "Bb3",
+     "Ba7",
+     [
+      "h3",
+      "Stops ...Bg4."
+     ],
+     "h6",
+     [
+      "Nbd2",
+      "The knight starts its journey to f1 and g3."
+     ],
+     "Be6",
+     "Nf1",
+     "Re8",
+     [
+      "Ng3",
+      "From g3 the knight watches f5."
+     ]
+    ]
+   },
+   {
+    "name": "2. Pianissimo: queenside space with a4",
+    "moves": [
+     [
+      "e4",
+      "Takes the centre and opens the queen and bishop."
+     ],
+     [
+      "e5",
+      "Claims an equal share of the centre."
+     ],
+     [
+      "Nf3",
+      "Develops and attacks e5."
+     ],
+     [
+      "Nc6",
+      "Defends e5 while developing."
+     ],
+     [
+      "Bc4",
+      "The Italian bishop aims at f7, the square only Black's king defends."
+     ],
+     "Bc5",
+     "c3",
+     "Nf6",
+     "d3",
+     "a6",
+     [
+      "a4",
+      "Stops ...b5 and gains space."
+     ],
+     "d6",
+     "O-O",
+     "Ba7",
+     "Re1",
+     "O-O",
+     "h3",
+     "h6",
+     "Nbd2",
+     "Re8"
+    ]
+   },
+   {
+    "name": "3. Black breaks with ...d5",
+    "moves": [
+     [
+      "e4",
+      "Takes the centre and opens the queen and bishop."
+     ],
+     [
+      "e5",
+      "Claims an equal share of the centre."
+     ],
+     [
+      "Nf3",
+      "Develops and attacks e5."
+     ],
+     [
+      "Nc6",
+      "Defends e5 while developing."
+     ],
+     [
+      "Bc4",
+      "The Italian bishop aims at f7, the square only Black's king defends."
+     ],
+     "Bc5",
+     "c3",
+     "Nf6",
+     "d3",
+     "O-O",
+     "O-O",
+     [
+      "d5",
+      "The freeing break. It is sharp because e5 loses a defender."
+     ],
+     "exd5",
+     "Nxd5",
+     [
+      "Re1",
+      "Immediately pressures e5."
+     ],
+     "Bg4",
+     "Nbd2",
+     "Nb6",
+     "Bb3",
+     "Kh8",
+     "h3",
+     "Bh5"
+    ]
+   },
+   {
+    "name": "4. Classical centre with 5.d4",
+    "moves": [
+     [
+      "e4",
+      "Takes the centre and opens the queen and bishop."
+     ],
+     [
+      "e5",
+      "Claims an equal share of the centre."
+     ],
+     [
+      "Nf3",
+      "Develops and attacks e5."
+     ],
+     [
+      "Nc6",
+      "Defends e5 while developing."
+     ],
+     [
+      "Bc4",
+      "The Italian bishop aims at f7, the square only Black's king defends."
+     ],
+     "Bc5",
+     "c3",
+     "Nf6",
+     [
+      "d4",
+      "Opens the centre with tempo on the bishop."
+     ],
+     "exd4",
+     "cxd4",
+     [
+      "Bb4+",
+      "Essential: a retreat to b6 would let White's centre roll with d5 and e5."
+     ],
+     "Bd2",
+     "Bxd2+",
+     "Nbxd2",
+     [
+      "d5",
+      "The key counterblow. Without it White's centre dominates."
+     ],
+     "exd5",
+     "Nxd5",
+     [
+      "Qb3",
+      "Hits d5 and b7."
+     ],
+     [
+      "Nce7",
+      "Reinforces the d5 blockade."
+     ],
+     "O-O",
+     "O-O",
+     "Rfe1",
+     "c6"
+    ]
+   },
+   {
+    "name": "5. Møller Attack: the d5 wedge",
+    "moves": [
+     [
+      "e4",
+      "Takes the centre and opens the queen and bishop."
+     ],
+     [
+      "e5",
+      "Claims an equal share of the centre."
+     ],
+     [
+      "Nf3",
+      "Develops and attacks e5."
+     ],
+     [
+      "Nc6",
+      "Defends e5 while developing."
+     ],
+     [
+      "Bc4",
+      "The Italian bishop aims at f7, the square only Black's king defends."
+     ],
+     "Bc5",
+     "c3",
+     "Nf6",
+     "d4",
+     "exd4",
+     "cxd4",
+     "Bb4+",
+     [
+      "Nc3",
+      "A pawn sacrifice for fast development."
+     ],
+     "Nxe4",
+     "O-O",
+     [
+      "Bxc3",
+      "The right capture: take on c3 with the bishop."
+     ],
+     [
+      "d5",
+      "The Møller point: drive the knight away before recapturing."
+     ],
+     "Bf6",
+     "Re1",
+     "Ne7",
+     "Rxe4",
+     "d6",
+     "Bg5",
+     "Bxg5",
+     "Nxg5",
+     [
+      "O-O",
+      "Castle at once. Black is fine if careful."
+     ]
+    ]
+   },
+   {
+    "name": "6. Greco trap: the greedy bishop",
+    "moves": [
+     [
+      "e4",
+      "Takes the centre and opens the queen and bishop."
+     ],
+     [
+      "e5",
+      "Claims an equal share of the centre."
+     ],
+     [
+      "Nf3",
+      "Develops and attacks e5."
+     ],
+     [
+      "Nc6",
+      "Defends e5 while developing."
+     ],
+     [
+      "Bc4",
+      "The Italian bishop aims at f7, the square only Black's king defends."
+     ],
+     "Bc5",
+     "c3",
+     "Nf6",
+     "d4",
+     "exd4",
+     "cxd4",
+     "Bb4+",
+     "Nc3",
+     "Nxe4",
+     "O-O",
+     [
+      "Nxc3",
+      "Risky: the bishop should have taken instead."
+     ],
+     "bxc3",
+     [
+      "Bxc3",
+      "The decisive mistake. ...d5 was necessary."
+     ],
+     [
+      "Qb3",
+      "The classic attack on f7 and c3. Engines prefer 10.Ba3, stopping Black castling."
+     ],
+     [
+      "Bxa1",
+      "Too greedy. ...d5 was still the way to fight."
+     ],
+     "Bxf7+",
+     "Kf8",
+     [
+      "Bg5",
+      "White's attack is worth far more than the rook."
+     ],
+     "Ne7",
+     [
+      "Ne5",
+      "Threatens mate on f7."
+     ]
+    ]
+   }
+  ],
+  "history": "Studied by Italian masters such as Greco in the 17th century, and a main line at top level today."
+ },
+ {
+  "id": "italian-two-knights",
+  "title": "Italian: Two Knights and Fried Liver",
+  "level": "intermediate",
+  "category": "Italian Game",
+  "summary": "3...Nf6 invites 4.Ng5. Learn the correct defence and the famous sacrifice.",
+  "ideas": [
+   "4.Ng5 attacks f7 twice. Black's answer is 4...d5.",
+   "5...Na5 is the sound reply: Black gives a pawn for time and space.",
+   "5...Nxd5 allows the Fried Liver (6.Nxf7) or the even more testing 6.d4.",
+   "4.d3 is the calm choice and leads to Pianissimo plans."
+  ],
+  "plans": {
+   "white": [
+    "After 5...Na5 keep the extra pawn and develop before moving pieces twice.",
+    "In the Fried Liver, pile up on d5 with Qf3, Nc3 and O-O."
+   ],
+   "black": [
+    "After 5...Na5 chase the minor pieces with ...h6 and ...e4.",
+    "If you must defend the Fried Liver, keep d5 guarded and walk the king to safety."
+   ]
+  },
+  "mistakes": [
+   "Playing 5...Nxd5 without knowing the sacrifice.",
+   "As White, attacking with two pieces and leaving the rest at home."
+  ],
+  "tactics": [
+   "The knight sacrifice on f7",
+   "Qf3+ forking king and d5",
+   "Checks on the e-file after ...Ke6"
+  ],
+  "lines": [
+   {
+    "name": "1. Quiet 4.d3",
+    "moves": [
+     [
+      "e4",
+      "Takes the centre and opens the queen and bishop."
+     ],
+     [
+      "e5",
+      "Claims an equal share of the centre."
+     ],
+     [
+      "Nf3",
+      "Develops and attacks e5."
+     ],
+     [
+      "Nc6",
+      "Defends e5 while developing."
+     ],
+     [
+      "Bc4",
+      "The Italian bishop aims at f7, the square only Black's king defends."
+     ],
+     [
+      "Nf6",
+      "The Two Knights: Black counterattacks e4."
+     ],
+     [
+      "d3",
+      "Calm and sound."
+     ],
+     "Be7",
+     "O-O",
+     "O-O",
+     "Re1",
+     "d6",
+     "a4",
+     "Na5",
+     "Ba2",
+     "c5",
+     "c3",
+     "Nc6"
+    ]
+   },
+   {
+    "name": "2. Main line: 5...Na5",
+    "moves": [
+     [
+      "e4",
+      "Takes the centre and opens the queen and bishop."
+     ],
+     [
+      "e5",
+      "Claims an equal share of the centre."
+     ],
+     [
+      "Nf3",
+      "Develops and attacks e5."
+     ],
+     [
+      "Nc6",
+      "Defends e5 while developing."
+     ],
+     [
+      "Bc4",
+      "The Italian bishop aims at f7, the square only Black's king defends."
+     ],
+     "Nf6",
+     [
+      "Ng5",
+      "Attacks f7 with two pieces."
+     ],
+     [
+      "d5",
+      "The only good way to block the bishop."
+     ],
+     "exd5",
+     [
+      "Na5",
+      "Best: gains time on the bishop instead of recapturing."
+     ],
+     "Bb5+",
+     "c6",
+     "dxc6",
+     "bxc6",
+     "Be2",
+     "h6",
+     "Nf3",
+     [
+      "e4",
+      "Black's activity compensates for the pawn."
+     ],
+     "Ne5",
+     "Bd6",
+     "d4",
+     "exd3",
+     "Nxd3",
+     "Qc7"
+    ]
+   },
+   {
+    "name": "3. 6.d3 against 5...Na5",
+    "moves": [
+     [
+      "e4",
+      "Takes the centre and opens the queen and bishop."
+     ],
+     [
+      "e5",
+      "Claims an equal share of the centre."
+     ],
+     [
+      "Nf3",
+      "Develops and attacks e5."
+     ],
+     [
+      "Nc6",
+      "Defends e5 while developing."
+     ],
+     [
+      "Bc4",
+      "The Italian bishop aims at f7, the square only Black's king defends."
+     ],
+     "Nf6",
+     "Ng5",
+     "d5",
+     "exd5",
+     "Na5",
+     [
+      "d3",
+      "White returns the focus to development."
+     ],
+     "h6",
+     "Nf3",
+     "e4",
+     "Qe2",
+     "Nxc4",
+     "dxc4",
+     "Bc5",
+     "Nfd2",
+     "O-O",
+     "Nb3",
+     "Bg4"
+    ]
+   },
+   {
+    "name": "4. Fried Liver Attack",
+    "moves": [
+     [
+      "e4",
+      "Takes the centre and opens the queen and bishop."
+     ],
+     [
+      "e5",
+      "Claims an equal share of the centre."
+     ],
+     [
+      "Nf3",
+      "Develops and attacks e5."
+     ],
+     [
+      "Nc6",
+      "Defends e5 while developing."
+     ],
+     [
+      "Bc4",
+      "The Italian bishop aims at f7, the square only Black's king defends."
+     ],
+     "Nf6",
+     "Ng5",
+     "d5",
+     "exd5",
+     [
+      "Nxd5",
+      "Playable only with precise defence."
+     ],
+     [
+      "Nxf7",
+      "The Fried Liver: drags the king into the open."
+     ],
+     "Kxf7",
+     [
+      "Qf3+",
+      "Forks the king and the d5 knight."
+     ],
+     [
+      "Ke6",
+      "Forced, to keep the knight."
+     ],
+     [
+      "Nc3",
+      "A third attacker on d5."
+     ],
+     "Nb4",
+     [
+      "Bb3",
+      "Keeps the bishop on the a2-g8 diagonal."
+     ],
+     "c6",
+     "a3",
+     "Na6",
+     [
+      "d4",
+      "White's centre joins the attack."
+     ]
+    ]
+   },
+   {
+    "name": "5. The testing 6.d4",
+    "moves": [
+     [
+      "e4",
+      "Takes the centre and opens the queen and bishop."
+     ],
+     [
+      "e5",
+      "Claims an equal share of the centre."
+     ],
+     [
+      "Nf3",
+      "Develops and attacks e5."
+     ],
+     [
+      "Nc6",
+      "Defends e5 while developing."
+     ],
+     [
+      "Bc4",
+      "The Italian bishop aims at f7, the square only Black's king defends."
+     ],
+     "Nf6",
+     "Ng5",
+     "d5",
+     "exd5",
+     "Nxd5",
+     [
+      "d4",
+      "Opens lines before sacrificing. Stronger than 6.Nxf7."
+     ],
+     [
+      "exd4",
+      "A common mistake. ...Be7 or ...Nxd4 is better."
+     ],
+     "O-O",
+     "Be7",
+     "Nxf7",
+     "Kxf7",
+     "Qf3+",
+     [
+      "Ke6",
+      "Holding the knight loses. ...Bf6 was needed."
+     ],
+     [
+      "Nc3",
+      "The attack is winning."
+     ]
+    ]
+   },
+   {
+    "name": "6. Fritz Variation: 5...Nd4",
+    "moves": [
+     [
+      "e4",
+      "Takes the centre and opens the queen and bishop."
+     ],
+     [
+      "e5",
+      "Claims an equal share of the centre."
+     ],
+     [
+      "Nf3",
+      "Develops and attacks e5."
+     ],
+     [
+      "Nc6",
+      "Defends e5 while developing."
+     ],
+     [
+      "Bc4",
+      "The Italian bishop aims at f7, the square only Black's king defends."
+     ],
+     "Nf6",
+     "Ng5",
+     "d5",
+     "exd5",
+     [
+      "Nd4",
+      "A tricky alternative."
+     ],
+     "c3",
+     "b5",
+     "Bf1",
+     "Nxd5",
+     [
+      "Ne4",
+      "White avoids complications and keeps the pawn."
+     ],
+     "Ne6",
+     "Bxb5+",
+     "Bd7"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "italian-gambits",
+  "title": "Italian: Evans Gambit and Italian Gambit",
+  "level": "intermediate",
+  "category": "Italian Game",
+  "summary": "Give a pawn for tempo, open lines and attack f7.",
+  "ideas": [
+   "The Evans pawn on b4 lures the bishop away so that c3 and d4 come with tempo.",
+   "Black does well by returning material and finishing development.",
+   "Position to remember: bishop on c4, queen on b3, pressure on f7.",
+   "The Italian Gambit (4.d4) opens the centre before c3."
+  ],
+  "plans": {
+   "white": [
+    "Play c3, d4 and O-O quickly.",
+    "Use Qb3 and Ba3 against the uncastled king."
+   ],
+   "black": [
+    "Retreat to a5 or e7, castle, and return a pawn to free your game.",
+    "Lasker's ...d6 and ...Bb6 is a calm, reliable setup."
+   ]
+  },
+  "mistakes": [
+   "Clinging to every pawn while the king stays in the centre.",
+   "As White, playing the gambit slowly."
+  ],
+  "tactics": [
+   "Qb3 battery against f7",
+   "Re1+ on the open e-file",
+   "Mate threats after Ne5"
+  ],
+  "lines": [
+   {
+    "name": "1. Evans Gambit: 5...Ba5",
+    "moves": [
+     [
+      "e4",
+      "Takes the centre and opens the queen and bishop."
+     ],
+     [
+      "e5",
+      "Claims an equal share of the centre."
+     ],
+     [
+      "Nf3",
+      "Develops and attacks e5."
+     ],
+     [
+      "Nc6",
+      "Defends e5 while developing."
+     ],
+     [
+      "Bc4",
+      "The Italian bishop aims at f7, the square only Black's king defends."
+     ],
+     "Bc5",
+     [
+      "b4",
+      "The Evans Gambit: a pawn for two tempi."
+     ],
+     "Bxb4",
+     "c3",
+     "Ba5",
+     "d4",
+     "exd4",
+     "O-O",
+     "Nge7",
+     "cxd4",
+     [
+      "d5",
+      "Returns material to break White's initiative."
+     ],
+     "exd5",
+     "Nxd5",
+     "Ba3",
+     "Be6"
+    ]
+   },
+   {
+    "name": "2. Evans: Lasker's defence",
+    "moves": [
+     [
+      "e4",
+      "Takes the centre and opens the queen and bishop."
+     ],
+     [
+      "e5",
+      "Claims an equal share of the centre."
+     ],
+     [
+      "Nf3",
+      "Develops and attacks e5."
+     ],
+     [
+      "Nc6",
+      "Defends e5 while developing."
+     ],
+     [
+      "Bc4",
+      "The Italian bishop aims at f7, the square only Black's king defends."
+     ],
+     "Bc5",
+     "b4",
+     "Bxb4",
+     "c3",
+     "Ba5",
+     "d4",
+     [
+      "d6",
+      "Holds e5."
+     ],
+     "O-O",
+     [
+      "Bb6",
+      "Lasker's idea: give the pawn back for a safe game."
+     ],
+     "dxe5",
+     "dxe5",
+     "Qxd8+",
+     "Nxd8",
+     "Nxe5",
+     "Be6"
+    ]
+   },
+   {
+    "name": "3. Evans: 5...Be7",
+    "moves": [
+     [
+      "e4",
+      "Takes the centre and opens the queen and bishop."
+     ],
+     [
+      "e5",
+      "Claims an equal share of the centre."
+     ],
+     [
+      "Nf3",
+      "Develops and attacks e5."
+     ],
+     [
+      "Nc6",
+      "Defends e5 while developing."
+     ],
+     [
+      "Bc4",
+      "The Italian bishop aims at f7, the square only Black's king defends."
+     ],
+     "Bc5",
+     "b4",
+     "Bxb4",
+     "c3",
+     "Be7",
+     "d4",
+     [
+      "Na5",
+      "Hits the bishop and trades off White's attacker."
+     ],
+     "Be2",
+     "exd4",
+     "Qxd4",
+     "d6"
+    ]
+   },
+   {
+    "name": "4. Evans declined",
+    "moves": [
+     [
+      "e4",
+      "Takes the centre and opens the queen and bishop."
+     ],
+     [
+      "e5",
+      "Claims an equal share of the centre."
+     ],
+     [
+      "Nf3",
+      "Develops and attacks e5."
+     ],
+     [
+      "Nc6",
+      "Defends e5 while developing."
+     ],
+     [
+      "Bc4",
+      "The Italian bishop aims at f7, the square only Black's king defends."
+     ],
+     "Bc5",
+     "b4",
+     [
+      "Bb6",
+      "Sensible: declines the pawn."
+     ],
+     "a4",
+     "a6",
+     "Nc3",
+     "Nf6",
+     "Nd5",
+     "Nxd5",
+     "exd5",
+     "Nd4"
+    ]
+   },
+   {
+    "name": "5. Italian Gambit: 4.d4",
+    "moves": [
+     [
+      "e4",
+      "Takes the centre and opens the queen and bishop."
+     ],
+     [
+      "e5",
+      "Claims an equal share of the centre."
+     ],
+     [
+      "Nf3",
+      "Develops and attacks e5."
+     ],
+     [
+      "Nc6",
+      "Defends e5 while developing."
+     ],
+     [
+      "Bc4",
+      "The Italian bishop aims at f7, the square only Black's king defends."
+     ],
+     "Bc5",
+     [
+      "d4",
+      "Strikes at once."
+     ],
+     [
+      "Bxd4",
+      "Removing the pawn with the bishop is simplest."
+     ],
+     "Nxd4",
+     "Nxd4",
+     "Be3",
+     "Ne6"
+    ]
+   },
+   {
+    "name": "6. Max Lange Attack",
+    "moves": [
+     [
+      "e4",
+      "Takes the centre and opens the queen and bishop."
+     ],
+     [
+      "e5",
+      "Claims an equal share of the centre."
+     ],
+     [
+      "Nf3",
+      "Develops and attacks e5."
+     ],
+     [
+      "Nc6",
+      "Defends e5 while developing."
+     ],
+     [
+      "Bc4",
+      "The Italian bishop aims at f7, the square only Black's king defends."
+     ],
+     "Bc5",
+     "d4",
+     "exd4",
+     "O-O",
+     "Nf6",
+     [
+      "e5",
+      "Kicks the knight."
+     ],
+     [
+      "d5",
+      "Counterattack in the centre."
+     ],
+     "exf6",
+     "dxc4",
+     "Re1+",
+     "Be6",
+     "Ng5",
+     "Qd5",
+     [
+      "Nc3",
+      "Uses the pin on the d4 pawn."
+     ],
+     "Qf5",
+     "Nce4",
+     "O-O-O"
+    ]
+   }
+  ],
+  "history": "The Evans Gambit is named after Captain W. D. Evans, who played it in the 1820s."
+ },
+ {
+  "id": "italian-traxler",
+  "title": "Italian: Traxler Counterattack",
+  "level": "advanced",
+  "category": "Italian Game",
+  "summary": "4...Bc5 ignores the threat on f7 and attacks f2 instead.",
+  "ideas": [
+   "Black answers one attack on f7 with a bigger one on f2.",
+   "5.Bxf7+ is White's safest and most reliable reply.",
+   "5.Nxf7 Bxf2+ is wild: the king is usually safest if White does not grab more.",
+   "At 1500, remember the safe line first."
+  ],
+  "plans": {
+   "white": [
+    "Choose 5.Bxf7+, retreat the bishop and castle or play d3.",
+    "Do not chase material with the king exposed."
+   ],
+   "black": [
+    "Bring the queen and knights to the exposed king quickly.",
+    "Use ...Rf8 and the open f-file."
+   ]
+  },
+  "mistakes": [
+   "Taking the bishop on f2 and then walking forward without calculating.",
+   "As Black, playing the Traxler from memory without knowing 5.Bxf7+."
+  ],
+  "tactics": [
+   "Bishop sacrifice on f2",
+   "Queen checks from h4",
+   "Attacks down the f-file"
+  ],
+  "lines": [
+   {
+    "name": "1. The safe 5.Bxf7+",
+    "moves": [
+     [
+      "e4",
+      "Takes the centre and opens the queen and bishop."
+     ],
+     [
+      "e5",
+      "Claims an equal share of the centre."
+     ],
+     [
+      "Nf3",
+      "Develops and attacks e5."
+     ],
+     [
+      "Nc6",
+      "Defends e5 while developing."
+     ],
+     [
+      "Bc4",
+      "The Italian bishop aims at f7, the square only Black's king defends."
+     ],
+     "Nf6",
+     "Ng5",
+     [
+      "Bc5",
+      "The Traxler: Black ignores the threat. It is risky: ...d5 is objectively better."
+     ],
+     [
+      "Bxf7+",
+      "Wins a pawn and displaces the king with no risk."
+     ],
+     "Ke7",
+     [
+      "Bd5",
+      "Keeps the bishop active."
+     ],
+     "Rf8",
+     "O-O",
+     "d6",
+     "c3",
+     "Qe8"
+    ]
+   },
+   {
+    "name": "2. 5.Bxf7+ Ke7 6.Bb3",
+    "moves": [
+     [
+      "e4",
+      "Takes the centre and opens the queen and bishop."
+     ],
+     [
+      "e5",
+      "Claims an equal share of the centre."
+     ],
+     [
+      "Nf3",
+      "Develops and attacks e5."
+     ],
+     [
+      "Nc6",
+      "Defends e5 while developing."
+     ],
+     [
+      "Bc4",
+      "The Italian bishop aims at f7, the square only Black's king defends."
+     ],
+     "Nf6",
+     "Ng5",
+     "Bc5",
+     "Bxf7+",
+     "Ke7",
+     [
+      "Bb3",
+      "A simple retreat."
+     ],
+     "Rf8",
+     "O-O",
+     "d6",
+     "c3",
+     "h6",
+     "Nf3",
+     "Bg4"
+    ]
+   },
+   {
+    "name": "3. Accepting: 5.Nxf7 Bxf2+",
+    "moves": [
+     [
+      "e4",
+      "Takes the centre and opens the queen and bishop."
+     ],
+     [
+      "e5",
+      "Claims an equal share of the centre."
+     ],
+     [
+      "Nf3",
+      "Develops and attacks e5."
+     ],
+     [
+      "Nc6",
+      "Defends e5 while developing."
+     ],
+     [
+      "Bc4",
+      "The Italian bishop aims at f7, the square only Black's king defends."
+     ],
+     "Nf6",
+     "Ng5",
+     "Bc5",
+     [
+      "Nxf7",
+      "Greedy and double-edged."
+     ],
+     "Bxf2+",
+     [
+      "Kf1",
+      "Declining the bishop is the careful choice."
+     ],
+     "Qe7",
+     "Nxh8",
+     "d5",
+     "exd5",
+     "Nd4"
+    ]
+   },
+   {
+    "name": "4. Main attack: 6.Kxf2",
+    "moves": [
+     [
+      "e4",
+      "Takes the centre and opens the queen and bishop."
+     ],
+     [
+      "e5",
+      "Claims an equal share of the centre."
+     ],
+     [
+      "Nf3",
+      "Develops and attacks e5."
+     ],
+     [
+      "Nc6",
+      "Defends e5 while developing."
+     ],
+     [
+      "Bc4",
+      "The Italian bishop aims at f7, the square only Black's king defends."
+     ],
+     "Nf6",
+     "Ng5",
+     "Bc5",
+     "Nxf7",
+     "Bxf2+",
+     [
+      "Kxf2",
+      "The critical test, though Kf1 is stronger and simpler."
+     ],
+     "Nxe4+",
+     [
+      "Kg1",
+      "Ke3 runs into a fierce attack."
+     ],
+     "Qh4",
+     "g3",
+     "Nxg3",
+     [
+      "Nxh8",
+      "Grabbing the rook allows a forced draw by checks or worse."
+     ],
+     "d5"
+    ]
+   }
+  ],
+  "history": "Named after the Czech problemist Karel Traxler, who played it in 1890."
+ },
+ {
+  "id": "italian-sidelines",
+  "title": "Italian: Hungarian Defence and Traps",
+  "level": "beginner",
+  "category": "Italian Game",
+  "summary": "Black's other third moves, and the traps every Italian player should know.",
+  "ideas": [
+   "Against passive moves, take the centre with d4.",
+   "Against early tricks, simple development and checking every check and capture is enough.",
+   "Légal's Mate shows that a pinned knight can still move if the king attack is stronger."
+  ],
+  "plans": {
+   "white": [
+    "Play d4 when Black is passive.",
+    "Against 3...Nd4, do not grab e5."
+   ],
+   "black": [
+    "The Hungarian 3...Be7 is solid: castle and play ...d6.",
+    "Do not rely on tricks: good opponents decline them."
+   ]
+  },
+  "mistakes": [
+   "4.Nxe5 against 3...Nd4 loses to 4...Qg5.",
+   "Pinning with ...Bg4 too early, allowing Légal's Mate."
+  ],
+  "tactics": [
+   "Smothered-style mate with ...Nf3#",
+   "Légal's Mate",
+   "Qg5 double attack"
+  ],
+  "lines": [
+   {
+    "name": "1. Hungarian Defence",
+    "moves": [
+     [
+      "e4",
+      "Takes the centre and opens the queen and bishop."
+     ],
+     [
+      "e5",
+      "Claims an equal share of the centre."
+     ],
+     [
+      "Nf3",
+      "Develops and attacks e5."
+     ],
+     [
+      "Nc6",
+      "Defends e5 while developing."
+     ],
+     [
+      "Bc4",
+      "The Italian bishop aims at f7, the square only Black's king defends."
+     ],
+     [
+      "Be7",
+      "The Hungarian: solid and avoids Ng5."
+     ],
+     [
+      "d4",
+      "Take the centre."
+     ],
+     "d6",
+     "dxe5",
+     "dxe5",
+     "Qxd8+",
+     "Bxd8",
+     "Nc3",
+     "Nf6"
+    ]
+   },
+   {
+    "name": "2. Hungarian: keeping the queens",
+    "moves": [
+     [
+      "e4",
+      "Takes the centre and opens the queen and bishop."
+     ],
+     [
+      "e5",
+      "Claims an equal share of the centre."
+     ],
+     [
+      "Nf3",
+      "Develops and attacks e5."
+     ],
+     [
+      "Nc6",
+      "Defends e5 while developing."
+     ],
+     [
+      "Bc4",
+      "The Italian bishop aims at f7, the square only Black's king defends."
+     ],
+     "Be7",
+     "d4",
+     "exd4",
+     "Nxd4",
+     "d6",
+     "O-O",
+     "Nf6",
+     "Nc3",
+     "O-O"
+    ]
+   },
+   {
+    "name": "3. Blackburne Shilling: the trap",
+    "moves": [
+     [
+      "e4",
+      "Takes the centre and opens the queen and bishop."
+     ],
+     [
+      "e5",
+      "Claims an equal share of the centre."
+     ],
+     [
+      "Nf3",
+      "Develops and attacks e5."
+     ],
+     [
+      "Nc6",
+      "Defends e5 while developing."
+     ],
+     [
+      "Bc4",
+      "The Italian bishop aims at f7, the square only Black's king defends."
+     ],
+     [
+      "Nd4",
+      "Offers e5 as bait. Objectively a poor move."
+     ],
+     [
+      "Nxe5",
+      "Falls for it."
+     ],
+     [
+      "Qg5",
+      "Attacks the knight and g2 at once."
+     ],
+     [
+      "Nxf7",
+      "Still going wrong: Bxf7+ limited the damage."
+     ],
+     "Qxg2",
+     "Rf1",
+     "Qxe4+",
+     [
+      "Be2",
+      "Allows mate at once."
+     ],
+     [
+      "Nf3#",
+      "Mate: the bishop is pinned to the king."
+     ]
+    ]
+   },
+   {
+    "name": "4. Blackburne Shilling: the answer",
+    "moves": [
+     [
+      "e4",
+      "Takes the centre and opens the queen and bishop."
+     ],
+     [
+      "e5",
+      "Claims an equal share of the centre."
+     ],
+     [
+      "Nf3",
+      "Develops and attacks e5."
+     ],
+     [
+      "Nc6",
+      "Defends e5 while developing."
+     ],
+     [
+      "Bc4",
+      "The Italian bishop aims at f7, the square only Black's king defends."
+     ],
+     "Nd4",
+     [
+      "Nxd4",
+      "Simple and good."
+     ],
+     "exd4",
+     "O-O",
+     "Nf6",
+     "d3",
+     "d5",
+     "exd5",
+     "Nxd5",
+     "Re1+",
+     [
+      "Be7",
+      "Block with the bishop and castle next. ...Be6 would lose material."
+     ]
+    ]
+   },
+   {
+    "name": "5. Légal's Mate",
+    "moves": [
+     [
+      "e4",
+      "Takes the centre and opens the queen and bishop."
+     ],
+     [
+      "e5",
+      "Claims an equal share of the centre."
+     ],
+     [
+      "Nf3",
+      "Develops and attacks e5."
+     ],
+     [
+      "Nc6",
+      "Defends e5 while developing."
+     ],
+     [
+      "Bc4",
+      "The Italian bishop aims at f7, the square only Black's king defends."
+     ],
+     "d6",
+     "Nc3",
+     "Bg4",
+     [
+      "h3",
+      "Asks the bishop."
+     ],
+     [
+      "Bh5",
+      "Keeping the pin is the error. ...Bxf3 was right."
+     ],
+     [
+      "Nxe5",
+      "The knight leaves the pin with a bigger threat."
+     ],
+     [
+      "Bxd1",
+      "Takes the queen and walks into mate. ...dxe5 was necessary."
+     ],
+     "Bxf7+",
+     "Ke7",
+     [
+      "Nd5#",
+      "Three minor pieces give mate."
+     ]
+    ]
+   },
+   {
+    "name": "6. Rousseau Gambit: 3...f5",
+    "moves": [
+     [
+      "e4",
+      "Takes the centre and opens the queen and bishop."
+     ],
+     [
+      "e5",
+      "Claims an equal share of the centre."
+     ],
+     [
+      "Nf3",
+      "Develops and attacks e5."
+     ],
+     [
+      "Nc6",
+      "Defends e5 while developing."
+     ],
+     [
+      "Bc4",
+      "The Italian bishop aims at f7, the square only Black's king defends."
+     ],
+     [
+      "f5",
+      "An aggressive but loosening move."
+     ],
+     [
+      "d3",
+      "Calm development exposes the weakened king."
+     ],
+     "Nf6",
+     "O-O",
+     "d6",
+     "Ng5",
+     "d5",
+     "exd5",
+     [
+      "Na5",
+      "Avoid ...Nxd5, which runs into a sacrifice on f7."
+     ]
+    ]
+   }
+  ]
+ }
+]

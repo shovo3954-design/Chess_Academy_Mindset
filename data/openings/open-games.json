@@ -1,0 +1,8102 @@
+[
+ {
+  "id": "ruy-lopez",
+  "title": "Ruy Lopez",
+  "level": "intermediate",
+  "category": "Open Games",
+  "summary": "Long-term pressure on the knight that defends e5.",
+  "history": "Named after the 16th-century Spanish priest Ruy López de Segura.",
+  "ideas": [
+   "Bb5 pressures the defender of e5 rather than winning it at once.",
+   "Build the centre slowly with c3 and d4.",
+   "Keep the light-squared bishop on the a2-g8 diagonal."
+  ],
+  "plans": {
+   "white": [
+    "c3, h3, d4 and the knight tour d2-f1-g3.",
+    "Kingside pressure in closed positions."
+   ],
+   "black": [
+    "...a6 and ...b5 to push the bishop back.",
+    "Queenside expansion with ...Na5 and ...c5."
+   ]
+  },
+  "mistakes": [
+   "Thinking 4.Bxc6 followed by 5.Nxe5 wins a pawn: ...Qd4 regains it.",
+   "Playing d4 without h3 and allowing an annoying ...Bg4 pin."
+  ],
+  "tactics": [
+   "The Noah's Ark trap, which catches the bishop on b3",
+   "Discovered attacks on the e-file"
+  ],
+  "lines": [
+   {
+    "name": "1. Closed Ruy Lopez (Mainline)",
+    "moves": [
+     [
+      "e4",
+      "Claims the centre."
+     ],
+     [
+      "e5",
+      "Black does the same."
+     ],
+     [
+      "Nf3",
+      "Attacks e5."
+     ],
+     [
+      "Nc6",
+      "Defends."
+     ],
+     [
+      "Bb5",
+      "The Ruy Lopez: pressure on e5's defender."
+     ],
+     [
+      "a6",
+      "Asks the bishop to decide."
+     ],
+     [
+      "Ba4",
+      "Keeps the pressure."
+     ],
+     [
+      "Nf6",
+      "Counter-attacks e4."
+     ],
+     [
+      "O-O",
+      "Allows ...Nxe4 because the e-file will open."
+     ],
+     [
+      "Be7",
+      "Blocks the e-file and prepares to castle."
+     ],
+     [
+      "Re1",
+      "Protects e4, threatening Bxc6."
+     ],
+     [
+      "b5",
+      "Removes the threat by chasing the bishop."
+     ],
+     [
+      "Bb3",
+      "The bishop now targets f7."
+     ],
+     [
+      "d6",
+      "Secures e5."
+     ],
+     [
+      "c3",
+      "Prepares d4 and saves the bishop from ...Na5."
+     ],
+     "O-O",
+     [
+      "h3",
+      "Stops ...Bg4 before playing d4."
+     ]
+    ]
+   },
+   {
+    "name": "2. Closed: Chigorin Variation",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "a6",
+     "Ba4",
+     "Nf6",
+     "O-O",
+     "Be7",
+     "Re1",
+     "b5",
+     "Bb3",
+     "d6",
+     "c3",
+     "O-O",
+     "h3",
+     [
+      "Na5",
+      "Chases the bishop and prepares ...c5."
+     ],
+     "Bc2",
+     [
+      "c5",
+      "Fights for queenside space."
+     ]
+    ]
+   },
+   {
+    "name": "3. Closed: Breyer Variation",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "a6",
+     "Ba4",
+     "Nf6",
+     "O-O",
+     "Be7",
+     "Re1",
+     "b5",
+     "Bb3",
+     "d6",
+     "c3",
+     "O-O",
+     "h3",
+     [
+      "Nb8",
+      "Reroutes the knight to d7."
+     ],
+     "d4",
+     "Nbd7"
+    ]
+   },
+   {
+    "name": "4. Closed: Zaitsev Variation",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "a6",
+     "Ba4",
+     "Nf6",
+     "O-O",
+     "Be7",
+     "Re1",
+     "b5",
+     "Bb3",
+     "d6",
+     "c3",
+     "O-O",
+     "h3",
+     [
+      "Bb7",
+      "Pressures e4 immediately."
+     ],
+     "d4",
+     "Re8"
+    ]
+   },
+   {
+    "name": "5. Closed: Flohr-Zaitsev (10.Nbd2)",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "a6",
+     "Ba4",
+     "Nf6",
+     "O-O",
+     "Be7",
+     "Re1",
+     "b5",
+     "Bb3",
+     "d6",
+     "c3",
+     "O-O",
+     "h3",
+     "Bb7",
+     "d4",
+     "Re8"
+    ]
+   },
+   {
+    "name": "6. Closed: Smyslov Variation",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "a6",
+     "Ba4",
+     "Nf6",
+     "O-O",
+     "Be7",
+     "Re1",
+     "b5",
+     "Bb3",
+     "d6",
+     "c3",
+     "O-O",
+     "h3",
+     [
+      "h6",
+      "Prophylaxis preventing Ng5/Bg5."
+     ],
+     "d4",
+     "Re8"
+    ]
+   },
+   {
+    "name": "7. Closed: Karpov Variation",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "a6",
+     "Ba4",
+     "Nf6",
+     "O-O",
+     "Be7",
+     "Re1",
+     "b5",
+     "Bb3",
+     "d6",
+     "c3",
+     "O-O",
+     "h3",
+     [
+      "Nd7",
+      "Solid knight retreat preparing ...Bf6."
+     ],
+     "d4",
+     "Bf6"
+    ]
+   },
+   {
+    "name": "8. Closed: Kholmov Variation",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "a6",
+     "Ba4",
+     "Nf6",
+     "O-O",
+     "Be7",
+     "Re1",
+     "b5",
+     "Bb3",
+     "d6",
+     "c3",
+     "O-O",
+     "h3",
+     [
+      "Be6",
+      "Challenges the light-squared bishop."
+     ],
+     "d4",
+     "Bxb3"
+    ]
+   },
+   {
+    "name": "9. Closed: Borisenko / ...a5",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "a6",
+     "Ba4",
+     "Nf6",
+     "O-O",
+     "Be7",
+     "Re1",
+     "b5",
+     "Bb3",
+     "d6",
+     "c3",
+     "O-O",
+     "h3",
+     [
+      "a5",
+      "Looks to expand on the queenside."
+     ],
+     "d4",
+     "a4"
+    ]
+   },
+   {
+    "name": "10. Closed: Chigorin (11...Qc7)",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "a6",
+     "Ba4",
+     "Nf6",
+     "O-O",
+     "Be7",
+     "Re1",
+     "b5",
+     "Bb3",
+     "d6",
+     "c3",
+     "O-O",
+     "h3",
+     "Na5",
+     "Bc2",
+     "c5"
+    ]
+   },
+   {
+    "name": "11. Closed: Anti-Marshall (8.a4)",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "a6",
+     "Ba4",
+     "Nf6",
+     "O-O",
+     "Be7",
+     "Re1",
+     "b5",
+     "Bb3",
+     "O-O",
+     [
+      "a4",
+      "Sidesteps the Marshall Attack."
+     ],
+     "Bb7",
+     "d3",
+     "d6"
+    ]
+   },
+   {
+    "name": "12. Closed: Anti-Marshall (8.h3)",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "a6",
+     "Ba4",
+     "Nf6",
+     "O-O",
+     "Be7",
+     "Re1",
+     "b5",
+     "Bb3",
+     "O-O",
+     [
+      "h3",
+      "Another way to avoid 8...d5."
+     ],
+     "Bb7",
+     "d3",
+     "d6"
+    ]
+   },
+   {
+    "name": "13. Closed: Anti-Marshall (8.d3)",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "a6",
+     "Ba4",
+     "Nf6",
+     "O-O",
+     "Be7",
+     "Re1",
+     "b5",
+     "Bb3",
+     "O-O",
+     [
+      "d3",
+      "Quiet Anti-Marshall system."
+     ],
+     "d6",
+     "c3",
+     "Na5"
+    ]
+   },
+   {
+    "name": "14. Marshall Attack (Mainline)",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "a6",
+     "Ba4",
+     "Nf6",
+     "O-O",
+     "Be7",
+     "Re1",
+     "b5",
+     "Bb3",
+     "O-O",
+     "c3",
+     [
+      "d5",
+      "Famous pawn sacrifice for a fierce attack."
+     ],
+     "exd5",
+     "Nxd5",
+     "Nxe5",
+     "Nxe5"
+    ]
+   },
+   {
+    "name": "15. Marshall Attack (8...d5 11.Re1)",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "a6",
+     "Ba4",
+     "Nf6",
+     "O-O",
+     "Be7",
+     "Re1",
+     "b5",
+     "Bb3",
+     "O-O",
+     "c3",
+     "d5",
+     "exd5",
+     "Nxd5",
+     "Nxe5",
+     "Nxe5"
+    ]
+   },
+   {
+    "name": "16. Marshall Attack (Herman Steiner Line)",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "a6",
+     "Ba4",
+     "Nf6",
+     "O-O",
+     "Be7",
+     "Re1",
+     "b5",
+     "Bb3",
+     "O-O",
+     "c3",
+     "d5",
+     "exd5",
+     [
+      "e4",
+      "Rare sharp gambit alternative."
+     ],
+     "dxc6",
+     "exf3"
+    ]
+   },
+   {
+    "name": "17. Closed: Worrall Attack",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "a6",
+     "Ba4",
+     "Nf6",
+     "O-O",
+     "Be7",
+     [
+      "Qe2",
+      "Prevents ...Nxe4 without moving the rook."
+     ],
+     "b5",
+     "Bb3",
+     "O-O",
+     "c3",
+     "d5"
+    ]
+   },
+   {
+    "name": "18. Closed: Worrall (6...d6)",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "a6",
+     "Ba4",
+     "Nf6",
+     "O-O",
+     "Be7",
+     "Qe2",
+     "b5",
+     "Bb3",
+     [
+      "d6",
+      "Solid reply to the Worrall."
+     ],
+     "c3",
+     "O-O",
+     "d4",
+     "Bg4"
+    ]
+   },
+   {
+    "name": "19. Closed: Averbakh Variation",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "a6",
+     "Ba4",
+     "Nf6",
+     "O-O",
+     "Be7",
+     "Re1",
+     [
+      "d6",
+      "Delays ...b5."
+     ],
+     "Bxc6+",
+     "bxc6",
+     "d4",
+     "Nd7"
+    ]
+   },
+   {
+    "name": "20. Closed: Pilnik Variation",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "a6",
+     "Ba4",
+     "Nf6",
+     "O-O",
+     "Be7",
+     "Re1",
+     "b5",
+     "Bb3",
+     "d6",
+     "c3",
+     "O-O",
+     [
+      "d3",
+      "Skips h3 temporarily."
+     ],
+     "Na5",
+     "Bc2",
+     "c5"
+    ]
+   },
+   {
+    "name": "21. Closed: Yates Variation",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "a6",
+     "Ba4",
+     "Nf6",
+     "O-O",
+     "Be7",
+     "Re1",
+     "b5",
+     "Bb3",
+     "d6",
+     "c3",
+     "O-O",
+     "d4",
+     [
+      "Bg4",
+      "Pins f3 immediately."
+     ],
+     "d5",
+     "Na5"
+    ]
+   },
+   {
+    "name": "22. Closed: Bogoljubow Variation",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "a6",
+     "Ba4",
+     "Nf6",
+     "O-O",
+     "Be7",
+     "Re1",
+     "b5",
+     "Bb3",
+     "d6",
+     "c3",
+     "O-O",
+     "h3",
+     "Na5",
+     "Bc2",
+     "c5"
+    ]
+   },
+   {
+    "name": "23. Closed: Keres Variation",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "a6",
+     "Ba4",
+     "Nf6",
+     "O-O",
+     "Be7",
+     "Re1",
+     "b5",
+     "Bb3",
+     "d6",
+     "c3",
+     "O-O",
+     "h3",
+     "Na5",
+     "Bc2",
+     "c5"
+    ]
+   },
+   {
+    "name": "24. Closed: Ragozin Variation",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "a6",
+     "Ba4",
+     "Nf6",
+     "O-O",
+     "Be7",
+     "Re1",
+     "b5",
+     "Bb3",
+     "d6",
+     "c3",
+     "O-O",
+     "h3",
+     "Nb8",
+     "d4",
+     "Nbd7"
+    ]
+   },
+   {
+    "name": "25. Closed: Tartakower (9...Re8)",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "a6",
+     "Ba4",
+     "Nf6",
+     "O-O",
+     "Be7",
+     "Re1",
+     "b5",
+     "Bb3",
+     "d6",
+     "c3",
+     "O-O",
+     "h3",
+     "Bb7",
+     "d4",
+     "Re8"
+    ]
+   },
+   {
+    "name": "26. Open Ruy Lopez (Mainline)",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "a6",
+     "Ba4",
+     "Nf6",
+     "O-O",
+     [
+      "Nxe4",
+      "Black grabs the pawn openly."
+     ],
+     [
+      "d4",
+      "Opens the centre immediately."
+     ],
+     "b5",
+     "Bb3",
+     "d5",
+     "dxe5",
+     "Be6"
+    ]
+   },
+   {
+    "name": "27. Open: Dilworth Variation",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "a6",
+     "Ba4",
+     "Nf6",
+     "O-O",
+     "Nxe4",
+     "d4",
+     "b5",
+     "Bb3",
+     "d5",
+     "dxe5",
+     "Be6",
+     "c3",
+     "Bc5",
+     "Nbd2",
+     [
+      "Nxf2",
+      "Sharp piece sacrifice for two pawns and attack."
+     ]
+    ]
+   },
+   {
+    "name": "28. Open: Howell Attack",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "a6",
+     "Ba4",
+     "Nf6",
+     "O-O",
+     "Nxe4",
+     "d4",
+     "b5",
+     "Bb3",
+     "d5",
+     "dxe5",
+     "Be6",
+     [
+      "Qe2",
+      "Prepares Rd1 hitting d5."
+     ],
+     "Be7",
+     "Rd1",
+     "O-O"
+    ]
+   },
+   {
+    "name": "29. Open: 9.Nbd2 (Mainline)",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "a6",
+     "Ba4",
+     "Nf6",
+     "O-O",
+     "Nxe4",
+     "d4",
+     "b5",
+     "Bb3",
+     "d5",
+     "dxe5",
+     "Be6",
+     [
+      "Nbd2",
+      "Develops and challenges the e4 knight."
+     ],
+     "Nc5",
+     "c3",
+     "d4"
+    ]
+   },
+   {
+    "name": "30. Open: Riga Variation",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "a6",
+     "Ba4",
+     "Nf6",
+     "O-O",
+     "Nxe4",
+     "d4",
+     [
+      "exd4",
+      "Sharp risky alternative to ...b5."
+     ],
+     "Re1",
+     "d5",
+     "Nxd4",
+     "Bd6"
+    ]
+   },
+   {
+    "name": "31. Open: Bernstein Variation",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "a6",
+     "Ba4",
+     "Nf6",
+     "O-O",
+     "Nxe4",
+     "d4",
+     "b5",
+     "Bb3",
+     "d5",
+     "dxe5",
+     "Be6",
+     "Nbd2",
+     "Nc5",
+     "c3",
+     [
+      "Be7",
+      "Solid defence."
+     ]
+    ]
+   },
+   {
+    "name": "32. Open: Breslau Variation",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "a6",
+     "Ba4",
+     "Nf6",
+     "O-O",
+     "Nxe4",
+     "d4",
+     "b5",
+     "Bb3",
+     "d5",
+     "dxe5",
+     "Be6",
+     "c3",
+     "Be7",
+     "Re1",
+     "O-O"
+    ]
+   },
+   {
+    "name": "33. Open: 6.Re1",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "a6",
+     "Ba4",
+     "Nf6",
+     "O-O",
+     "Nxe4",
+     [
+      "Re1",
+      "Attacks e4 right away."
+     ],
+     "Nc5",
+     "Bxc6",
+     "dxc6",
+     "Nxe5",
+     "Be7"
+    ]
+   },
+   {
+    "name": "34. Open: 6.d4 b5 7.Bb3 d5 8.a4",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "a6",
+     "Ba4",
+     "Nf6",
+     "O-O",
+     "Nxe4",
+     "d4",
+     "b5",
+     "Bb3",
+     "d5",
+     [
+      "a4",
+      "Immediately challenges b5."
+     ],
+     "Nxd4",
+     "Nxd4",
+     "exd4",
+     "axb5"
+    ]
+   },
+   {
+    "name": "35. Open: Classical 9.Be3",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "a6",
+     "Ba4",
+     "Nf6",
+     "O-O",
+     "Nxe4",
+     "d4",
+     "b5",
+     "Bb3",
+     "d5",
+     "dxe5",
+     "Be6",
+     [
+      "Be3",
+      "Supports d4 and watches c5."
+     ],
+     "Be7",
+     "c3",
+     "O-O"
+    ]
+   },
+   {
+    "name": "36. Exchange Variation (Mainline)",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "a6",
+     [
+      "Bxc6",
+      "Damages Black's pawn structure."
+     ],
+     "dxc6",
+     "O-O",
+     [
+      "f6",
+      "Defends e5 solidly."
+     ],
+     "d4",
+     "exd4",
+     "Nxd4",
+     "c5",
+     "Nb3",
+     "Qxd1",
+     "Rxd1"
+    ]
+   },
+   {
+    "name": "37. Exchange: 5...Bg4",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "a6",
+     "Bxc6",
+     "dxc6",
+     "O-O",
+     [
+      "Bg4",
+      "Pins f3 aggressively."
+     ],
+     "h3",
+     [
+      "h5",
+      "Fischer-era trap."
+     ],
+     "d3",
+     "Qf6"
+    ]
+   },
+   {
+    "name": "38. Exchange: 5...Qd6",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "a6",
+     "Bxc6",
+     "dxc6",
+     "O-O",
+     [
+      "Qd6",
+      "Defends e5 with the queen."
+     ],
+     "Na3",
+     "f6",
+     "Nc4",
+     "Qe6"
+    ]
+   },
+   {
+    "name": "39. Exchange: 5...Bd6",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "a6",
+     "Bxc6",
+     "dxc6",
+     "O-O",
+     [
+      "Bd6",
+      "Natural development defending e5."
+     ],
+     "d4",
+     "exd4",
+     "Qxd4",
+     "f6"
+    ]
+   },
+   {
+    "name": "40. Exchange: 4...bxc6",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "a6",
+     "Bxc6",
+     [
+      "bxc6",
+      "Less common recapture."
+     ],
+     "d4",
+     "exd4",
+     "Qxd4",
+     "Nf6"
+    ]
+   },
+   {
+    "name": "41. Exchange: 5.d4 (Immediate)",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "a6",
+     "Bxc6",
+     "dxc6",
+     [
+      "d4",
+      "Opens the centre immediately."
+     ],
+     "exd4",
+     "Qxd4",
+     "Qxd4",
+     "Nxd4",
+     "Bd7"
+    ]
+   },
+   {
+    "name": "42. Exchange: 5.Nc3",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "a6",
+     "Bxc6",
+     "dxc6",
+     [
+      "Nc3",
+      "Develops solidly without castling yet."
+     ],
+     "f6",
+     "d4",
+     "exd4",
+     "Qxd4"
+    ]
+   },
+   {
+    "name": "43. Deferred Exchange (5.Bxc6)",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "a6",
+     "Ba4",
+     "Nf6",
+     [
+      "Bxc6",
+      "Delayed exchange."
+     ],
+     "dxc6",
+     "d3",
+     "Nd7",
+     "Nbd2",
+     "Bd6"
+    ]
+   },
+   {
+    "name": "44. Exchange: Alapin / 5.d3",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "a6",
+     "Bxc6",
+     "dxc6",
+     [
+      "d3",
+      "Quiet positional approach."
+     ],
+     "f6",
+     "Be3",
+     "Be6",
+     "Nbd2"
+    ]
+   },
+   {
+    "name": "45. Exchange: Keres / 5.O-O Ne7",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "a6",
+     "Bxc6",
+     "dxc6",
+     "O-O",
+     [
+      "Ne7",
+      "Avoids blocking the f-pawn."
+     ],
+     "Nxe5",
+     [
+      "Qd4",
+      "Forks e5 and e4."
+     ],
+     "Nf3",
+     "Qxe4"
+    ]
+   },
+   {
+    "name": "46. Berlin Defence (Mainline)",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     [
+      "Nf6",
+      "Ultra-solid top-level defence."
+     ],
+     "O-O",
+     "Nxe4",
+     "d4",
+     [
+      "Nd6",
+      "Attacks b5."
+     ],
+     "Bxc6",
+     "dxc6",
+     "dxe5",
+     "Nf5",
+     "Qxd8+",
+     "Kxd8"
+    ]
+   },
+   {
+    "name": "47. Berlin: Anti-Berlin (4.d3)",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "Nf6",
+     [
+      "d3",
+      "Avoids the Berlin Endgame."
+     ],
+     "Bc5",
+     "c3",
+     "O-O",
+     "O-O",
+     "d6"
+    ]
+   },
+   {
+    "name": "48. Berlin: Rio de Janeiro",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "Nf6",
+     "O-O",
+     "Nxe4",
+     "d4",
+     "Be7",
+     "Qe2",
+     "Nd6",
+     "Bxc6",
+     "bxc6",
+     "dxe5",
+     "Nb7"
+    ]
+   },
+   {
+    "name": "49. Berlin: Mortimer Trap",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "Nf6",
+     "d3",
+     [
+      "Ne7",
+      "Sets a sneaky trap."
+     ],
+     "Nxe5",
+     "c6",
+     "Nc4",
+     "d6"
+    ]
+   },
+   {
+    "name": "50. Berlin: 4.d3 d6",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "Nf6",
+     "d3",
+     [
+      "d6",
+      "Solid closed setup."
+     ],
+     "O-O",
+     [
+      "g6",
+      "Fianchetto plan."
+     ],
+     "c3",
+     "Bg7"
+    ]
+   },
+   {
+    "name": "51. Berlin: 4.O-O Nxe4 5.Re1",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "Nf6",
+     "O-O",
+     "Nxe4",
+     [
+      "Re1",
+      "Sidesteps d4."
+     ],
+     "Nd6",
+     "Nxe5",
+     "Be7",
+     "Bf1",
+     "Nxe5"
+    ]
+   },
+   {
+    "name": "52. Berlin: 4.O-O Nxe4 5.d4 Nd6 6.dxe5",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "Nf6",
+     "O-O",
+     "Nxe4",
+     "d4",
+     "Nd6",
+     [
+      "dxe5",
+      "Sacrifices the b5 bishop for initiative."
+     ],
+     "Nxb5",
+     "a4",
+     "Nbd4",
+     "Nxd4",
+     "Nxd4"
+    ]
+   },
+   {
+    "name": "53. Berlin: 4.Qe2",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "Nf6",
+     [
+      "Qe2",
+      "Quiet alternative defending e4."
+     ],
+     "Bc5",
+     "c3",
+     "O-O",
+     "O-O",
+     "Re8"
+    ]
+   },
+   {
+    "name": "54. Berlin: 4.Nc3",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "Nf6",
+     [
+      "Nc3",
+      "Transposes into Four Knights Spanish."
+     ],
+     "Bb4",
+     "O-O",
+     "O-O",
+     "d3",
+     "d6"
+    ]
+   },
+   {
+    "name": "55. Berlin: 4.Bxc6",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "Nf6",
+     [
+      "Bxc6",
+      "Direct exchange without ...a6."
+     ],
+     "dxc6",
+     "d3",
+     "Bd6",
+     "Nbd2",
+     "O-O"
+    ]
+   },
+   {
+    "name": "56. Arkhangelsk Variation",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "a6",
+     "Ba4",
+     "Nf6",
+     "O-O",
+     "b5",
+     "Bb3",
+     [
+      "Bb7",
+      "Active fianchetto instead of ...Be7."
+     ],
+     "d3",
+     "Bc5",
+     "c3",
+     "d6"
+    ]
+   },
+   {
+    "name": "57. Neo-Arkhangelsk",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "a6",
+     "Ba4",
+     "Nf6",
+     "O-O",
+     "b5",
+     "Bb3",
+     [
+      "Bc5",
+      "Develops the bishop directly to c5."
+     ],
+     "c3",
+     "d6",
+     "a4",
+     "Rb8"
+    ]
+   },
+   {
+    "name": "58. Moller Defence",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "a6",
+     "Ba4",
+     "Nf6",
+     "O-O",
+     "Bc5",
+     "c3",
+     "O-O",
+     "d4",
+     [
+      "Bb6",
+      "Keeps pressure on d4."
+     ],
+     "Bg5",
+     "h6"
+    ]
+   },
+   {
+    "name": "59. Modern Arkhangelsk (7.Re1 Bc5)",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "a6",
+     "Ba4",
+     "Nf6",
+     "O-O",
+     "b5",
+     "Bb3",
+     "Bb7",
+     "Re1",
+     "Bc5",
+     "c3",
+     "d6"
+    ]
+   },
+   {
+    "name": "60. Arkhangelsk: 6.d4",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "a6",
+     "Ba4",
+     "Nf6",
+     "O-O",
+     "b5",
+     "Bb3",
+     "Bb7",
+     [
+      "d4",
+      "Sharp central break."
+     ],
+     "Nxd4",
+     "Nxd4",
+     "exd4",
+     "e5"
+    ]
+   },
+   {
+    "name": "61. Schliemann (Jaenisch) Gambit",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     [
+      "f5",
+      "Sharp counter-gambit on move 3."
+     ],
+     [
+      "Nc3",
+      "Principled main reply."
+     ],
+     "fxe4",
+     "Nxe4",
+     "d5",
+     "Nxe5",
+     "dxe4"
+    ]
+   },
+   {
+    "name": "62. Schliemann: 4.d3",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "f5",
+     [
+      "d3",
+      "Solid, avoids complications."
+     ],
+     "fxe4",
+     "dxe4",
+     "Nf6",
+     "O-O",
+     "Bc5"
+    ]
+   },
+   {
+    "name": "63. Schliemann: 4.d4",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "f5",
+     [
+      "d4",
+      "Strikes in the centre immediately."
+     ],
+     "fxe4",
+     "Nxe5",
+     "Nxe5",
+     "dxe5",
+     "c6"
+    ]
+   },
+   {
+    "name": "64. Schliemann: Deferred",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "a6",
+     "Ba4",
+     [
+      "f5",
+      "Delays the gambit one move."
+     ],
+     "d4",
+     "exd4",
+     "e5",
+     "Bc5"
+    ]
+   },
+   {
+    "name": "65. Schliemann: 4.Bxc6",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "f5",
+     [
+      "Bxc6",
+      "Eliminates e5 defender."
+     ],
+     "dxc6",
+     "Nxe5",
+     [
+      "Qd4",
+      "Forks e5 and e4."
+     ],
+     "Nf3",
+     "Qxe4+"
+    ]
+   },
+   {
+    "name": "66. Steinitz Defence (3...d6)",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     [
+      "d6",
+      "Solid but cramped old defence."
+     ],
+     "d4",
+     "Bd7",
+     "Nc3",
+     "Nf6",
+     "O-O",
+     "Be7"
+    ]
+   },
+   {
+    "name": "67. Modern Steinitz (4...d6)",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "a6",
+     "Ba4",
+     [
+      "d6",
+      "Much more flexible than 3...d6."
+     ],
+     "c3",
+     "Bd7",
+     "d4",
+     "Nf6"
+    ]
+   },
+   {
+    "name": "68. Modern Steinitz (Siesta Variation)",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "a6",
+     "Ba4",
+     "d6",
+     "c3",
+     [
+      "f5",
+      "Sharp counter-attack."
+     ],
+     "exf5",
+     "Bxf5",
+     "d4",
+     "e4"
+    ]
+   },
+   {
+    "name": "69. Modern Steinitz (Noah's Ark Trap)",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "a6",
+     "Ba4",
+     "d6",
+     "d4",
+     "b5",
+     "Bb3",
+     "Nxd4",
+     "Nxd4",
+     "exd4",
+     [
+      "Qxd4",
+      "Mistake! Falls for ...c5 and ...c4."
+     ],
+     "c5",
+     "Qd5",
+     "Be6"
+    ]
+   },
+   {
+    "name": "70. Modern Steinitz (5.Bxc6+)",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "a6",
+     "Ba4",
+     "d6",
+     [
+      "Bxc6+",
+      "Forces a pawn structure concession."
+     ],
+     "bxc6",
+     "d4",
+     "f6",
+     "O-O",
+     "g6"
+    ]
+   },
+   {
+    "name": "71. Modern Steinitz (5.O-O Bd7)",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "a6",
+     "Ba4",
+     "d6",
+     "O-O",
+     [
+      "Bd7",
+      "Solid prophylactic setup."
+     ],
+     "c3",
+     "Nf6",
+     "Re1",
+     "g6"
+    ]
+   },
+   {
+    "name": "72. Modern Steinitz (5.c3 Bd7 6.d4 g6)",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "a6",
+     "Ba4",
+     "d6",
+     "c3",
+     "Bd7",
+     "d4",
+     [
+      "g6",
+      "Fianchetto plan."
+     ],
+     "O-O",
+     "Bg7",
+     "Re1",
+     "Nf6"
+    ]
+   },
+   {
+    "name": "73. Modern Steinitz (5.d4 b5 6.Bb3 Nxd4)",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "a6",
+     "Ba4",
+     "d6",
+     "d4",
+     "b5",
+     "Bb3",
+     "Nxd4",
+     "Nxd4",
+     "exd4",
+     [
+      "c3",
+      "Avoids Qxd4 and Noah's Ark trap."
+     ],
+     "dxc3",
+     "Qd5",
+     "Be6"
+    ]
+   },
+   {
+    "name": "74. Modern Steinitz (5.c4)",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "a6",
+     "Ba4",
+     "d6",
+     [
+      "c4",
+      "Duras Variation clamping d5."
+     ],
+     "Bd7",
+     "Nc3",
+     "Nf6",
+     "d4",
+     "Be7"
+    ]
+   },
+   {
+    "name": "75. Steinitz: 4.d4 Bd7 5.Bxc6",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "d6",
+     "d4",
+     "Bd7",
+     "Bxc6",
+     "Bxc6",
+     "Nc3",
+     "Nf6",
+     "Qd3",
+     "exd4"
+    ]
+   },
+   {
+    "name": "76. Classical (Cordel) Defence",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     [
+      "Bc5",
+      "Active bishop development."
+     ],
+     "c3",
+     "Nf6",
+     "d4",
+     "exd4",
+     "cxd4",
+     "Bb4+"
+    ]
+   },
+   {
+    "name": "77. Classical: 4.c3 f5 (Cordel Gambit)",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "Bc5",
+     "c3",
+     [
+      "f5",
+      "Sharp gambit line."
+     ],
+     "d4",
+     "fxe4",
+     "dxc5",
+     "exf3",
+     "Qxf3",
+     "Nf6"
+    ]
+   },
+   {
+    "name": "78. Classical: 4.O-O",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "Bc5",
+     "O-O",
+     "Nf6",
+     "Nxe5",
+     "Nxe5",
+     [
+      "d4",
+      "Forks e5 and c5."
+     ],
+     "c6",
+     "Be2"
+    ]
+   },
+   {
+    "name": "79. Classical: 4.c3 Nf6 5.O-O",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "Bc5",
+     "c3",
+     "Nf6",
+     "O-O",
+     "O-O",
+     "d4",
+     "Bb6",
+     "Bg5",
+     "h6"
+    ]
+   },
+   {
+    "name": "80. Classical: 4.d3",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "Bc5",
+     "d3",
+     "Nf6",
+     "O-O",
+     "d6",
+     "c3",
+     "O-O"
+    ]
+   },
+   {
+    "name": "81. Cozio Defence (3...Nge7)",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     [
+      "Nge7",
+      "Unusual knight move preparing ...g6."
+     ],
+     "Nc3",
+     "g6",
+     "d4",
+     "exd4",
+     "Nd5",
+     "Bg7"
+    ]
+   },
+   {
+    "name": "82. Cozio Deferred",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "a6",
+     "Ba4",
+     "Nge7",
+     "O-O",
+     "g6",
+     "c3",
+     "Bg7"
+    ]
+   },
+   {
+    "name": "83. Smyslov (Barnes) Defence (3...g6)",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     [
+      "g6",
+      "Fianchettoes the dark-squared bishop."
+     ],
+     "c3",
+     "a6",
+     "Ba4",
+     "d6",
+     "d4",
+     "Bd7"
+    ]
+   },
+   {
+    "name": "84. Bird's Defence (3...Nd4)",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     [
+      "Nd4",
+      "Offers doubled pawns for early pressure."
+     ],
+     "Nxd4",
+     "exd4",
+     "O-O",
+     "c6",
+     "Bc4",
+     "Nf6"
+    ]
+   },
+   {
+    "name": "85. Bird's Deferred",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "a6",
+     "Ba4",
+     "Nd4",
+     "Nxd4",
+     "exd4",
+     "O-O",
+     "b5",
+     "Bb3"
+    ]
+   },
+   {
+    "name": "86. Fianchetto (3...g6 4.d4)",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "g6",
+     "d4",
+     "exd4",
+     "Bg5",
+     "f6",
+     "Bh4",
+     "Bg7"
+    ]
+   },
+   {
+    "name": "87. Alapin Defence (3...Bb4)",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     [
+      "Bb4",
+      "Rare symmetrical try."
+     ],
+     "c3",
+     "Ba5",
+     "O-O",
+     "Nge7"
+    ]
+   },
+   {
+    "name": "88. Rotary / Brentano (3...g5)",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     [
+      "g5",
+      "Very aggressive sideline."
+     ],
+     "d4",
+     "g4",
+     "Nxe5",
+     "Nxe5",
+     "dxe5"
+    ]
+   },
+   {
+    "name": "89. Pollock Variation (3...a6 4.Ba4 b5 5.Bb3 Na5)",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "a6",
+     "Ba4",
+     "b5",
+     "Bb3",
+     [
+      "Na5",
+      "Hunts the bishop immediately."
+     ],
+     "O-O",
+     "d6",
+     "d4",
+     "Nxb3",
+     "axb3"
+    ]
+   },
+   {
+    "name": "90. Norwegian Variation",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "a6",
+     "Ba4",
+     "b5",
+     "Bb3",
+     "Nf6",
+     "O-O",
+     "Bc5",
+     "a4",
+     "Rb8"
+    ]
+   },
+   {
+    "name": "91. Anderssen Variation (5.d3)",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "a6",
+     "Ba4",
+     "Nf6",
+     [
+      "d3",
+      "Slow solid buildup."
+     ],
+     "b5",
+     "Bb3",
+     "Be7",
+     "c3",
+     "d6"
+    ]
+   },
+   {
+    "name": "92. Delayed Alapin (4.Ba4 d6 5.d4)",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "a6",
+     "Ba4",
+     "d6",
+     "d4",
+     "b5",
+     "Bb3",
+     "Nxd4",
+     "Nxd4",
+     "exd4",
+     "a4",
+     "Rb8"
+    ]
+   },
+   {
+    "name": "93. Centre Attack (5.d4)",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "a6",
+     "Ba4",
+     "Nf6",
+     [
+      "d4",
+      "Immediate central clash."
+     ],
+     "exd4",
+     "O-O",
+     "Be7",
+     "e5",
+     "Ne4"
+    ]
+   },
+   {
+    "name": "94. Mackenzie Variation",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "a6",
+     "Ba4",
+     "Nf6",
+     "d4",
+     "exd4",
+     "O-O",
+     "Be7",
+     "e5",
+     "Ne4",
+     "Re1"
+    ]
+   },
+   {
+    "name": "95. Closed: 5.d3 d6 6.c3 g6",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "a6",
+     "Ba4",
+     "Nf6",
+     "d3",
+     "d6",
+     "c3",
+     [
+      "g6",
+      "Fianchetto inside the closed Spanish."
+     ],
+     "O-O",
+     "Bg7",
+     "Nbd2",
+     "O-O"
+    ]
+   },
+   {
+    "name": "96. Closed: 6.Qe2",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "a6",
+     "Ba4",
+     "Nf6",
+     [
+      "Qe2",
+      "Solid alternative to O-O."
+     ],
+     "b5",
+     "Bb3",
+     "Be7",
+     "c3",
+     "O-O"
+    ]
+   },
+   {
+    "name": "97. Closed: 6.Nc3",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "a6",
+     "Ba4",
+     "Nf6",
+     [
+      "Nc3",
+      "Develops quickly."
+     ],
+     "b5",
+     "Bb3",
+     "Be7",
+     "O-O",
+     "d6"
+    ]
+   },
+   {
+    "name": "98. Closed: 6.Bxc6+",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "a6",
+     "Ba4",
+     "Nf6",
+     "O-O",
+     "Be7",
+     [
+      "Bxc6",
+      "Trades bishop late."
+     ],
+     "dxc6",
+     "d3",
+     "Nd7",
+     "Nbd2",
+     "O-O"
+    ]
+   },
+   {
+    "name": "99. Retreat Variation (4.Bc4)",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "a6",
+     [
+      "Bc4",
+      "Transposes into Italian-style play."
+     ],
+     "Nf6",
+     "d3",
+     "Bc5",
+     "c3",
+     "d6"
+    ]
+   },
+   {
+    "name": "100. Gajewski Gambit",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "a6",
+     "Ba4",
+     "Nf6",
+     "O-O",
+     "Be7",
+     "Re1",
+     "b5",
+     "Bb3",
+     "d6",
+     "c3",
+     "O-O",
+     "h3",
+     "Na5",
+     "Bc2",
+     [
+      "d5",
+      "Modern pawn sacrifice for central activity."
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "scotch-game",
+  "title": "Scotch Game",
+  "level": "beginner",
+  "category": "Open Games",
+  "summary": "Opens the centre on move three.",
+  "history": "Popularised in the 1824 correspondence match between Edinburgh and London, and later revived at world championship level by Garry Kasparov.",
+  "ideas": [
+   "An early d4 gives White open lines and free piece play.",
+   "Black gets equally active squares for pieces.",
+   "Learn who benefits from each pawn exchange."
+  ],
+  "plans": {
+   "white": [
+    "Use the space edge from the e4 pawn.",
+    "Quick development and long castling in some lines."
+   ],
+   "black": [
+    "Attack e4 and d4 with pieces.",
+    "Break with ...d5 to equalise."
+   ]
+  },
+  "mistakes": [
+   "Recapturing on d4 with the queen and ignoring ...Nxd4 ideas.",
+   "Leaving e4 undefended after ...Nf6."
+  ],
+  "tactics": [
+   "Forks on d4",
+   "The e-file pin after castling"
+  ],
+  "lines": [
+   {
+    "name": "1. Classical 4...Bc5 (Mainline)",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     [
+      "d4",
+      "The Scotch: White opens the centre at once."
+     ],
+     [
+      "exd4",
+      "Black accepts the challenge."
+     ],
+     [
+      "Nxd4",
+      "A centralised knight."
+     ],
+     [
+      "Bc5",
+      "Develops while attacking d4."
+     ],
+     [
+      "Be3",
+      "Defends the knight and offers a trade."
+     ],
+     [
+      "Qf6",
+      "Adds a third attacker to d4."
+     ],
+     [
+      "c3",
+      "Overprotects the knight."
+     ],
+     [
+      "Nge7",
+      "Develops without blocking the queen."
+     ],
+     [
+      "Bc4",
+      "Active development toward f7."
+     ]
+    ]
+   },
+   {
+    "name": "2. Classical 4...Bc5 5.Be3 Qf6 6.c3 Nge7 7.Qd2",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Nxd4",
+     "Bc5",
+     "Be3",
+     "Qf6",
+     "c3",
+     "Nge7",
+     [
+      "Qd2",
+      "Prepares long castling and supports f4."
+     ],
+     "O-O",
+     "f4",
+     "d5"
+    ]
+   },
+   {
+    "name": "3. Classical 4...Bc5 5.Be3 Qf6 6.c3 Nge7 7.Bc4 Ne5",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Nxd4",
+     "Bc5",
+     "Be3",
+     "Qf6",
+     "c3",
+     "Nge7",
+     "Bc4",
+     [
+      "Ne5",
+      "Targets the c4 bishop and interrupts White's initiative."
+     ],
+     "Be2",
+     "Qg6",
+     "O-O"
+    ]
+   },
+   {
+    "name": "4. Classical 4...Bc5 5.Nxc6",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Nxd4",
+     "Bc5",
+     [
+      "Nxc6",
+      "Early exchange to disrupt Black's queenside."
+     ],
+     "Qf6",
+     "Qf3",
+     "Qxf3",
+     "gxf3",
+     "dxc6"
+    ]
+   },
+   {
+    "name": "5. Classical 4...Bc5 5.Nb3 Bb6 6.Nc3",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Nxd4",
+     "Bc5",
+     [
+      "Nb3",
+      "Retreats to eye a5 and keep the centre flexible."
+     ],
+     "Bb6",
+     "Nc3",
+     "Nf6",
+     "Bf4",
+     "d6"
+    ]
+   },
+   {
+    "name": "6. Classical 4...Bc5 5.Nb3 Bb4+",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Nxd4",
+     "Bc5",
+     "Nb3",
+     [
+      "Bb4+",
+      "Checks before retreating."
+     ],
+     "c3",
+     "Be7",
+     "Be2",
+     "Nf6"
+    ]
+   },
+   {
+    "name": "7. Classical 4...Bc5 5.Be3 Qf6 6.c3 d6",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Nxd4",
+     "Bc5",
+     "Be3",
+     "Qf6",
+     "c3",
+     [
+      "d6",
+      "Solid alternative to ...Nge7."
+     ],
+     "Be2",
+     "Nge7",
+     "O-O"
+    ]
+   },
+   {
+    "name": "8. Classical 4...Bc5 5.Be3 Qf6 6.c3 Qg6",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Nxd4",
+     "Bc5",
+     "Be3",
+     "Qf6",
+     "c3",
+     [
+      "Qg6",
+      "Direct pressure on e4 and g2."
+     ],
+     "Nd2",
+     "Nge7",
+     "f3"
+    ]
+   },
+   {
+    "name": "9. Classical 4...Bc5 5.Be3 Bb6",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Nxd4",
+     "Bc5",
+     "Be3",
+     [
+      "Bb6",
+      "Avoids ...Qf6."
+     ],
+     "c3",
+     "Nf6",
+     "Nd2",
+     "O-O"
+    ]
+   },
+   {
+    "name": "10. Classical 4...Bc5 5.Be3 Bb4+",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Nxd4",
+     "Bc5",
+     "Be3",
+     [
+      "Bb4+",
+      "Checks before developing."
+     ],
+     "c3",
+     "Ba5",
+     "Nd2",
+     "Nf6"
+    ]
+   },
+   {
+    "name": "11. Classical 4...Bc5 5.Be3 Nf6",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Nxd4",
+     "Bc5",
+     "Be3",
+     [
+      "Nf6",
+      "Immediate pressure on e4."
+     ],
+     "Nxc6",
+     "dxc6",
+     "Bxc5"
+    ]
+   },
+   {
+    "name": "12. Classical 4...Bc5 5.Be3 d6",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Nxd4",
+     "Bc5",
+     "Be3",
+     [
+      "d6",
+      "Solid pawn structure."
+     ],
+     "Nc3",
+     "Nf6",
+     "Be2"
+    ]
+   },
+   {
+    "name": "13. Classical 4...Bc5 5.Be3 Nge7",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Nxd4",
+     "Bc5",
+     "Be3",
+     [
+      "Nge7",
+      "Delays ...Qf6."
+     ],
+     "c3",
+     "O-O",
+     "Be2"
+    ]
+   },
+   {
+    "name": "14. Classical 4...Bc5 5.Be3 Qf6 6.c3 Nge7 7.Bc4 O-O",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Nxd4",
+     "Bc5",
+     "Be3",
+     "Qf6",
+     "c3",
+     "Nge7",
+     "Bc4",
+     "O-O",
+     "O-O",
+     "Ne5",
+     "Be2"
+    ]
+   },
+   {
+    "name": "15. Classical 4...Bc5 5.Be3 Qf6 6.c3 Nge7 7.Bc4 d6",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Nxd4",
+     "Bc5",
+     "Be3",
+     "Qf6",
+     "c3",
+     "Nge7",
+     "Bc4",
+     "d6",
+     "O-O",
+     "O-O",
+     "f4"
+    ]
+   },
+   {
+    "name": "16. Classical 4...Bc5 5.Be3 Qf6 6.c3 Nge7 7.f4",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Nxd4",
+     "Bc5",
+     "Be3",
+     "Qf6",
+     "c3",
+     "Nge7",
+     [
+      "f4",
+      "Aggressive kingside expansion."
+     ],
+     "d6",
+     "Be2",
+     "O-O"
+    ]
+   },
+   {
+    "name": "17. Classical 4...Bc5 5.Be3 Qf6 6.c3 Nge7 7.Nc2",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Nxd4",
+     "Bc5",
+     "Be3",
+     "Qf6",
+     "c3",
+     "Nge7",
+     [
+      "Nc2",
+      "Prepares Nd4 trade or f4."
+     ],
+     "Bxe3",
+     "Nxe3",
+     "O-O"
+    ]
+   },
+   {
+    "name": "18. Classical 4...Bc5 5.Be3 Qf6 6.c3 Nge7 7.Na3",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Nxd4",
+     "Bc5",
+     "Be3",
+     "Qf6",
+     "c3",
+     "Nge7",
+     [
+      "Na3",
+      "Heads toward c2 or b5."
+     ],
+     "O-O",
+     "Nac2",
+     "d5"
+    ]
+   },
+   {
+    "name": "19. Classical 4...Bc5 5.Be3 Qf6 6.c3 Nge7 7.Bb5",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Nxd4",
+     "Bc5",
+     "Be3",
+     "Qf6",
+     "c3",
+     "Nge7",
+     [
+      "Bb5",
+      "Pins the c6 knight."
+     ],
+     "O-O",
+     "O-O",
+     "d5"
+    ]
+   },
+   {
+    "name": "20. Classical 4...Bc5 5.Be3 Qf6 6.c3 Nge7 7.h3",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Nxd4",
+     "Bc5",
+     "Be3",
+     "Qf6",
+     "c3",
+     "Nge7",
+     [
+      "h3",
+      "Prevents ...Bg4."
+     ],
+     "O-O",
+     "Be2",
+     "d5"
+    ]
+   },
+   {
+    "name": "21. Classical 4...Bc5 5.Be3 Qf6 6.c3 Nge7 7.Bc4 Ne5 8.Be2 Qg6 9.O-O",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Nxd4",
+     "Bc5",
+     "Be3",
+     "Qf6",
+     "c3",
+     "Nge7",
+     "Bc4",
+     "Ne5",
+     "Be2",
+     "Qg6",
+     [
+      "O-O",
+      "Offers the e4 pawn for rapid development."
+     ],
+     "Qxe4",
+     "Nd2",
+     "Qg6"
+    ]
+   },
+   {
+    "name": "22. Classical 4...Bc5 5.Be3 Qf6 6.c3 Nge7 7.Bc4 Ne5 8.Be2 d5",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Nxd4",
+     "Bc5",
+     "Be3",
+     "Qf6",
+     "c3",
+     "Nge7",
+     "Bc4",
+     "Ne5",
+     "Be2",
+     [
+      "d5",
+      "Immediate central break."
+     ],
+     "Nd2",
+     "O-O"
+    ]
+   },
+   {
+    "name": "23. Classical 4...Bc5 5.Be3 Qf6 6.c3 Nge7 7.Bc4 Ne5 8.Be2 d6",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Nxd4",
+     "Bc5",
+     "Be3",
+     "Qf6",
+     "c3",
+     "Nge7",
+     "Bc4",
+     "Ne5",
+     "Be2",
+     [
+      "d6",
+      "Solid positional play."
+     ],
+     "O-O",
+     "O-O"
+    ]
+   },
+   {
+    "name": "24. Classical 4...Bc5 5.Be3 Qf6 6.c3 Nge7 7.Bc4 Ne5 8.Be2 O-O",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Nxd4",
+     "Bc5",
+     "Be3",
+     "Qf6",
+     "c3",
+     "Nge7",
+     "Bc4",
+     "Ne5",
+     "Be2",
+     "O-O",
+     "O-O",
+     "d6"
+    ]
+   },
+   {
+    "name": "25. Classical 4...Bc5 5.Be3 Qf6 6.c3 Nge7 7.Bc4 Ne5 8.Be2 Qg6 9.g3",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Nxd4",
+     "Bc5",
+     "Be3",
+     "Qf6",
+     "c3",
+     "Nge7",
+     "Bc4",
+     "Ne5",
+     "Be2",
+     "Qg6",
+     [
+      "g3",
+      "Guards f4 and keeps e4 active."
+     ],
+     "Qxe4",
+     "O-O"
+    ]
+   },
+   {
+    "name": "26. Classical 4...Bc5 5.Be3 Qf6 6.c3 Nge7 7.Bc4 Ne5 8.Be2 Qg6 9.f3",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Nxd4",
+     "Bc5",
+     "Be3",
+     "Qf6",
+     "c3",
+     "Nge7",
+     "Bc4",
+     "Ne5",
+     "Be2",
+     "Qg6",
+     [
+      "f3",
+      "Solidly guards e4."
+     ],
+     "d5",
+     "O-O"
+    ]
+   },
+   {
+    "name": "27. Classical 4...Bc5 5.Be3 Qf6 6.c3 Nge7 7.Bc4 Ne5 8.Be2 Qg6 9.Nd2",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Nxd4",
+     "Bc5",
+     "Be3",
+     "Qf6",
+     "c3",
+     "Nge7",
+     "Bc4",
+     "Ne5",
+     "Be2",
+     "Qg6",
+     "Nd2",
+     "Qxg2",
+     "Bf3"
+    ]
+   },
+   {
+    "name": "28. Classical 4...Bc5 5.Nb3 Bb6 6.Nc3 Nf6 7.Qe2",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Nxd4",
+     "Bc5",
+     "Nb3",
+     "Bb6",
+     "Nc3",
+     "Nf6",
+     [
+      "Qe2",
+      "Prepares long castling."
+     ],
+     "O-O",
+     "Bg5"
+    ]
+   },
+   {
+    "name": "29. Classical 4...Bc5 5.Nb3 Bb6 6.Nc3 Nf6 7.Bf4",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Nxd4",
+     "Bc5",
+     "Nb3",
+     "Bb6",
+     "Nc3",
+     "Nf6",
+     [
+      "Bf4",
+      "Active bishop development."
+     ],
+     "d6",
+     "Qd2"
+    ]
+   },
+   {
+    "name": "30. Classical 4...Bc5 5.Nb3 Bb6 6.Nc3 Nf6 7.Bg5",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Nxd4",
+     "Bc5",
+     "Nb3",
+     "Bb6",
+     "Nc3",
+     "Nf6",
+     [
+      "Bg5",
+      "Pins f6."
+     ],
+     "h6",
+     "Bh4"
+    ]
+   },
+   {
+    "name": "31. Classical 4...Bc5 5.Nb3 Bb6 6.a4",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Nxd4",
+     "Bc5",
+     "Nb3",
+     "Bb6",
+     [
+      "a4",
+      "Gains queenside space."
+     ],
+     "a6",
+     "Nc3"
+    ]
+   },
+   {
+    "name": "32. Classical 4...Bc5 5.Nb3 Bb6 6.c4",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Nxd4",
+     "Bc5",
+     "Nb3",
+     "Bb6",
+     [
+      "c4",
+      "Maróczy-style clamp."
+     ],
+     "d6",
+     "Nc3"
+    ]
+   },
+   {
+    "name": "33. Classical 4...Bc5 5.Nb3 Bb6 6.g3",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Nxd4",
+     "Bc5",
+     "Nb3",
+     "Bb6",
+     [
+      "g3",
+      "Fianchetto plan."
+     ],
+     "Nf6",
+     "Bg2"
+    ]
+   },
+   {
+    "name": "34. Classical 4...Bc5 5.Nb3 Bb6 6.f4",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Nxd4",
+     "Bc5",
+     "Nb3",
+     "Bb6",
+     [
+      "f4",
+      "Kingside attack."
+     ],
+     "Nf6",
+     "e5"
+    ]
+   },
+   {
+    "name": "35. Classical 4...Bc5 5.Nb3 Bb6 6.Bd3",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Nxd4",
+     "Bc5",
+     "Nb3",
+     "Bb6",
+     [
+      "Bd3",
+      "Solid retreat."
+     ],
+     "Nf6",
+     "O-O"
+    ]
+   },
+   {
+    "name": "36. Classical 4...Bc5 5.Nb3 Bb6 6.Bc4",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Nxd4",
+     "Bc5",
+     "Nb3",
+     "Bb6",
+     [
+      "Bc4",
+      "Eyes f7 again."
+     ],
+     "Nf6",
+     "Nc3"
+    ]
+   },
+   {
+    "name": "37. Classical 4...Bc5 5.Nb3 Bb6 6.Nc3 d6",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Nxd4",
+     "Bc5",
+     "Nb3",
+     "Bb6",
+     "Nc3",
+     [
+      "d6",
+      "Solid alternative to ...Nf6."
+     ],
+     "Nd5",
+     "Nge7"
+    ]
+   },
+   {
+    "name": "38. Mieses Variation (Mainline)",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Nxd4",
+     [
+      "Nf6",
+      "Counter-attacks e4."
+     ],
+     [
+      "Nxc6",
+      "Trades so that e5 can gain time."
+     ],
+     "bxc6",
+     [
+      "e5",
+      "Attacks the f6 knight."
+     ],
+     [
+      "Qe7",
+      "Pins the e5 pawn."
+     ],
+     [
+      "Qe2",
+      "Breaks the pin while guarding e5."
+     ],
+     [
+      "Nd5",
+      "The knight finds a fine central square."
+     ],
+     [
+      "c4",
+      "Challenges it again; a double-edged position follows."
+     ]
+    ]
+   },
+   {
+    "name": "39. Mieses 8.c4 Ba6 9.b3 g6",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Nxd4",
+     "Nf6",
+     "Nxc6",
+     "bxc6",
+     "e5",
+     "Qe7",
+     "Qe2",
+     "Nd5",
+     "c4",
+     [
+      "Ba6",
+      "Sharp counter-play against White's pawns."
+     ],
+     "b3",
+     "g6"
+    ]
+   },
+   {
+    "name": "40. Mieses 8.c4 Ba6 9.b3 O-O-O",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Nxd4",
+     "Nf6",
+     "Nxc6",
+     "bxc6",
+     "e5",
+     "Qe7",
+     "Qe2",
+     "Nd5",
+     "c4",
+     "Ba6",
+     "b3",
+     [
+      "O-O-O",
+      "Opposite-side castling fireworks."
+     ]
+    ]
+   },
+   {
+    "name": "41. Mieses 8.c4 Ba6 9.b3 g6 10.f4",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Nxd4",
+     "Nf6",
+     "Nxc6",
+     "bxc6",
+     "e5",
+     "Qe7",
+     "Qe2",
+     "Nd5",
+     "c4",
+     "Ba6",
+     "b3",
+     "g6",
+     [
+      "f4",
+      "Reinforces e5 before developing the bishop."
+     ]
+    ]
+   },
+   {
+    "name": "42. Mieses 8.c4 Nb6",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Nxd4",
+     "Nf6",
+     "Nxc6",
+     "bxc6",
+     "e5",
+     "Qe7",
+     "Qe2",
+     "Nd5",
+     "c4",
+     [
+      "Nb6",
+      "Retreats to target c4."
+     ],
+     "Nd2",
+     "Qe6"
+    ]
+   },
+   {
+    "name": "43. Mieses 8.c4 Nb4",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Nxd4",
+     "Nf6",
+     "Nxc6",
+     "bxc6",
+     "e5",
+     "Qe7",
+     "Qe2",
+     "Nd5",
+     "c4",
+     "Nb4",
+     "a3",
+     "Na6"
+    ]
+   },
+   {
+    "name": "44. Mieses 7.f4",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Nxd4",
+     "Nf6",
+     "Nxc6",
+     "bxc6",
+     "e5",
+     "Qe7",
+     [
+      "f4",
+      "Reinforces e5 aggressively."
+     ],
+     "Nd5",
+     "c4",
+     "Nb6"
+    ]
+   },
+   {
+    "name": "45. Mieses 6.Qd4",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Nxd4",
+     "Nf6",
+     "Nxc6",
+     "bxc6",
+     [
+      "Qd4",
+      "Avoids the ...Qe7 pin."
+     ],
+     "d5",
+     "exd5",
+     "cxd5",
+     "Be2"
+    ]
+   },
+   {
+    "name": "46. Mieses 6.Nc3",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Nxd4",
+     "Nf6",
+     "Nxc6",
+     "bxc6",
+     [
+      "Nc3",
+      "Prioritises development over e5."
+     ],
+     "Bb4",
+     "Bd3",
+     "d5"
+    ]
+   },
+   {
+    "name": "47. Mieses 8.Nd2",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Nxd4",
+     "Nf6",
+     "Nxc6",
+     "bxc6",
+     "e5",
+     "Qe7",
+     "Qe2",
+     "Nd5",
+     [
+      "Nd2",
+      "Flexible knight development."
+     ],
+     "g6",
+     "c4"
+    ]
+   },
+   {
+    "name": "48. Mieses 8.g3",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Nxd4",
+     "Nf6",
+     "Nxc6",
+     "bxc6",
+     "e5",
+     "Qe7",
+     "Qe2",
+     "Nd5",
+     [
+      "g3",
+      "Prepares Bg2 fianchetto."
+     ],
+     "g6",
+     "c4"
+    ]
+   },
+   {
+    "name": "49. Mieses 8.Bd2",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Nxd4",
+     "Nf6",
+     "Nxc6",
+     "bxc6",
+     "e5",
+     "Qe7",
+     "Qe2",
+     "Nd5",
+     [
+      "Bd2",
+      "Supports c4 and prepares Nc3."
+     ],
+     "g6"
+    ]
+   },
+   {
+    "name": "50. Mieses 8.h4",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Nxd4",
+     "Nf6",
+     "Nxc6",
+     "bxc6",
+     "e5",
+     "Qe7",
+     "Qe2",
+     "Nd5",
+     [
+      "h4",
+      "Gains kingside space."
+     ],
+     "g6"
+    ]
+   },
+   {
+    "name": "51. Mieses 8.a3",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Nxd4",
+     "Nf6",
+     "Nxc6",
+     "bxc6",
+     "e5",
+     "Qe7",
+     "Qe2",
+     "Nd5",
+     [
+      "a3",
+      "Prevents ...Nb4 and ...Bb4+."
+     ],
+     "g6"
+    ]
+   },
+   {
+    "name": "52. Mieses 6.Bd3",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Nxd4",
+     "Nf6",
+     "Nxc6",
+     "bxc6",
+     [
+      "Bd3",
+      "Solid retreat defending e4."
+     ],
+     "d5",
+     "exd5",
+     "cxd5"
+    ]
+   },
+   {
+    "name": "53. Mieses 6.Bg5",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Nxd4",
+     "Nf6",
+     "Nxc6",
+     "bxc6",
+     [
+      "Bg5",
+      "Pins the knight immediately."
+     ],
+     "h6",
+     "Bh4",
+     "g5"
+    ]
+   },
+   {
+    "name": "54. Mieses 6.Nd2",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Nxd4",
+     "Nf6",
+     "Nxc6",
+     "bxc6",
+     [
+      "Nd2",
+      "Prepares b3 and Bb2."
+     ],
+     "d5",
+     "e5",
+     "Ng4"
+    ]
+   },
+   {
+    "name": "55. Schmidt Variation (4...Nf6 5.Nc3)",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Nxd4",
+     "Nf6",
+     [
+      "Nc3",
+      "Transposes into Scotch Four Knights or Schmidt setups."
+     ],
+     "Bb4",
+     "Nxc6",
+     "bxc6",
+     "Bd3",
+     "d5"
+    ]
+   },
+   {
+    "name": "56. Schmidt 5.Nc3 Bb4 6.Nxc6 bxc6 7.Bd3 d5 8.exd5 cxd5",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Nxd4",
+     "Nf6",
+     "Nc3",
+     "Bb4",
+     "Nxc6",
+     "bxc6",
+     "Bd3",
+     "d5",
+     "exd5",
+     [
+      "cxd5",
+      "Maintains a strong central pawn."
+     ],
+     "O-O",
+     "O-O"
+    ]
+   },
+   {
+    "name": "57. Schmidt 5.Nc3 Bb4 6.Qd3",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Nxd4",
+     "Nf6",
+     "Nc3",
+     "Bb4",
+     "Qd3",
+     "O-O",
+     "Nxc6",
+     "bxc6",
+     "Bd2",
+     "d5"
+    ]
+   },
+   {
+    "name": "58. Schmidt 5.Nc3 Bb4 6.Nxc6 bxc6 7.Bd3 d5 8.O-O",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Nxd4",
+     "Nf6",
+     "Nc3",
+     "Bb4",
+     "Nxc6",
+     "bxc6",
+     "Bd3",
+     "d5",
+     "O-O",
+     "O-O",
+     "exd5"
+    ]
+   },
+   {
+    "name": "59. Schmidt 5.Nc3 Bb4 6.Bg5",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Nxd4",
+     "Nf6",
+     "Nc3",
+     "Bb4",
+     [
+      "Bg5",
+      "Pins the knight."
+     ],
+     "h6",
+     "Bh4",
+     "g5"
+    ]
+   },
+   {
+    "name": "60. Schmidt 5.Nc3 Bb4 6.Be2",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Nxd4",
+     "Nf6",
+     "Nc3",
+     "Bb4",
+     "Be2",
+     "Nxe4",
+     "Qd3",
+     "d5"
+    ]
+   },
+   {
+    "name": "61. Steinitz 4...d6 (Mainline)",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Nxd4",
+     [
+      "d6",
+      "Solid defence holding the centre."
+     ],
+     "Nc3",
+     "Nf6",
+     "Be2",
+     "Be7"
+    ]
+   },
+   {
+    "name": "62. Steinitz 4...d6 5.Nxc6 bxc6 6.Bd3",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Nxd4",
+     "d6",
+     "Nxc6",
+     "bxc6",
+     "Bd3",
+     "Nf6"
+    ]
+   },
+   {
+    "name": "63. Steinitz 4...d6 5.Nxc6 bxc6 6.Bc4",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Nxd4",
+     "d6",
+     "Nxc6",
+     "bxc6",
+     [
+      "Bc4",
+      "Targets f7."
+     ],
+     "Nf6",
+     "O-O"
+    ]
+   },
+   {
+    "name": "64. Steinitz 4...d6 5.Nxc6 bxc6 6.Nd2",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Nxd4",
+     "d6",
+     "Nxc6",
+     "bxc6",
+     "Nd2",
+     "Nf6",
+     "Bd3"
+    ]
+   },
+   {
+    "name": "65. Steinitz 4...d6 5.Nxc6 bxc6 6.Be2",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Nxd4",
+     "d6",
+     "Nxc6",
+     "bxc6",
+     "Be2",
+     "Nf6",
+     "O-O"
+    ]
+   },
+   {
+    "name": "66. Steinitz 4...d6 5.Nxc6 bxc6 6.g3",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Nxd4",
+     "d6",
+     "Nxc6",
+     "bxc6",
+     "g3",
+     "Nf6",
+     "Bg2"
+    ]
+   },
+   {
+    "name": "67. Steinitz 4...d6 5.Nxc6 bxc6 6.f4",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Nxd4",
+     "d6",
+     "Nxc6",
+     "bxc6",
+     "f4",
+     "Nf6",
+     "Nc3"
+    ]
+   },
+   {
+    "name": "68. Steinitz 4...d6 5.Nxc6 bxc6 6.Qf3",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Nxd4",
+     "d6",
+     "Nxc6",
+     "bxc6",
+     "Qf3",
+     "Nf6",
+     "h3"
+    ]
+   },
+   {
+    "name": "69. Steinitz 4...d6 5.Nxc6 bxc6 6.h3",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Nxd4",
+     "d6",
+     "Nxc6",
+     "bxc6",
+     "h3",
+     "Nf6",
+     "Bd3"
+    ]
+   },
+   {
+    "name": "70. Steinitz 4...d6 5.Nc3 Nf6 6.Bf4",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Nxd4",
+     "d6",
+     "Nc3",
+     "Nf6",
+     [
+      "Bf4",
+      "Active development."
+     ],
+     "Be7",
+     "Qd2"
+    ]
+   },
+   {
+    "name": "71. Steinitz 4...d6 5.c4",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Nxd4",
+     "d6",
+     [
+      "c4",
+      "Gains space on the queenside."
+     ],
+     "Nf6",
+     "Nc3"
+    ]
+   },
+   {
+    "name": "72. Steinitz 4...d6 5.Bb5",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Nxd4",
+     "d6",
+     [
+      "Bb5",
+      "Pins the c6 knight."
+     ],
+     "Bd7",
+     "O-O"
+    ]
+   },
+   {
+    "name": "73. Steinitz 4...d6 5.Bc4",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Nxd4",
+     "d6",
+     "Bc4",
+     "Nf6",
+     "Nc3"
+    ]
+   },
+   {
+    "name": "74. Malaniuk Variation (4...Bb4+)",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Nxd4",
+     [
+      "Bb4+",
+      "Checks to force White to decide on c3."
+     ],
+     "c3",
+     "Bc5",
+     "Be3"
+    ]
+   },
+   {
+    "name": "75. Malaniuk 4...Bb4+ 5.c3 Be7",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Nxd4",
+     "Bb4+",
+     "c3",
+     "Be7",
+     "Bc4",
+     "Nf6"
+    ]
+   },
+   {
+    "name": "76. Malaniuk 4...Bb4+ 5.Nc3",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Nxd4",
+     "Bb4+",
+     [
+      "Nc3",
+      "Avoids c3."
+     ],
+     "Nf6",
+     "Nxc6",
+     "bxc6"
+    ]
+   },
+   {
+    "name": "77. Lolli 4...Nxd4",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Nxd4",
+     [
+      "Nxd4",
+      "Immediate knight exchange."
+     ],
+     "Qxd4",
+     "Ne7",
+     "Nc3"
+    ]
+   },
+   {
+    "name": "78. Lolli 4...Nxd4 5.Qxd4 d6",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Nxd4",
+     "Nxd4",
+     "Qxd4",
+     "d6",
+     "Nc3",
+     "Nf6"
+    ]
+   },
+   {
+    "name": "79. Lolli 4...Nxd4 5.Qxd4 Qf6",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Nxd4",
+     "Nxd4",
+     "Qxd4",
+     [
+      "Qf6",
+      "Offers a queen trade."
+     ],
+     "e5",
+     "Qb6"
+    ]
+   },
+   {
+    "name": "80. 4...Qh4 (Steinitz Attack against e4)",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Nxd4",
+     [
+      "Qh4",
+      "Attacks e4 aggressively."
+     ],
+     "Nc3",
+     "Bb4",
+     "Be2"
+    ]
+   },
+   {
+    "name": "81. 4...Qh4 5.Nb5",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Nxd4",
+     "Qh4",
+     [
+      "Nb5",
+      "Counter-attacks c7."
+     ],
+     "Bc5",
+     "Qe2"
+    ]
+   },
+   {
+    "name": "82. Scotch Gambit (4.Bc4)",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     [
+      "Bc4",
+      "Sacrifices the d4 pawn for rapid development."
+     ],
+     "Nf6",
+     "O-O",
+     "Nxe4",
+     "Re1",
+     "d5"
+    ]
+   },
+   {
+    "name": "83. Scotch Gambit: 4...Bc5 5.c3",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Bc4",
+     "Bc5",
+     [
+      "c3",
+      "Giuoco Piano / Göring-style build-up."
+     ],
+     "d3",
+     "Qxd3",
+     "Nf6",
+     "O-O"
+    ]
+   },
+   {
+    "name": "84. Scotch Gambit: 4...Bc5 5.c3 dxc3",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Bc4",
+     "Bc5",
+     "c3",
+     "dxc3",
+     "Bxf7+",
+     "Kxf7",
+     "Qd5+"
+    ]
+   },
+   {
+    "name": "85. Scotch Gambit: 4...Bc5 5.c3 Nf6 6.e5",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Bc4",
+     "Bc5",
+     "c3",
+     "Nf6",
+     "e5",
+     "d5",
+     "Bb5"
+    ]
+   },
+   {
+    "name": "86. Scotch Gambit: 4...Bc5 5.O-O Nf6 6.e5",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Bc4",
+     "Bc5",
+     "O-O",
+     "Nf6",
+     "e5",
+     "d5",
+     "exf6"
+    ]
+   },
+   {
+    "name": "87. Scotch Gambit: 4...Bc5 5.O-O d6",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Bc4",
+     "Bc5",
+     "O-O",
+     "d6",
+     "c3",
+     "Bg4"
+    ]
+   },
+   {
+    "name": "88. Scotch Gambit: 4...Bc5 5.Ng5 Nh6",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Bc4",
+     "Bc5",
+     "Ng5",
+     "Nh6",
+     "Nxf7",
+     "Nxf7",
+     "Bxf7+"
+    ]
+   },
+   {
+    "name": "89. Scotch Gambit: 4...Bc5 5.Ng5 Ne5",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Bc4",
+     "Bc5",
+     "Ng5",
+     "Ne5",
+     "Bb3",
+     "h6"
+    ]
+   },
+   {
+    "name": "90. Scotch Gambit: 4...Bc5 5.b4",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Bc4",
+     "Bc5",
+     [
+      "b4",
+      "Evans-style gambit wing push."
+     ],
+     "Bxb4+",
+     "c3"
+    ]
+   },
+   {
+    "name": "91. Scotch Gambit: 4...Bc5 5.Nxd4",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Bc4",
+     "Bc5",
+     "Nxd4",
+     "Nxd4",
+     "O-O"
+    ]
+   },
+   {
+    "name": "92. Scotch Gambit: 4...Bc5 5.Bg5",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Bc4",
+     "Bc5",
+     "Bg5",
+     "Nge7",
+     "O-O"
+    ]
+   },
+   {
+    "name": "93. Scotch Gambit: 4...Nf6 5.e5",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Bc4",
+     "Nf6",
+     [
+      "e5",
+      "Attacks the knight immediately."
+     ],
+     "d5",
+     "Bb5",
+     "Ne4",
+     "Nxd4"
+    ]
+   },
+   {
+    "name": "94. Göring Gambit (4.c3)",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     [
+      "c3",
+      "Offers a second pawn to open lines."
+     ],
+     "dxc3",
+     "Nxc3",
+     "Bb4",
+     "Bc4"
+    ]
+   },
+   {
+    "name": "95. Göring Gambit Declined (4...Nf6)",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "c3",
+     [
+      "Nf6",
+      "Avoids the gambit complications."
+     ],
+     "e5",
+     "Ne4",
+     "cxd4",
+     "d5"
+    ]
+   },
+   {
+    "name": "96. Göring Gambit: 4...d3",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "c3",
+     [
+      "d3",
+      "Drives a wedge pawn to d3."
+     ],
+     "Bxd3",
+     "Bc5",
+     "O-O",
+     "d6"
+    ]
+   },
+   {
+    "name": "97. Göring Gambit: 5...d5",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "c3",
+     "dxc3",
+     "Nxc3",
+     [
+      "d5",
+      "Returns the pawn to activate pieces."
+     ],
+     "exd5",
+     "Nf6",
+     "Bc4"
+    ]
+   },
+   {
+    "name": "98. Göring Gambit: 4...dxc3 5.Nxc3 Bb4 6.Bc4 d6",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "c3",
+     "dxc3",
+     "Nxc3",
+     "Bb4",
+     "Bc4",
+     "d6",
+     "O-O"
+    ]
+   },
+   {
+    "name": "99. Göring Gambit: 4...dxc3 5.Nxc3 Bb4 6.Bc4 Nf6",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "c3",
+     "dxc3",
+     "Nxc3",
+     "Bb4",
+     "Bc4",
+     "Nf6",
+     "O-O"
+    ]
+   },
+   {
+    "name": "100. Göring Gambit: 4...dxc3 5.Nxc3 Bc5",
+    "moves": [
+     "e4",
+     "e5",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "c3",
+     "dxc3",
+     "Nxc3",
+     "Bc5",
+     "Bc4",
+     "d6"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kings-gambit",
+  "title": "King's Gambit",
+  "level": "intermediate",
+  "category": "Open Games",
+  "summary": "A pawn sacrifice for the centre and the f-file.",
+  "history": "The favourite opening of the Romantic era of the 19th century.",
+  "ideas": [
+   "f4 lures the e5 pawn away from the centre.",
+   "White aims for d4 and an open f-file.",
+   "The cost is a weaker white king."
+  ],
+  "plans": {
+   "white": [
+    "d4, Bxf4 and castle to use the f-file."
+   ],
+   "black": [
+    "Return the pawn at the right time with ...d5.",
+    "Target the e1-h4 diagonal."
+   ]
+  },
+  "mistakes": [
+   "Allowing ...Qh4+ without an answer.",
+   "Clinging to the extra pawn and falling behind in development."
+  ],
+  "tactics": [
+   "Checks on h4",
+   "Sacrifices on f7"
+  ],
+  "lines": [
+   {
+    "name": "1. Accepted: 3.Nf3 g5 4.h4 g4 5.Ne5 (Kieseritzky)",
+    "moves": [
+     "e4",
+     "e5",
+     [
+      "f4",
+      "The King's Gambit: a wing pawn for central control."
+     ],
+     [
+      "exf4",
+      "Accepted."
+     ],
+     [
+      "Nf3",
+      "Stops the ...Qh4+ check."
+     ],
+     [
+      "g5",
+      "Holds the f4 pawn."
+     ],
+     [
+      "h4",
+      "Attacks the pawn chain immediately."
+     ],
+     [
+      "g4",
+      "Advances with tempo."
+     ],
+     [
+      "Ne5",
+      "The Kieseritzky: the knight takes a strong central post."
+     ],
+     [
+      "Nf6",
+      "Develops and hits e4."
+     ],
+     [
+      "d4",
+      "White builds the centre."
+     ],
+     [
+      "d6",
+      "Challenges the knight."
+     ],
+     [
+      "Nd3",
+      "Retreats while eyeing f4."
+     ],
+     "Nxe4",
+     [
+      "Bxf4",
+      "White regains the pawn with active pieces."
+     ]
+    ]
+   },
+   {
+    "name": "2. Declined: 2...Bc5 (Classical)",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     [
+      "Bc5",
+      "Declines and uses the weakened a7-g1 diagonal."
+     ],
+     [
+      "Nf3",
+      "Note that fxe5?? would lose to ...Qh4+."
+     ],
+     [
+      "d6",
+      "Now e5 is safely defended."
+     ],
+     [
+      "c3",
+      "Prepares d4 to shut out the bishop."
+     ],
+     "Nf6",
+     "d4",
+     "exd4",
+     "cxd4",
+     [
+      "Bb4+",
+      "Black gains time with check."
+     ]
+    ]
+   },
+   {
+    "name": "3. Kieseritzky: 5...Nf6 6.Bc4 d5 7.exd5 Bd6",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "exf4",
+     "Nf3",
+     "g5",
+     "h4",
+     "g4",
+     "Ne5",
+     "Nf6",
+     [
+      "Bc4",
+      "Attacks f7 immediately."
+     ],
+     [
+      "d5",
+      "Blocks the diagonal."
+     ],
+     "exd5",
+     [
+      "Bd6",
+      "Prepares to capture on e5."
+     ]
+    ]
+   },
+   {
+    "name": "4. Kieseritzky: 5...Nf6 6.Bc4 d5 7.exd5 Bg7",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "exf4",
+     "Nf3",
+     "g5",
+     "h4",
+     "g4",
+     "Ne5",
+     "Nf6",
+     "Bc4",
+     "d5",
+     "exd5",
+     [
+      "Bg7",
+      "Prepares ...O-O and keeps pressure on the centre."
+     ],
+     "d4",
+     "O-O"
+    ]
+   },
+   {
+    "name": "5. Kieseritzky: 5...Nf6 6.Nxg4",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "exf4",
+     "Nf3",
+     "g5",
+     "h4",
+     "g4",
+     "Ne5",
+     "Nf6",
+     [
+      "Nxg4",
+      "Trades knight for pawn and attacks Nf6."
+     ],
+     "Nxe4",
+     "d3",
+     "Ng3"
+    ]
+   },
+   {
+    "name": "6. Kieseritzky: 5...Nf6 6.d4 d6 7.Nd3 Nxe4 8.Bxf4 Qe7",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "exf4",
+     "Nf3",
+     "g5",
+     "h4",
+     "g4",
+     "Ne5",
+     "Nf6",
+     "d4",
+     "d6",
+     "Nd3",
+     "Nxe4",
+     "Bxf4",
+     [
+      "Qe7",
+      "Pins the knight/eyes discovered checks."
+     ],
+     "Qe2"
+    ]
+   },
+   {
+    "name": "7. Kieseritzky: 5...d6 (Berlin Defence)",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "exf4",
+     "Nf3",
+     "g5",
+     "h4",
+     "g4",
+     "Ne5",
+     [
+      "d6",
+      "Immediate challenge to the knight."
+     ],
+     "Nxg4",
+     "Nf6",
+     "Nxf6+",
+     "Qxf6"
+    ]
+   },
+   {
+    "name": "8. Kieseritzky: 5...d5 (Brentano Defence)",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "exf4",
+     "Nf3",
+     "g5",
+     "h4",
+     "g4",
+     "Ne5",
+     [
+      "d5",
+      "Central counter-strike."
+     ],
+     "exd5",
+     "Nf6",
+     "d4"
+    ]
+   },
+   {
+    "name": "9. Kieseritzky: 5...h5 (Long Whip)",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "exf4",
+     "Nf3",
+     "g5",
+     "h4",
+     "g4",
+     "Ne5",
+     [
+      "h5",
+      "Holds the g4 pawn solidly."
+     ],
+     "Bc4",
+     "Nh6",
+     "d4"
+    ]
+   },
+   {
+    "name": "10. Kieseritzky: 5...Be7",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "exf4",
+     "Nf3",
+     "g5",
+     "h4",
+     "g4",
+     "Ne5",
+     [
+      "Be7",
+      "Threatens ...Bxh4+."
+     ],
+     "Bc4",
+     "Bxh4+",
+     "Kf1"
+    ]
+   },
+   {
+    "name": "11. Kieseritzky: 5...Nc6 (Rice/Paulsen)",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "exf4",
+     "Nf3",
+     "g5",
+     "h4",
+     "g4",
+     "Ne5",
+     [
+      "Nc6",
+      "Develops and challenges e5."
+     ],
+     "Nxc6",
+     "dxc6",
+     "d4"
+    ]
+   },
+   {
+    "name": "12. Allgaier Gambit (5.Ng5)",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "exf4",
+     "Nf3",
+     "g5",
+     "h4",
+     "g4",
+     [
+      "Ng5",
+      "Offers the knight for a fierce kingside attack."
+     ],
+     "h6",
+     "Nxf7",
+     "Kxf7",
+     "d4"
+    ]
+   },
+   {
+    "name": "13. Allgaier: 5...h6 6.Nxf7 Kxf7 7.Bc4+",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "exf4",
+     "Nf3",
+     "g5",
+     "h4",
+     "g4",
+     "Ng5",
+     "h6",
+     "Nxf7",
+     "Kxf7",
+     [
+      "Bc4+",
+      "Drags the king further into the open."
+     ],
+     "d5",
+     "Bxd5+"
+    ]
+   },
+   {
+    "name": "14. Allgaier: 5...h6 6.Nxf7 Kxf7 7.Qxg4",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "exf4",
+     "Nf3",
+     "g5",
+     "h4",
+     "g4",
+     "Ng5",
+     "h6",
+     "Nxf7",
+     "Kxf7",
+     [
+      "Qxg4",
+      "Regains a pawn and eyes f4."
+     ],
+     "Nf6",
+     "Qxf4"
+    ]
+   },
+   {
+    "name": "15. Muzio Gambit (4.Bc4 g4 5.O-O)",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "exf4",
+     "Nf3",
+     "g5",
+     [
+      "Bc4",
+      "Ignores ...g4 to build rapid attacking play."
+     ],
+     "g4",
+     [
+      "O-O",
+      "Sacrifices the knight on f3."
+     ],
+     "gxf3",
+     "Qxf3"
+    ]
+   },
+   {
+    "name": "16. Muzio: 5...gxf3 6.Qxf3 Qf6",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "exf4",
+     "Nf3",
+     "g5",
+     "Bc4",
+     "g4",
+     "O-O",
+     "gxf3",
+     "Qxf3",
+     [
+      "Qf6",
+      "Guards f7 and prepares ...Qd4+."
+     ],
+     "e5",
+     "Qxe5"
+    ]
+   },
+   {
+    "name": "17. Muzio: 5...gxf3 6.Qxf3 Bh6",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "exf4",
+     "Nf3",
+     "g5",
+     "Bc4",
+     "g4",
+     "O-O",
+     "gxf3",
+     "Qxf3",
+     [
+      "Bh6",
+      "Defends f4 solidly."
+     ],
+     "d4"
+    ]
+   },
+   {
+    "name": "18. Muzio: 5...gxf3 6.Qxf3 Qe7",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "exf4",
+     "Nf3",
+     "g5",
+     "Bc4",
+     "g4",
+     "O-O",
+     "gxf3",
+     "Qxf3",
+     [
+      "Qe7",
+      "Defends f7 and threatens ...Qc5+."
+     ],
+     "d4"
+    ]
+   },
+   {
+    "name": "19. Double Muzio Gambit",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "exf4",
+     "Nf3",
+     "g5",
+     "Bc4",
+     "g4",
+     "O-O",
+     "gxf3",
+     "Qxf3",
+     "Qf6",
+     "e5",
+     "Qxe5",
+     [
+      "Bxf7+",
+      "Sacrifices a second piece!"
+     ],
+     "Kxf7",
+     "d4"
+    ]
+   },
+   {
+    "name": "20. Wild Muzio (5.Bxf7+)",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "exf4",
+     "Nf3",
+     "g5",
+     "Bc4",
+     "g4",
+     [
+      "Bxf7+",
+      "Immediate bishop sacrifice."
+     ],
+     "Kxf7",
+     "Ne5+",
+     "Ke8"
+    ]
+   },
+   {
+    "name": "21. Salvio Gambit (4.Bc4 g4 5.Ne5)",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "exf4",
+     "Nf3",
+     "g5",
+     "Bc4",
+     "g4",
+     [
+      "Ne5",
+      "Allows ...Qh4+."
+     ],
+     "Qh4+",
+     "Kf1",
+     "Nf6"
+    ]
+   },
+   {
+    "name": "22. Lolli Gambit (4.Bc4 g4 5.Bxf7+)",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "exf4",
+     "Nf3",
+     "g5",
+     "Bc4",
+     "g4",
+     "Bxf7+",
+     "Kxf7",
+     "O-O",
+     "gxf3",
+     "Qxf3"
+    ]
+   },
+   {
+    "name": "23. Ghulam Kassim Gambit (4.Bc4 g4 5.d4)",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "exf4",
+     "Nf3",
+     "g5",
+     "Bc4",
+     "g4",
+     [
+      "d4",
+      "Central sacrifice instead of castling."
+     ],
+     "gxf3",
+     "Qxf3",
+     "d5"
+    ]
+   },
+   {
+    "name": "24. McDonnell Gambit (4.Bc4 g4 5.Nc3)",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "exf4",
+     "Nf3",
+     "g5",
+     "Bc4",
+     "g4",
+     [
+      "Nc3",
+      "Offers the knight from c3."
+     ],
+     "gxf3",
+     "Qxf3"
+    ]
+   },
+   {
+    "name": "25. Philidor Gambit (4.Bc4 g4 5.h4)",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "exf4",
+     "Nf3",
+     "g5",
+     "Bc4",
+     "g4",
+     [
+      "h4",
+      "Attacks the g4 pawn chain."
+     ],
+     "gxf3",
+     "Qxf3"
+    ]
+   },
+   {
+    "name": "26. Modern / Fischer Defence (3...d6)",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "exf4",
+     "Nf3",
+     [
+      "d6",
+      "Fischer's solid refutation idea preventing ...Qh4+ issues."
+     ],
+     "d4",
+     "g5",
+     "h4",
+     "g4"
+    ]
+   },
+   {
+    "name": "27. Fischer: 3...d6 4.Bc4 h6 5.d4 g5",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "exf4",
+     "Nf3",
+     "d6",
+     "Bc4",
+     [
+      "h6",
+      "Prepares ...g5 without allowing h4."
+     ],
+     "d4",
+     "g5",
+     "O-O"
+    ]
+   },
+   {
+    "name": "28. Fischer: 3...d6 4.d4 g5 5.Nc3",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "exf4",
+     "Nf3",
+     "d6",
+     "d4",
+     "g5",
+     [
+      "Nc3",
+      "Develops flexibly."
+     ],
+     "Bg7",
+     "g3"
+    ]
+   },
+   {
+    "name": "29. Fischer: 3...d6 4.d4 g5 5.h4 g4 6.Ng1",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "exf4",
+     "Nf3",
+     "d6",
+     "d4",
+     "g5",
+     "h4",
+     "g4",
+     [
+      "Ng1",
+      "Retreats knight safely to recapture f4."
+     ],
+     "Bh6"
+    ]
+   },
+   {
+    "name": "30. Fischer: 3...d6 4.h4",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "exf4",
+     "Nf3",
+     "d6",
+     [
+      "h4",
+      "Prevents ...g5 immediately."
+     ],
+     "Nf6",
+     "Nc3"
+    ]
+   },
+   {
+    "name": "31. Schallopp Defence (3...Nf6)",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "exf4",
+     "Nf3",
+     [
+      "Nf6",
+      "Counter-attacks e4 immediately."
+     ],
+     "e5",
+     "Nh5",
+     "d4",
+     "d6"
+    ]
+   },
+   {
+    "name": "32. Schallopp: 4.e5 Nh5 5.Qe2",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "exf4",
+     "Nf3",
+     "Nf6",
+     "e5",
+     "Nh5",
+     [
+      "Qe2",
+      "Prevents ...d5 tricks and prepares d4."
+     ],
+     "Be7",
+     "d4"
+    ]
+   },
+   {
+    "name": "33. Schallopp: 4.e5 Nh5 5.Bc4",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "exf4",
+     "Nf3",
+     "Nf6",
+     "e5",
+     "Nh5",
+     [
+      "Bc4",
+      "Eyes f7."
+     ],
+     "d5",
+     "exd6"
+    ]
+   },
+   {
+    "name": "34. Schallopp: 4.Nc3",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "exf4",
+     "Nf3",
+     "Nf6",
+     [
+      "Nc3",
+      "Defends e4 solidly."
+     ],
+     "d5",
+     "exd5",
+     "Nxd5"
+    ]
+   },
+   {
+    "name": "35. Cunningham Defence (3...Be7)",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "exf4",
+     "Nf3",
+     [
+      "Be7",
+      "Threatens ...Bh4+."
+     ],
+     "Bc4",
+     "Bh4+",
+     "Kf1"
+    ]
+   },
+   {
+    "name": "36. Cunningham: 4.Bc4 Nf6",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "exf4",
+     "Nf3",
+     "Be7",
+     "Bc4",
+     [
+      "Nf6",
+      "Modern solid reply."
+     ],
+     "e5",
+     "Ng4"
+    ]
+   },
+   {
+    "name": "37. Cunningham: 4.h4",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "exf4",
+     "Nf3",
+     "Be7",
+     [
+      "h4",
+      "Stops ...Bh4+ immediately."
+     ],
+     "Nf6",
+     "Nc3"
+    ]
+   },
+   {
+    "name": "38. Cunningham: 4.Nc3",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "exf4",
+     "Nf3",
+     "Be7",
+     "Nc3",
+     "Bh4+",
+     "Ke2"
+    ]
+   },
+   {
+    "name": "39. Becker Defence (3...h6)",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "exf4",
+     "Nf3",
+     [
+      "h6",
+      "Prepares ...g5 cleanly."
+     ],
+     "d4",
+     "g5",
+     "b3"
+    ]
+   },
+   {
+    "name": "40. Becker: 4.b3",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "exf4",
+     "Nf3",
+     "h6",
+     [
+      "b3",
+      "Prepares Bb2 targeting the kingside."
+     ],
+     "d5",
+     "exd5"
+    ]
+   },
+   {
+    "name": "41. Becker: 4.Bc4 d6 5.d4 g5",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "exf4",
+     "Nf3",
+     "h6",
+     "Bc4",
+     "d6",
+     "d4",
+     "g5",
+     "O-O"
+    ]
+   },
+   {
+    "name": "42. MacLeod Defence (3...Nc6)",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "exf4",
+     "Nf3",
+     [
+      "Nc6",
+      "Defends e5 ideas and develops."
+     ],
+     "d4",
+     "d5",
+     "exd5"
+    ]
+   },
+   {
+    "name": "43. MacLeod: 4.Bc4",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "exf4",
+     "Nf3",
+     "Nc6",
+     "Bc4",
+     "g5",
+     "h4"
+    ]
+   },
+   {
+    "name": "44. Gianutio Countergambit (3...f5)",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "exf4",
+     "Nf3",
+     [
+      "f5",
+      "Sharp counter-gambit."
+     ],
+     "exf5",
+     "Nf6",
+     "d4"
+    ]
+   },
+   {
+    "name": "45. Hanstein Gambit (4.Bc4 Bg7 5.O-O)",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "exf4",
+     "Nf3",
+     "g5",
+     "Bc4",
+     "Bg7",
+     [
+      "O-O",
+      "Classic solid attack."
+     ],
+     "d6",
+     "d4",
+     "h6"
+    ]
+   },
+   {
+    "name": "46. Philidor-Hanstein (4.Bc4 Bg7 5.d4 d6 6.O-O h6)",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "exf4",
+     "Nf3",
+     "g5",
+     "Bc4",
+     "Bg7",
+     "d4",
+     "d6",
+     "O-O",
+     "h6",
+     "c3"
+    ]
+   },
+   {
+    "name": "47. Quaade Gambit (4.Nc3)",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "exf4",
+     "Nf3",
+     "g5",
+     [
+      "Nc3",
+      "Develops before h4 or Bc4."
+     ],
+     "g4",
+     "Ne5"
+    ]
+   },
+   {
+    "name": "48. Quaade: 4.Nc3 Bg7 5.d4",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "exf4",
+     "Nf3",
+     "g5",
+     "Nc3",
+     "Bg7",
+     "d4",
+     "d6"
+    ]
+   },
+   {
+    "name": "49. Rosentreter Gambit (4.d4)",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "exf4",
+     "Nf3",
+     "g5",
+     [
+      "d4",
+      "Central break on move 4."
+     ],
+     "g4",
+     "Ne5"
+    ]
+   },
+   {
+    "name": "50. Sorensen Gambit (4.d4 g4 5.Ne5)",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "exf4",
+     "Nf3",
+     "g5",
+     "d4",
+     "g4",
+     "Ne5",
+     "Qh4+",
+     "Kd2"
+    ]
+   },
+   {
+    "name": "51. Bishop's Gambit (3.Bc4)",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "exf4",
+     [
+      "Bc4",
+      "Allows ...Qh4+ to gain rapid development later."
+     ],
+     "Qh4+",
+     "Kf1",
+     "Nf6"
+    ]
+   },
+   {
+    "name": "52. Bishop's Gambit: 3...d5",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "exf4",
+     "Bc4",
+     [
+      "d5",
+      "Returns the pawn immediately."
+     ],
+     "Bxd5",
+     "Nf6",
+     "Nc3"
+    ]
+   },
+   {
+    "name": "53. Bishop's Gambit: 3...Nf6",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "exf4",
+     "Bc4",
+     [
+      "Nf6",
+      "Modern main reply."
+     ],
+     "Nc3",
+     "c6",
+     "Nf3"
+    ]
+   },
+   {
+    "name": "54. Bishop's Gambit: 3...Qh4+ 4.Kf1 d6",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "exf4",
+     "Bc4",
+     "Qh4+",
+     "Kf1",
+     "d6",
+     "Nf3",
+     "Qh5"
+    ]
+   },
+   {
+    "name": "55. Bishop's Gambit: 3...Qh4+ 4.Kf1 g5",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "exf4",
+     "Bc4",
+     "Qh4+",
+     "Kf1",
+     "g5",
+     "Nc3",
+     "Bg7"
+    ]
+   },
+   {
+    "name": "56. Bishop's Gambit: 3...Qh4+ 4.Kf1 d5",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "exf4",
+     "Bc4",
+     "Qh4+",
+     "Kf1",
+     "d5",
+     "Bxd5",
+     "Nf6"
+    ]
+   },
+   {
+    "name": "57. Bishop's Gambit: 3...f5",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "exf4",
+     "Bc4",
+     [
+      "f5",
+      "Sharp counter-gambit."
+     ],
+     "Qe2",
+     "Qh4+",
+     "Kd1"
+    ]
+   },
+   {
+    "name": "58. Bishop's Gambit: 3...Nc6",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "exf4",
+     "Bc4",
+     "Nc6",
+     "Nf3",
+     "g5"
+    ]
+   },
+   {
+    "name": "59. Bishop's Gambit: 3...b5",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "exf4",
+     "Bc4",
+     "b5",
+     "Bxb5",
+     "Qh4+"
+    ]
+   },
+   {
+    "name": "60. Bishop's Gambit: 3...d6",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "exf4",
+     "Bc4",
+     "d6",
+     "Nf3",
+     "h6"
+    ]
+   },
+   {
+    "name": "61. King's Gambit Accepted: 3.d4",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "exf4",
+     [
+      "d4",
+      "Central strike immediately."
+     ],
+     "Qh4+",
+     "Ke2",
+     "d5"
+    ]
+   },
+   {
+    "name": "62. King's Gambit Accepted: 3.Nc3",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "exf4",
+     [
+      "Nc3",
+      "Mason/Keres setup."
+     ],
+     "Qh4+",
+     "Ke2",
+     "d6"
+    ]
+   },
+   {
+    "name": "63. King's Gambit Accepted: 3.Qf3",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "exf4",
+     "Qf3",
+     "Nc6",
+     "c3"
+    ]
+   },
+   {
+    "name": "64. King's Gambit Accepted: 3.h4",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "exf4",
+     [
+      "h4",
+      "Stamma's Gambit stopping ...Qh4+."
+     ],
+     "Be7",
+     "Nf3"
+    ]
+   },
+   {
+    "name": "65. King's Gambit Accepted: 3.Be2",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "exf4",
+     [
+      "Be2",
+      "Tartakower/Lesser Bishop's Gambit."
+     ],
+     "Qh4+",
+     "Kf1"
+    ]
+   },
+   {
+    "name": "66. King's Gambit Accepted: 3.Nh3",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "exf4",
+     [
+      "Nh3",
+      "Rare sideline eyeing f4."
+     ],
+     "d5",
+     "Nxf4"
+    ]
+   },
+   {
+    "name": "67. King's Gambit Accepted: 3.Nf3 d5 (Abbazia)",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "exf4",
+     "Nf3",
+     [
+      "d5",
+      "Returns the pawn for central equality."
+     ],
+     "exd5",
+     "Nf6",
+     "Bc4"
+    ]
+   },
+   {
+    "name": "68. Abbazia: 3.Nf3 d5 4.exd5 Qxd5",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "exf4",
+     "Nf3",
+     "d5",
+     "exd5",
+     "Qxd5",
+     "Nc3",
+     "Qe6+"
+    ]
+   },
+   {
+    "name": "69. Abbazia: 3.Nf3 d5 4.exd5 Nf6 5.Bb5+",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "exf4",
+     "Nf3",
+     "d5",
+     "exd5",
+     "Nf6",
+     [
+      "Bb5+",
+      "Checks to disrupt Black's coordination."
+     ],
+     "c6",
+     "dxc6"
+    ]
+   },
+   {
+    "name": "70. Abbazia: 3.Nf3 d5 4.exd5 Bd6",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "exf4",
+     "Nf3",
+     "d5",
+     "exd5",
+     "Bd6",
+     "d4",
+     "Ne7"
+    ]
+   },
+   {
+    "name": "71. Declined: 2...Bc5 3.Nf3 d6 4.c3",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "Bc5",
+     "Nf3",
+     "d6",
+     [
+      "c3",
+      "Prepares d4."
+     ],
+     "Nf6",
+     "d4",
+     "exd4",
+     "cxd4"
+    ]
+   },
+   {
+    "name": "72. Declined: 2...Bc5 3.Nf3 d6 4.Nc3",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "Bc5",
+     "Nf3",
+     "d6",
+     [
+      "Nc3",
+      "Develops naturally."
+     ],
+     "Nf6",
+     "Bc4",
+     "Nc6"
+    ]
+   },
+   {
+    "name": "73. Declined: 2...Bc5 3.Nf3 d6 4.Bc4",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "Bc5",
+     "Nf3",
+     "d6",
+     "Bc4",
+     "Nf6",
+     "d3",
+     "Nc6"
+    ]
+   },
+   {
+    "name": "74. Declined: 2...Bc5 3.Nf3 d6 4.d4",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "Bc5",
+     "Nf3",
+     "d6",
+     [
+      "d4",
+      "Immediate central break."
+     ],
+     "exd4",
+     "Nxd4"
+    ]
+   },
+   {
+    "name": "75. Declined: 2...Bc5 3.Nf3 d6 4.fxe5",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "Bc5",
+     "Nf3",
+     "d6",
+     "fxe5",
+     "dxe5",
+     "c3",
+     "Nf6"
+    ]
+   },
+   {
+    "name": "76. Declined: 2...Bc5 3.Nf3 d6 4.b4",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "Bc5",
+     "Nf3",
+     "d6",
+     [
+      "b4",
+      "Evans-style distraction."
+     ],
+     "Bxb4",
+     "c3"
+    ]
+   },
+   {
+    "name": "77. Declined: 2...Bc5 3.Nc3",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "Bc5",
+     "Nc3",
+     "d6",
+     "Nf3"
+    ]
+   },
+   {
+    "name": "78. Declined: 2...Bc5 3.d3",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "Bc5",
+     "d3",
+     "d6",
+     "Nf3"
+    ]
+   },
+   {
+    "name": "79. Declined: 2...Bc5 3.c3",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "Bc5",
+     "c3",
+     "d5",
+     "exd5"
+    ]
+   },
+   {
+    "name": "80. Declined: 2...Bc5 3.Nf3 d5",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "Bc5",
+     "Nf3",
+     [
+      "d5",
+      "Sharp alternative to ...d6."
+     ],
+     "exd5",
+     "e4"
+    ]
+   },
+   {
+    "name": "81. Falkbeer Countergambit (2...d5)",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     [
+      "d5",
+      "Aggressive counter-gambit declining f4."
+     ],
+     "exd5",
+     [
+      "e4",
+      "Cramping White's kingside."
+     ],
+     "d3",
+     "Nf6"
+    ]
+   },
+   {
+    "name": "82. Falkbeer: 3.exd5 e4 4.d3 Nf6 5.dxe4",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "d5",
+     "exd5",
+     "e4",
+     "d3",
+     "Nf6",
+     "dxe4",
+     "Nxe4",
+     "Nf3"
+    ]
+   },
+   {
+    "name": "83. Falkbeer: 3.exd5 e4 4.Nc3",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "d5",
+     "exd5",
+     "e4",
+     "Nc3",
+     "Nf6",
+     "Qe2"
+    ]
+   },
+   {
+    "name": "84. Falkbeer: 3.exd5 e4 4.Bb5+",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "d5",
+     "exd5",
+     "e4",
+     "Bb5+",
+     "c6",
+     "dxc6"
+    ]
+   },
+   {
+    "name": "85. Falkbeer: 3.exd5 exf4 (Modern)",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "d5",
+     "exd5",
+     [
+      "exf4",
+      "Transposes to KGA Abbazia."
+     ],
+     "Nf3",
+     "Nf6"
+    ]
+   },
+   {
+    "name": "86. Falkbeer: 3.exd5 c6",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "d5",
+     "exd5",
+     [
+      "c6",
+      "Nimzowitsch's gambit line."
+     ],
+     "Nc3",
+     "exf4"
+    ]
+   },
+   {
+    "name": "87. Falkbeer: 3.Nf3",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "d5",
+     [
+      "Nf3",
+      "Avoids 3.exd5 e4."
+     ],
+     "dxe4",
+     "Nxe5"
+    ]
+   },
+   {
+    "name": "88. Falkbeer: 3.fxe5",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "d5",
+     [
+      "fxe5",
+      "Loses to ...Qh4+!"
+     ],
+     "Qh4+",
+     "g3",
+     "Qxe4+"
+    ]
+   },
+   {
+    "name": "89. Declined: 2...Nc6 (Queen's Knight Defence)",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "Nc6",
+     "Nf3",
+     "exf4",
+     "d4"
+    ]
+   },
+   {
+    "name": "90. Declined: 2...Nc6 3.Nf3 d6",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "Nc6",
+     "Nf3",
+     "d6",
+     "Bb5",
+     "Bd7"
+    ]
+   },
+   {
+    "name": "91. Declined: 2...Nf6 (Miles/Schallopp Declined)",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "Nf6",
+     "fxe5",
+     "Nxe4",
+     "Nf3"
+    ]
+   },
+   {
+    "name": "92. Declined: 2...d6 (Philidor Declined)",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "d6",
+     "Nf3",
+     "Nf6",
+     "Nc3"
+    ]
+   },
+   {
+    "name": "93. Declined: 2...d6 3.Nf3 Bg4",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "d6",
+     "Nf3",
+     "Bg4",
+     "Bc4",
+     "Nc6"
+    ]
+   },
+   {
+    "name": "94. Declined: 2...d6 3.Nf3 exf4",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "d6",
+     "Nf3",
+     [
+      "exf4",
+      "Transposes to Fischer Defence."
+     ],
+     "d4"
+    ]
+   },
+   {
+    "name": "95. Declined: 2...Qf6 (Norwalde Variation)",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "Qf6",
+     "Nc3",
+     "exf4",
+     "d4"
+    ]
+   },
+   {
+    "name": "96. Declined: 2...c6 (Mafia/Rare)",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "c6",
+     "Nf3",
+     "d5",
+     "exd5"
+    ]
+   },
+   {
+    "name": "97. Declined: 2...Qh4+ (Keene's Defence)",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     [
+      "Qh4+",
+      "Forces g3 immediately."
+     ],
+     "g3",
+     "Qe7",
+     "fxe5"
+    ]
+   },
+   {
+    "name": "98. Declined: 2...f5 (Panteldakis Countergambit)",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     [
+      "f5",
+      "Mirrors the gambit."
+     ],
+     "exf5",
+     "Qe7"
+    ]
+   },
+   {
+    "name": "99. Declined: 2...Be7 (Adelaide)",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "Be7",
+     "Nf3",
+     "exf4",
+     "Bc4"
+    ]
+   },
+   {
+    "name": "100. Declined: 2...Bc5 3.Nf3 d6 4.c3 Bg4 5.fxe5",
+    "moves": [
+     "e4",
+     "e5",
+     "f4",
+     "Bc5",
+     "Nf3",
+     "d6",
+     "c3",
+     "Bg4",
+     "fxe5",
+     "dxe5",
+     "Qa4+"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "vienna-game",
+  "title": "Vienna Game",
+  "level": "beginner",
+  "category": "Open Games",
+  "summary": "Develop the queen's knight first and keep f4 in reserve.",
+  "history": "Studied in the 19th century by Carl Hamppe and Wilhelm Steinitz in Vienna, combining solid central control with sharp f4 attacking ideas.",
+  "ideas": [
+   "Nc3 supports e4 and keeps the f-pawn free.",
+   "A delayed f4 gives a safer King's Gambit.",
+   "Black's best answer is usually a quick ...d5."
+  ],
+  "plans": {
+   "white": [
+    "f4 to open the f-file, or a quiet g3 set-up."
+   ],
+   "black": [
+    "Counter in the centre with ...Nf6 and ...d5."
+   ]
+  },
+  "mistakes": [
+   "Black answering 3.f4 with 3...exf4, which lets 4.e5 chase the knight home."
+  ],
+  "tactics": [
+   "e5 advance against the f6 knight",
+   "Qh5 threats against f7"
+  ],
+  "lines": [
+   {
+    "name": "1. Vienna Gambit (Mainline)",
+    "moves": [
+     "e4",
+     "e5",
+     [
+      "Nc3",
+      "The Vienna: flexible and solid."
+     ],
+     [
+      "Nf6",
+      "The most active reply."
+     ],
+     [
+      "f4",
+      "The Vienna Gambit."
+     ],
+     [
+      "d5",
+      "Strike back in the centre rather than take."
+     ],
+     [
+      "fxe5",
+      "White gains space."
+     ],
+     [
+      "Nxe4",
+      "The knight occupies a strong square."
+     ],
+     [
+      "Nf3",
+      "Develops and stops ...Qh4+."
+     ],
+     "Be7",
+     "d4",
+     [
+      "O-O",
+      "Black is safe and will break with ...c5 or ...f6."
+     ]
+    ]
+   },
+   {
+    "name": "2. Bishop System with ...Nc6",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     [
+      "Nc6",
+      "Solid development."
+     ],
+     [
+      "Bc4",
+      "Aims at f7."
+     ],
+     "Nf6",
+     [
+      "d3",
+      "Supports e4."
+     ],
+     [
+      "Na5",
+      "Hunts the strong bishop."
+     ],
+     "Nge2",
+     "Nxc4",
+     [
+      "dxc4",
+      "The doubled pawns control d5."
+     ]
+    ]
+   },
+   {
+    "name": "3. Vienna Gambit: 3...d5 4.fxe5 Nxe4 5.Qf3",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Nf6",
+     "f4",
+     "d5",
+     "fxe5",
+     "Nxe4",
+     [
+      "Qf3",
+      "Attacks the knight and eyes d5."
+     ],
+     "Nxc3",
+     "bxc3",
+     "Be7",
+     "d4"
+    ]
+   },
+   {
+    "name": "4. Vienna Gambit: 3...d5 4.fxe5 Nxe4 5.Nf3 Nc6 6.Bb5",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Nf6",
+     "f4",
+     "d5",
+     "fxe5",
+     "Nxe4",
+     "Nf3",
+     "Nc6",
+     [
+      "Bb5",
+      "Pins the knight and speeds castling."
+     ],
+     "Nxc3",
+     "bxc3",
+     "Be7"
+    ]
+   },
+   {
+    "name": "5. Vienna Gambit: 3...d5 4.fxe5 Nxe4 5.Nf3 Bg4",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Nf6",
+     "f4",
+     "d5",
+     "fxe5",
+     "Nxe4",
+     "Nf3",
+     [
+      "Bg4",
+      "Pins the f3 knight immediately."
+     ],
+     "Qe2",
+     "Nxc3",
+     "dxc3"
+    ]
+   },
+   {
+    "name": "6. Vienna Gambit: 3...d5 4.d3",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Nf6",
+     "f4",
+     "d5",
+     [
+      "d3",
+      "Declines the sharp Nxe4 capture."
+     ],
+     "dxe4",
+     "fxe5",
+     "Ng4",
+     "Nxe4"
+    ]
+   },
+   {
+    "name": "7. Vienna Gambit: 3...exf4 (Accepted)",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Nf6",
+     "f4",
+     [
+      "exf4",
+      "Accepts the pawn."
+     ],
+     [
+      "e5",
+      "Drives the knight back."
+     ],
+     [
+      "Qe7",
+      "Pins the e5 pawn."
+     ],
+     "Qe2",
+     "Ng8"
+    ]
+   },
+   {
+    "name": "8. Vienna Gambit: 3...exf4 4.e5 Ng8 5.Nf3 d6",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Nf6",
+     "f4",
+     "exf4",
+     "e5",
+     "Ng8",
+     "Nf3",
+     [
+      "d6",
+      "Undermines the e5 wedge."
+     ],
+     "d4",
+     "dxe5",
+     "Nxe5"
+    ]
+   },
+   {
+    "name": "9. Vienna Gambit: 3...exf4 4.e5 Qe7 5.Qe2 Ng8 6.Nf3",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Nf6",
+     "f4",
+     "exf4",
+     "e5",
+     "Qe7",
+     "Qe2",
+     "Ng8",
+     [
+      "Nf3",
+      "Develops and prepares d4."
+     ],
+     "Nc6",
+     "d4"
+    ]
+   },
+   {
+    "name": "10. Vienna Gambit: 3...Bc5",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Nf6",
+     "f4",
+     [
+      "Bc5",
+      "Targets f2 and e4."
+     ],
+     "fxe5",
+     "Nxe4",
+     "Qg4",
+     "Nf2"
+    ]
+   },
+   {
+    "name": "11. Pierce Gambit (3...Nc6 4.f4 exf4)",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Nc6",
+     "f4",
+     "exf4",
+     "Nf3",
+     "g5",
+     "Bc4",
+     "g4",
+     "O-O"
+    ]
+   },
+   {
+    "name": "12. Vienna Gambit: 3...Nc6 4.f4 d5",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Nc6",
+     "f4",
+     "d5",
+     "fxe5",
+     "dxe4",
+     "Nf3",
+     "Be7",
+     "d4"
+    ]
+   },
+   {
+    "name": "13. Hamppe-Allgaier / 3...Nc6 4.f4 Bc5",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Nc6",
+     "f4",
+     "Bc5",
+     "Nf3",
+     "d6",
+     "Bc4",
+     "Nf6"
+    ]
+   },
+   {
+    "name": "14. Hamppe-Muzio Setup",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Nc6",
+     "f4",
+     "exf4",
+     "Nf3",
+     "g5",
+     "Bc4",
+     "g4",
+     "O-O",
+     "gxf3",
+     "Qxf3"
+    ]
+   },
+   {
+    "name": "15. Max Lange Defence (3...Bc5 4.Nf3 d6)",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Bc5",
+     "Nf3",
+     [
+      "d6",
+      "Solidly defends e5."
+     ],
+     "Bc4",
+     "Nf6",
+     "d3",
+     "O-O"
+    ]
+   },
+   {
+    "name": "16. Max Lange Defence: 4...Nf6 5.Nxe5",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Bc5",
+     "Nf3",
+     "Nf6",
+     [
+      "Nxe5",
+      "Tactical grab."
+     ],
+     "Nc6",
+     "Nxc6",
+     "dxc6"
+    ]
+   },
+   {
+    "name": "17. Max Lange Defence: 4...Nf6 5.Bc4 O-O",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Bc5",
+     "Nf3",
+     "Nf6",
+     "Bc4",
+     "O-O",
+     "d3",
+     "d6",
+     "O-O"
+    ]
+   },
+   {
+    "name": "18. Max Lange Defence: 4...Nf6 5.d4 exd4 6.Nxd4",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Bc5",
+     "Nf3",
+     "Nf6",
+     "d4",
+     "exd4",
+     "Nxd4",
+     "O-O",
+     "Be3"
+    ]
+   },
+   {
+    "name": "19. Stanley Variation (3.Bc4 Nf6 4.f4)",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Nf6",
+     "Bc4",
+     "Bc5",
+     [
+      "f4",
+      "Combines the bishop and gambit."
+     ],
+     "d5",
+     "exd5",
+     "exf4"
+    ]
+   },
+   {
+    "name": "20. Stanley Variation: 4...Nc6 5.d3 Bb4",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Nf6",
+     "Bc4",
+     "Nc6",
+     "d3",
+     [
+      "Bb4",
+      "Pins c3 and eyes e4."
+     ],
+     "Nf3",
+     "d6",
+     "O-O"
+    ]
+   },
+   {
+    "name": "21. Stanley Variation: 4...d6 5.Nf3 Be7",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Nf6",
+     "Bc4",
+     "d6",
+     "Nf3",
+     [
+      "Be7",
+      "Solid defence."
+     ],
+     "O-O",
+     "O-O"
+    ]
+   },
+   {
+    "name": "22. Frankenstein-Dracula Variation",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Nf6",
+     "Bc4",
+     [
+      "Nxe4",
+      "Ultra-sharp counter-attack."
+     ],
+     "Qh5",
+     "Nd6",
+     "Bb3",
+     "Nc6",
+     "Nb5"
+    ]
+   },
+   {
+    "name": "23. Frankenstein-Dracula: 5.Qh5 Qe7 6.Nf3",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Nf6",
+     "Bc4",
+     "Nxe4",
+     "Qh5",
+     "Qe7",
+     "Nf3",
+     "Nxc3",
+     "dxc3"
+    ]
+   },
+   {
+    "name": "24. Frankenstein-Dracula: 5.Qh5 Nd6 6.Bb3 Nc6 7.Nf3 g6",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Nf6",
+     "Bc4",
+     "Nxe4",
+     "Qh5",
+     "Nd6",
+     "Bb3",
+     "Nc6",
+     "Nf3",
+     "g6",
+     "Nxe5"
+    ]
+   },
+   {
+    "name": "25. Frankenstein-Dracula: 3...Nxe4 4.Nf3",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Nf6",
+     "Bc4",
+     "Nxe4",
+     [
+      "Nf3",
+      "Avoids the 5.Qh5 fireworks."
+     ],
+     "Nxc3",
+     "dxc3",
+     "f6",
+     "O-O",
+     "Nc6"
+    ]
+   },
+   {
+    "name": "26. Copycat Variation (3...Nc6 4.Bc4 Bc5)",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Nc6",
+     "Bc4",
+     [
+      "Bc5",
+      "Mirrors White's setup."
+     ],
+     "Qg4",
+     "Qf6",
+     "Nd5",
+     "Qxf2+"
+    ]
+   },
+   {
+    "name": "27. Copycat: 4.Qg4 Nf6 5.Qxg7 Rg8 6.Qh6",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Nc6",
+     "Bc4",
+     "Bc5",
+     "Qg4",
+     "Nf6",
+     "Qxg7",
+     "Rg8",
+     "Qh6"
+    ]
+   },
+   {
+    "name": "28. Paulsen Variation (3...g6)",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     [
+      "g6",
+      "Fianchettoes the dark-squared bishop."
+     ],
+     "Bc4",
+     "Bg7",
+     "d3",
+     "Ne7",
+     "f4"
+    ]
+   },
+   {
+    "name": "29. Paulsen Variation: 4.f4 exf4 5.Nf3",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "g6",
+     "f4",
+     "exf4",
+     "Nf3",
+     "Bg7",
+     "Bc4",
+     "Ne7"
+    ]
+   },
+   {
+    "name": "30. Paulsen Variation: 4.d4 exd4 5.Qxd4",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "g6",
+     "d4",
+     "exd4",
+     "Qxd4",
+     "Nf6",
+     "Bg5",
+     "Bg7"
+    ]
+   },
+   {
+    "name": "31. Mieses Variation (3...d6)",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     [
+      "d6",
+      "Solid Philidor-style reply."
+     ],
+     "f4",
+     "Nf6",
+     "Nf3",
+     "Be7",
+     "Bc4"
+    ]
+   },
+   {
+    "name": "32. Mieses 3...d6 4.Bc4 Nf6 5.d3",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "d6",
+     "Bc4",
+     "Nf6",
+     "d3",
+     "Be7",
+     "f4",
+     "O-O"
+    ]
+   },
+   {
+    "name": "33. Mieses 3...d6 4.Nf3 Nc6 5.d4",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "d6",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Nxd4",
+     "Nf6"
+    ]
+   },
+   {
+    "name": "34. Omikron Gambit (3...Bc5 4.Qg4)",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Bc5",
+     "Qg4",
+     "Nf6",
+     "Qxg7",
+     "Rg8",
+     "Qh6",
+     "Bxf2+"
+    ]
+   },
+   {
+    "name": "35. Giraffe Attack (3...Nf6 4.f4 d5 5.fxe5 Nxe4 6.Nf3 Be7)",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Nf6",
+     "f4",
+     "d5",
+     "fxe5",
+     "Nxe4",
+     "Nf3",
+     "Be7",
+     "Qe2",
+     "Nxc3",
+     "dxc3"
+    ]
+   },
+   {
+    "name": "36. Giraffe 6.Qf3 Nxc3 7.bxc3 Be7 8.d4",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Nf6",
+     "f4",
+     "d5",
+     "fxe5",
+     "Nxe4",
+     "Qf3",
+     "Nxc3",
+     "bxc3",
+     "Be7",
+     "d4"
+    ]
+   },
+   {
+    "name": "37. Vienna Four Knights (3...Nf6 4.Nf3 Nc6)",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Nf6",
+     "Nf3",
+     [
+      "Nc6",
+      "Transposes into Four Knights."
+     ],
+     "Bb5",
+     "Bb4",
+     "O-O",
+     "O-O"
+    ]
+   },
+   {
+    "name": "38. Vienna Four Knights: 4...Bb4",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Nf6",
+     "Nf3",
+     "Bb4",
+     "Bc4",
+     "O-O",
+     "O-O",
+     "d6"
+    ]
+   },
+   {
+    "name": "39. Vienna Three Knights (3...Nf6 4.g3)",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Nf6",
+     "g3",
+     "d5",
+     "exd5",
+     "Nxd5",
+     "Bg2"
+    ]
+   },
+   {
+    "name": "40. Vienna with 3.g3 (Mainline)",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Nc6",
+     [
+      "g3",
+      "Quiet fianchetto setup."
+     ],
+     "Nf6",
+     "Bg2",
+     "Bc5",
+     "d3",
+     "O-O"
+    ]
+   },
+   {
+    "name": "41. Vienna with 3.g3 Bc5 4.Bg2 d6",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Nc6",
+     "g3",
+     "Bc5",
+     "Bg2",
+     "d6",
+     "Nge2",
+     "Nf6",
+     "O-O"
+    ]
+   },
+   {
+    "name": "42. Vienna with 3.g3 Bc5 4.Bg2 Nf6",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Nc6",
+     "g3",
+     "Bc5",
+     "Bg2",
+     "Nf6",
+     "d3",
+     "d6",
+     "Nf3"
+    ]
+   },
+   {
+    "name": "43. Vienna with 3.g3 Nc6 4.Bg2 Bc5 5.Nge2",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Nf6",
+     "g3",
+     "Nc6",
+     "Bg2",
+     "Bc5",
+     "Nge2",
+     "O-O"
+    ]
+   },
+   {
+    "name": "44. Vienna with 3.Nf3 Nc6 4.d4 exd4 5.Nxd4",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Nf6",
+     "Nf3",
+     "Nc6",
+     "d4",
+     "exd4",
+     "Nxd4",
+     "Bb4"
+    ]
+   },
+   {
+    "name": "45. Vienna with 3.Nf3 Nf6 4.Nxe5",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Nc6",
+     "Nf3",
+     "Nf6",
+     "Nxe5",
+     "Nxe5",
+     "d4",
+     "Nc6",
+     "d5"
+    ]
+   },
+   {
+    "name": "46. Vienna with 3.d4 exd4 4.Qxd4",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Nf6",
+     [
+      "d4",
+      "Immediate central challenge."
+     ],
+     "exd4",
+     "Qxd4",
+     "Nc6",
+     "Qe3"
+    ]
+   },
+   {
+    "name": "47. Vienna with 3.d3",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Nc6",
+     [
+      "d3",
+      "Solid slow build-up."
+     ],
+     "Nf6",
+     "f4",
+     "d5",
+     "Nf3"
+    ]
+   },
+   {
+    "name": "48. Vienna with 3.Bc4 Bc5 4.Qg4",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Nc6",
+     "Bc4",
+     "Bc5",
+     "Qg4",
+     "Qf6",
+     "Nd5",
+     "Qxf2+"
+    ]
+   },
+   {
+    "name": "49. Bishop System: 3...Nc6 4.Bc4 Bc5 5.Qg4",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Nc6",
+     "Bc4",
+     "Bc5",
+     "Qg4",
+     "g6",
+     "Qg3",
+     "Nf6"
+    ]
+   },
+   {
+    "name": "50. Bishop System: 3...Nc6 4.Bc4 Bc5 5.d3 d6",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Nc6",
+     "Bc4",
+     "Bc5",
+     "d3",
+     "d6",
+     "f4",
+     "Nf6",
+     "Nf3"
+    ]
+   },
+   {
+    "name": "51. Bishop System: 3...Nc6 4.Bc4 Bc5 5.Nf3 Nf6 6.d3",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Nc6",
+     "Bc4",
+     "Bc5",
+     "Nf3",
+     "Nf6",
+     "d3",
+     "d6",
+     "O-O"
+    ]
+   },
+   {
+    "name": "52. Bishop System: 3...Nc6 4.Bc4 Bc5 5.Nf3 Nf6 6.O-O",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Nc6",
+     "Bc4",
+     "Bc5",
+     "Nf3",
+     "Nf6",
+     "O-O",
+     "O-O",
+     "d3"
+    ]
+   },
+   {
+    "name": "53. Bishop System: 3...Nc6 4.Bc4 Nf6 5.d3 Bb4 6.Bg5",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Nc6",
+     "Bc4",
+     "Nf6",
+     "d3",
+     "Bb4",
+     "Bg5",
+     "h6",
+     "Bh4"
+    ]
+   },
+   {
+    "name": "54. Bishop System: 3...Nc6 4.Bc4 Nf6 5.d3 Na5 6.Nge2",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Nc6",
+     "Bc4",
+     "Nf6",
+     "d3",
+     "Na5",
+     "Nge2",
+     "Nxc4",
+     "dxc4"
+    ]
+   },
+   {
+    "name": "55. Bishop System: 3...Nc6 4.Bc4 Nf6 5.d3 Na5 6.Bb3",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Nc6",
+     "Bc4",
+     "Nf6",
+     "d3",
+     "Na5",
+     "Bb3",
+     "Nxb3",
+     "axb3"
+    ]
+   },
+   {
+    "name": "56. Bishop System: 3...Nc6 4.Bc4 Nf6 5.d3 Bc5 6.f4",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Nc6",
+     "Bc4",
+     "Nf6",
+     "d3",
+     "Bc5",
+     "f4",
+     "d6",
+     "Nf3"
+    ]
+   },
+   {
+    "name": "57. Bishop System: 3...Nc6 4.Bc4 Nf6 5.d3 d6 6.f4 Na5",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Nc6",
+     "Bc4",
+     "Nf6",
+     "d3",
+     "d6",
+     "f4",
+     "Na5",
+     "Nf3"
+    ]
+   },
+   {
+    "name": "58. Bishop System: 3...Nc6 4.Bc4 Nf6 5.d3 d6 6.f4 Bg4",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Nc6",
+     "Bc4",
+     "Nf6",
+     "d3",
+     "d6",
+     "f4",
+     "Bg4",
+     "Nf3"
+    ]
+   },
+   {
+    "name": "59. Bishop System: 3...Nc6 4.Bc4 Nf6 5.d3 d6 6.f4 Be6",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Nc6",
+     "Bc4",
+     "Nf6",
+     "d3",
+     "d6",
+     "f4",
+     "Be6",
+     "Bb5"
+    ]
+   },
+   {
+    "name": "60. Bishop System: 3...Nc6 4.Bc4 Nf6 5.d3 d6 6.f4 Qe7",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Nc6",
+     "Bc4",
+     "Nf6",
+     "d3",
+     "d6",
+     "f4",
+     "Qe7",
+     "Nf3"
+    ]
+   },
+   {
+    "name": "61. Vienna Gambit: 3...Nf6 4.f4 d5 5.fxe5 Nxe4 6.Nf3 Be7 7.Qe2",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Nf6",
+     "f4",
+     "d5",
+     "fxe5",
+     "Nxe4",
+     "Nf3",
+     "Be7",
+     "Qe2",
+     "Nxc3",
+     "dxc3"
+    ]
+   },
+   {
+    "name": "62. Vienna Gambit: 3...Nf6 4.f4 d5 5.fxe5 Nxe4 6.Nf3 Be7 7.Bd3",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Nf6",
+     "f4",
+     "d5",
+     "fxe5",
+     "Nxe4",
+     "Nf3",
+     "Be7",
+     "Bd3",
+     "Nxc3",
+     "dxc3"
+    ]
+   },
+   {
+    "name": "63. Vienna Gambit: 3...Nf6 4.f4 d5 5.fxe5 Nxe4 6.Nf3 Nc6 7.Bb5",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Nf6",
+     "f4",
+     "d5",
+     "fxe5",
+     "Nxe4",
+     "Nf3",
+     "Nc6",
+     "Bb5",
+     "Be7"
+    ]
+   },
+   {
+    "name": "64. Vienna Gambit: 3...Nf6 4.f4 d5 5.fxe5 Nxe4 6.Nf3 Nc6 7.Qe2",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Nf6",
+     "f4",
+     "d5",
+     "fxe5",
+     "Nxe4",
+     "Nf3",
+     "Nc6",
+     "Qe2",
+     "Nxc3"
+    ]
+   },
+   {
+    "name": "65. Vienna Gambit: 3...Nf6 4.f4 d5 5.fxe5 Nxe4 6.Nf3 Bb4",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Nf6",
+     "f4",
+     "d5",
+     "fxe5",
+     "Nxe4",
+     "Nf3",
+     "Bb4",
+     "Qe2"
+    ]
+   },
+   {
+    "name": "66. Vienna Gambit: 3...Nf6 4.f4 d5 5.fxe5 Nxe4 6.Nf3 Nxc3",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Nf6",
+     "f4",
+     "d5",
+     "fxe5",
+     "Nxe4",
+     "Nf3",
+     "Nxc3",
+     "dxc3"
+    ]
+   },
+   {
+    "name": "67. Vienna Gambit: 3...Nf6 4.f4 d5 5.fxe5 Nxe4 6.d3",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Nf6",
+     "f4",
+     "d5",
+     "fxe5",
+     "Nxe4",
+     "d3",
+     "Nxc3",
+     "bxc3"
+    ]
+   },
+   {
+    "name": "68. Vienna Gambit: 3...Nf6 4.f4 d5 5.fxe5 Nxe4 6.Qf3",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Nf6",
+     "f4",
+     "d5",
+     "fxe5",
+     "Nxe4",
+     "Qf3",
+     "f5"
+    ]
+   },
+   {
+    "name": "69. Vienna Gambit: 3...Nf6 4.f4 d5 5.fxe5",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Nf6",
+     "f4",
+     "d5",
+     "fxe5",
+     "Nxe4",
+     "Nf3"
+    ]
+   },
+   {
+    "name": "70. Vienna Gambit: 3...Nf6 4.f4 d5 5.d3",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Nf6",
+     "f4",
+     "d5",
+     "d3",
+     "Bb4"
+    ]
+   },
+   {
+    "name": "71. Vienna Gambit: 3...Nf6 4.f4 exf4 5.e5 Ng8 6.Nf3 d6",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Nf6",
+     "f4",
+     "exf4",
+     "e5",
+     "Ng8",
+     "Nf3",
+     "d6",
+     "Qe2"
+    ]
+   },
+   {
+    "name": "72. Vienna Gambit: 3...Nf6 4.f4 exf4 5.e5 Ng8 6.Nf3 Nc6",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Nf6",
+     "f4",
+     "exf4",
+     "e5",
+     "Ng8",
+     "Nf3",
+     "Nc6",
+     "d4"
+    ]
+   },
+   {
+    "name": "73. Vienna Gambit: 3...Nf6 4.f4 exf4 5.e5 Ng8 6.Nf3 g5",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Nf6",
+     "f4",
+     "exf4",
+     "e5",
+     "Ng8",
+     "Nf3",
+     "g5",
+     "h4"
+    ]
+   },
+   {
+    "name": "74. Vienna Gambit: 3...Nf6 4.f4 exf4 5.e5 Qe7 6.Qe2 Ng8",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Nf6",
+     "f4",
+     "exf4",
+     "e5",
+     "Qe7",
+     "Qe2",
+     "Ng8",
+     "Nf3"
+    ]
+   },
+   {
+    "name": "75. Vienna Gambit: 3...Nf6 4.f4 exf4 5.e5 Qe7 6.Qe2 Ng8",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Nf6",
+     "f4",
+     "exf4",
+     "e5",
+     "Qe7",
+     "Qe2",
+     "Ng8",
+     "Nf3"
+    ]
+   },
+   {
+    "name": "76. Vienna Gambit: 3...Nf6 4.f4 exf4 5.e5 Ng4 6.Nf3",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Nf6",
+     "f4",
+     "exf4",
+     "e5",
+     "Ng4",
+     "Nf3",
+     "Nc6"
+    ]
+   },
+   {
+    "name": "77. Vienna Gambit: 3...Nf6 4.f4 exf4 5.e5 Ng4 6.Nf3 d6",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Nf6",
+     "f4",
+     "exf4",
+     "e5",
+     "Ng4",
+     "Nf3",
+     "d6",
+     "exd6"
+    ]
+   },
+   {
+    "name": "78. Vienna Gambit: 3...Nf6 4.f4 exf4 5.Nf3 d5 6.exd5",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Nf6",
+     "f4",
+     "exf4",
+     "Nf3",
+     "d5",
+     "exd5",
+     "Nxd5"
+    ]
+   },
+   {
+    "name": "79. Vienna Gambit: 3...Nf6 4.f4 exf4 5.Nf3 Bb4",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Nf6",
+     "f4",
+     "exf4",
+     "Nf3",
+     "Bb4",
+     "e5"
+    ]
+   },
+   {
+    "name": "80. Vienna Gambit: 3...Nf6 4.f4 exf4 5.Nf3 Be7",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Nf6",
+     "f4",
+     "exf4",
+     "Nf3",
+     "Be7",
+     "e5"
+    ]
+   },
+   {
+    "name": "81. Vienna Gambit: 3...Nf6 4.f4 exf4 5.Bc4",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Nf6",
+     "f4",
+     "exf4",
+     "Bc4",
+     "Bb4"
+    ]
+   },
+   {
+    "name": "82. Vienna Gambit: 3...Nf6 4.f4 exf4 5.d4",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Nf6",
+     "f4",
+     "exf4",
+     "d4",
+     "Bb4"
+    ]
+   },
+   {
+    "name": "83. Vienna Gambit: 3...Nf6 4.f4 Nc6 5.fxe5 Nxe5 6.d4",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Nf6",
+     "f4",
+     "Nc6",
+     "fxe5",
+     "Nxe5",
+     "d4",
+     "Ng6"
+    ]
+   },
+   {
+    "name": "84. Vienna Gambit: 3...Nf6 4.f4 Nc6 5.Nf3 exf4",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Nf6",
+     "f4",
+     "Nc6",
+     "Nf3",
+     "exf4",
+     "e5"
+    ]
+   },
+   {
+    "name": "85. Vienna Gambit: 3...Nf6 4.f4 Bc5 5.fxe5 Ng8 6.Nf3",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Nf6",
+     "f4",
+     "Bc5",
+     "fxe5",
+     "Ng8",
+     "Nf3",
+     "d6"
+    ]
+   },
+   {
+    "name": "86. Vienna Gambit: 3...Nf6 4.f4 Bc5 5.Nf3 d6",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Nf6",
+     "f4",
+     "Bc5",
+     "Nf3",
+     "d6",
+     "Bc4"
+    ]
+   },
+   {
+    "name": "87. Vienna Gambit: 3...Nf6 4.f4 Bc5 5.Nf3 O-O",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Nf6",
+     "f4",
+     "Bc5",
+     "Nf3",
+     "O-O",
+     "fxe5"
+    ]
+   },
+   {
+    "name": "88. Vienna Gambit: 3...Nf6 4.f4 d6 5.Nf3",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Nf6",
+     "f4",
+     "d6",
+     "Nf3",
+     "Be7"
+    ]
+   },
+   {
+    "name": "89. Vienna Gambit: 3...Nf6 4.f4 d6 5.Nf3 Nc6",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Nf6",
+     "f4",
+     "d6",
+     "Nf3",
+     "Nc6",
+     "Bc4"
+    ]
+   },
+   {
+    "name": "90. Vienna Gambit: 3...Nf6 4.f4 d6 5.Nf3 exf4",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Nf6",
+     "f4",
+     "d6",
+     "Nf3",
+     "exf4",
+     "d4"
+    ]
+   },
+   {
+    "name": "91. Vienna Gambit: 3...Nf6 4.f4 Qe7 5.fxe5 Qxe5",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Nf6",
+     "f4",
+     "Qe7",
+     "fxe5",
+     "Qxe5",
+     "Nf3"
+    ]
+   },
+   {
+    "name": "92. Vienna Gambit: 3...Nf6 4.f4 Qe7 5.Nf3",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Nf6",
+     "f4",
+     "Qe7",
+     "Nf3",
+     "exf4"
+    ]
+   },
+   {
+    "name": "93. Vienna with 3...Be7 (Solid)",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Be7",
+     "Nf3",
+     "Nf6",
+     "d4",
+     "exd4"
+    ]
+   },
+   {
+    "name": "94. Vienna with 3...Be7 4.Bc4 Nf6 5.d3",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Be7",
+     "Bc4",
+     "Nf6",
+     "d3",
+     "O-O"
+    ]
+   },
+   {
+    "name": "95. Vienna with 3...Bb4 (Hybrid)",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Bb4",
+     "Nf3",
+     "Nf6",
+     "Bc4"
+    ]
+   },
+   {
+    "name": "96. Vienna with 3...Bb4 4.Qg4 Nf6 5.Qxg7",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Bb4",
+     "Qg4",
+     "Nf6",
+     "Qxg7",
+     "Rg8"
+    ]
+   },
+   {
+    "name": "97. Vienna with 3.g3 d5 4.exd5 Nxd5",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Nf6",
+     "g3",
+     "d5",
+     "exd5",
+     "Nxd5",
+     "Bg2",
+     "Nxc3",
+     "bxc3"
+    ]
+   },
+   {
+    "name": "98. Vienna with 3...d5 4.Nf3 d4 5.Ne2",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "d5",
+     "Nf3",
+     "d4",
+     "Ne2",
+     "Nc6"
+    ]
+   },
+   {
+    "name": "99. Vienna with 3...Nc6 4.Bc4 Nf6 5.d3 Bb4",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Nc6",
+     "Bc4",
+     "Nf6",
+     "d3",
+     "Bb4",
+     "Ne2"
+    ]
+   },
+   {
+    "name": "100. Vienna with 3...Nc6 4.Bc4 Bc5 5.Qg4 Kf8",
+    "moves": [
+     "e4",
+     "e5",
+     "Nc3",
+     "Nc6",
+     "Bc4",
+     "Bc5",
+     "Qg4",
+     "Kf8",
+     "Qd1"
+    ]
+   }
+  ]
+ }
+]

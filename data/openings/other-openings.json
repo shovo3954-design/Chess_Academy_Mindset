@@ -1,0 +1,34 @@
+[
+{"id":"english-opening","title":"English Opening","level":"intermediate","category":"Other Openings","summary":"Control d5 from the flank with 1.c4.",
+"ideas":["c4, Nc3 and g3 clamp the light squares.","Often a Sicilian with colours reversed.","Flexible transpositions."],
+"plans":{"white":["Queenside expansion with b4."],"black":["...d5 for freedom, or a kingside advance."]},
+"mistakes":["Playing without a central plan and drifting."],"tactics":["Long diagonal pressure on b7"],
+"lines":[
+{"name":"Reversed Sicilian","moves":[["c4","The English."],["e5",""],["Nc3",""],["Nf6",""],["Nf3",""],["Nc6",""],["g3",""],["d5","Black takes the centre."],["cxd5",""],["Nxd5",""],["Bg2",""],["Nb6",""],["O-O",""],["Be7",""]]},
+{"name":"Symmetrical","moves":["c4",["c5","Black mirrors."],["Nc3",""],["Nc6",""],["g3",""],["g6",""],["Bg2",""],["Bg7",""],["Nf3",""],["e6",""],["O-O",""],["Nge7",""]]}
+]},
+{"id":"reti-opening","title":"Réti Opening","level":"intermediate","category":"Other Openings","summary":"Pressure the centre from a distance.",
+"history":"Championed by Richard Réti, who beat Capablanca with it in 1924.",
+"ideas":["Nf3 and c4 attack d5 without occupying the centre early.","Fianchetto bishops control central squares.","Strike with d4 or e4 later."],
+"plans":{"white":["g3, Bg2, O-O then pressure d5."],"black":["Hold d5 with ...c6 or ...e6, or advance ...d4."]},
+"mistakes":["Black taking c4 and trying too hard to keep it."],"tactics":["Qa4+ regaining c4"],
+"lines":[
+{"name":"Solid ...c6 set-up","moves":[["Nf3",""],["d5",""],["c4","The Réti gambit idea."],["c6",""],["b3",""],["Nf6",""],["g3",""],["Bf5",""],["Bg2",""],["e6",""],["O-O",""],["Be7",""],["Bb2",""],["O-O",""]]},
+{"name":"Advance ...d4","moves":["Nf3","d5","c4",["d4","Black claims space."],["g3",""],["Nc6",""],["Bg2",""],["e5",""],["d3",""],["Nf6",""],["O-O",""],["Be7",""]]}
+]},
+{"id":"dutch-defense","title":"Dutch Defense","level":"advanced","category":"Other Openings","summary":"1...f5 grabs e4 and plays for a kingside attack.",
+"ideas":["...f5 controls e4.","It loosens Black's king, so development matters.","Choose Stonewall or Leningrad structures."],
+"plans":{"white":["g3 and Bg2; aim for e4."],"black":["Queen to e8-h5 and a kingside attack."]},
+"mistakes":["Neglecting the a2-g8 diagonal.","Leaving e5 weak in the Stonewall without piece cover."],"tactics":["Checks on h5 after ...f5"],
+"lines":[
+{"name":"Stonewall","moves":[["d4",""],["f5","The Dutch."],["g3",""],["Nf6",""],["Bg2",""],["e6",""],["Nf3",""],["d5","The Stonewall formation."],["O-O",""],["Bd6",""],["c4",""],["c6",""]]},
+{"name":"Leningrad","moves":["d4","f5","g3","Nf6","Bg2",["g6","The Leningrad fianchetto."],["Nf3",""],["Bg7",""],["O-O",""],["O-O",""],["c4",""],["d6",""],["Nc3",""],["Qe8","Prepares ...e5."]]}
+]},
+{"id":"benoni-defense","title":"Benoni Defense","level":"advanced","category":"Other Openings","summary":"An unbalanced fight: queenside majority against a central one.",
+"ideas":["...c5 and ...e6 create a queenside pawn majority.","White's central majority wants e5.","The g7 bishop is Black's key piece."],
+"plans":{"white":["e4-e5 break, Nd2-c4 pressure on d6."],"black":["...a6, ...b5 and rook play on the e-file."]},
+"mistakes":["Black allowing e5 unprepared."],"tactics":["...Nxd5 discoveries from g7","The e5 pawn sacrifice"],
+"lines":[
+{"name":"Modern Benoni","moves":[["d4",""],["Nf6",""],["c4",""],["c5","The Benoni challenge."],["d5","Gains space."],["e6",""],["Nc3",""],["exd5",""],["cxd5",""],["d6",""],["e4",""],["g6",""],["Nf3",""],["Bg7",""],["Be2",""],["O-O",""],["O-O",""],["Re8","Pressure on e4."]]}
+]}
+]

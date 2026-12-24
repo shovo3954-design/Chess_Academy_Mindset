@@ -1,0 +1,17 @@
+@media (max-width: 1100px) {
+  .trainer { grid-template-columns: minmax(0, 1fr); }
+  .board-wrap { justify-self: center; }
+}
+@media (max-width: 800px) {
+  .sidebar-toggle { display: none; }
+  :root.sidebar-hidden main { margin: 0; }
+  :root.sidebar-hidden .sidebar.open { display: flex; }
+  .topbar { display: flex; justify-content: space-between; align-items: center; padding: 10px 14px; background: var(--surface); border-bottom: 1px solid var(--line); }
+  .topbar .brand { margin: 0; }
+  .sidebar { display: none; position: static; width: auto; border-right: 0; border-bottom: 1px solid var(--line); }
+  .sidebar.open { display: flex; }
+  .sidebar .brand { display: none; }
+  main { margin-left: 0; padding: 18px 12px 50px; }
+  h1 { font-size: 1.5rem; }
+  .two { grid-template-columns: minmax(0, 1fr); }
+}

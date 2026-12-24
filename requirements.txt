@@ -1,0 +1,7 @@
+Flask>=3.0,<4
+Flask-SQLAlchemy>=3.1,<4
+Flask-Migrate>=4.0,<5
+SQLAlchemy>=2.0.36,<3
+psycopg[binary]>=3.2,<4
+gunicorn>=23,<28
+chess>=1.11,<3

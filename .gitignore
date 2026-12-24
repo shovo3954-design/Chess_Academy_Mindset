@@ -1,0 +1,12 @@
+instance/
+*.db
+*.db-journal
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+node_modules/
+*.zip

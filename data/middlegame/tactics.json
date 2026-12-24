@@ -1,0 +1,59 @@
+[
+{"id":"forks","title":"Forks","level":"beginner","category":"Tactical Patterns","summary":"One piece attacks two targets at once.",
+"intro":"A fork works because your opponent can only answer one threat per move. Knights are the classic forking piece: nothing can block them.",
+"ideas":["Look for loose pieces and an exposed king.","Forks that include check are the most forcing.","Before playing it, ask whether the forking piece can be captured."],
+"exercises":[
+{"fen":"r3k3/8/8/3N4/8/8/8/4K3 w - - 0 1","prompt":"White to move: win material.","solution":["Nc7+"],"hint":"Which square attacks both the king and the rook?","why":"Nc7+ checks the king and attacks a8. The king must move, so the rook falls."},
+{"fen":"4k3/8/8/2n1b3/8/2P5/3P4/4K3 w - - 0 1","prompt":"White to move: use a pawn.","solution":["d4"],"hint":"Attack two minor pieces with one pawn push.","why":"d4 hits both minor pieces and c3 supports it, so capturing on d4 does not save both."}],
+"review":[{"q":"Why is a fork with check so strong?","options":["The check must be answered first","It always wins the queen","Checks cannot be blocked"],"answer":0,"why":"The reply is forced to deal with the check, leaving the other target."}]},
+{"id":"pins","title":"Pins","level":"beginner","category":"Tactical Patterns","summary":"A piece cannot move without exposing something more valuable.",
+"intro":"An absolute pin is against the king: the pinned piece may not legally leave the line. A relative pin is against another piece.",
+"ideas":["Only bishops, rooks and queens can pin.","Attack a pinned piece again, ideally with a pawn.","A pinned piece is a poor defender."],
+"exercises":[
+{"fen":"4k3/8/8/4q3/8/8/5K2/R7 w - - 0 1","prompt":"White to move: pin the queen.","solution":["Re1"],"hint":"Line a rook up with the black queen and king.","why":"The queen is pinned to the king. It can only capture the defended rook, winning queen for rook."}],
+"review":[{"q":"What makes a pin absolute?","options":["The pinned piece shields the king","The pinned piece is a queen","The pinner is defended"],"answer":0,"why":"Exposing your own king is illegal."}]},
+{"id":"skewers","title":"Skewers","level":"beginner","category":"Tactical Patterns","summary":"Attack the valuable piece first and collect what stands behind it.",
+"intro":"A skewer is a pin in reverse: the more valuable piece is in front and has to move.",
+"ideas":["Kings and queens on one line invite skewers.","Skewers with check are forcing."],
+"exercises":[
+{"fen":"4q3/8/8/4k3/8/8/8/R5K1 w - - 0 1","prompt":"White to move: win the queen.","solution":["Re1+"],"hint":"King and queen share a file.","why":"The king must step off the e-file and Rxe8 follows."},
+{"fen":"8/1q6/8/3k4/8/8/4B3/6K1 w - - 0 1","prompt":"White to move: use the bishop.","solution":["Bf3+"],"hint":"Find the diagonal that holds king and queen.","why":"The king is checked and the queen behind it on b7 is lost."}],
+"review":[{"q":"In a skewer, which piece stands in front?","options":["The more valuable one","The less valuable one","A pawn"],"answer":0,"why":"It moves away and exposes the piece behind."}]},
+{"id":"discovered-attacks","title":"Discovered Attacks","level":"intermediate","category":"Tactical Patterns","summary":"Move one piece to unmask another.",
+"intro":"When the front piece moves, the piece behind it suddenly attacks. The front piece is then free to make its own threat.",
+"ideas":["A discovered check lets the moving piece go almost anywhere.","Look for your bishops and rooks hidden behind your own pieces."],
+"exercises":[
+{"fen":"7k/8/8/q7/3N4/8/1B6/6K1 w - - 0 1","prompt":"White to move: discover a check and hit the queen.","solution":["Nc6+"],"accept":[["Nb3+"]],"hint":"Move the knight so that it also attacks a5.","why":"Black must answer the bishop's check, so the knight wins the queen."}],
+"review":[{"q":"Why is a discovered check dangerous?","options":["The moving piece gets a free threat","It cannot be answered","It is always mate"],"answer":0,"why":"The opponent must deal with the check while the other piece does damage."}]},
+{"id":"back-rank","title":"Back-Rank Combinations","level":"beginner","category":"Tactical Patterns","summary":"A king trapped behind its own pawns.",
+"intro":"Castled kings often have no escape square. A single rook or queen on the last rank can then be mate.",
+"ideas":["Make luft (an escape square) before it matters.","Count the defenders of the back rank."],
+"exercises":[
+{"fen":"6k1/5ppp/8/8/8/8/5PPP/4R1K1 w - - 0 1","prompt":"White to move: mate in one.","solution":["Re8#"],"hint":"The king has no flight square.","why":"The pawns block every escape and nothing can interpose."},
+{"fen":"2rr2k1/5ppp/8/8/8/8/3R1PPP/3R2K1 w - - 0 1","prompt":"White to move: mate in two.","solution":["Rxd8+","Rxd8","Rxd8#"],"hint":"Two rooks against two defenders, and yours move first.","why":"After the exchange your second rook arrives with mate."}],
+"review":[{"q":"What prevents most back-rank mates?","options":["Giving the king an escape square","Keeping both bishops","Castling queenside"],"answer":0,"why":"A move such as h3 gives the king air."}]},
+{"id":"deflection","title":"Deflection","level":"intermediate","category":"Tactical Patterns","summary":"Force a defender away from its job.",
+"intro":"If one piece is doing vital work, attack it or give it a second job it cannot refuse.",
+"ideas":["Identify what each defender guards.","Checks make the most reliable deflections."],
+"exercises":[
+{"fen":"2r3k1/2P2ppp/8/8/8/8/5PPP/3R2K1 w - - 0 1","prompt":"White to move: get the pawn through.","solution":["Rd8+","Rxd8","cxd8=Q#"],"hint":"The c8 rook is the only blockader.","why":"The rook is dragged off c8 and the pawn promotes with mate."}],
+"review":[{"q":"What is deflection?","options":["Forcing a defender off its duty","Attacking two pieces","Pinning the king"],"answer":0,"why":"The target falls once its guard has left."}]},
+{"id":"decoy","title":"Decoy","level":"intermediate","category":"Tactical Patterns","summary":"Lure a piece onto a fatal square.",
+"intro":"Where deflection pulls a piece away from something, a decoy drags it onto a particular square.",
+"ideas":["A sacrifice that must be accepted is the usual tool.","Calculate the follow-up fork before sacrificing."],
+"exercises":[
+{"fen":"6k1/5pp1/3q4/6N1/8/8/5PP1/6KR w - - 0 1","prompt":"White to move: sacrifice, then fork.","solution":["Rh8+","Kxh8","Nxf7+","Kg8","Nxd6"],"hint":"Put the king on a square where the knight can fork it.","why":"The king is lured to h8, where Nxf7+ forks king and queen."}],
+"review":[{"q":"A decoy mainly...","options":["drags a piece to a bad square","blocks a file","improves a pawn"],"answer":0,"why":"The new square enables the follow-up."}]},
+{"id":"removing-the-defender","title":"Removing the Defender","level":"intermediate","category":"Tactical Patterns","summary":"Capture the guard, then capture what it guarded.",
+"intro":"Sometimes a target is protected by exactly one piece. Trade it off with tempo.",
+"ideas":["A capture with check leaves no time to rescue the target."],
+"exercises":[
+{"fen":"4k3/1p6/2n5/1B2b3/8/8/8/4R1K1 w - - 0 1","prompt":"White to move: win a piece.","solution":["Bxc6+","bxc6","Rxe5+"],"hint":"What protects the e5 bishop?","why":"The knight was the bishop's only guard and it is removed with check."}],
+"review":[{"q":"When does this tactic work best?","options":["When the capture is forcing","In closed positions","Only in endgames"],"answer":0,"why":"Otherwise the opponent can move the target."}]},
+{"id":"zwischenzug","title":"Zwischenzug","level":"advanced","category":"Tactical Patterns","summary":"An in-between move before the expected recapture.",
+"intro":"Before recapturing automatically, look for a check or a bigger threat.",
+"ideas":["'Forced' recaptures are often not forced.","Check every check first."],
+"exercises":[
+{"fen":"3r2k1/5ppp/8/8/8/2b5/1P3PPP/3R2K1 w - - 0 1","prompt":"Black has just taken a piece on c3. Do you have to recapture?","solution":["Rxd8#"],"hint":"Look at the back rank before touching the b-pawn.","why":"The in-between capture is checkmate, far better than bxc3."}],
+"review":[{"q":"What should you do before an obvious recapture?","options":["Look for stronger forcing moves","Recapture at once","Offer a draw"],"answer":0,"why":"An in-between move may change the result."}]}
+]

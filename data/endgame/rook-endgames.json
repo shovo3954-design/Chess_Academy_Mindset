@@ -1,0 +1,24 @@
+[
+{"id":"lucena","title":"Lucena Position: Building a Bridge","level":"advanced","category":"Rook Endgames","summary":"The standard winning technique with a pawn on the seventh.",
+"intro":"Your king is in front of its pawn and the enemy rook checks from behind. Your rook builds a bridge on the fourth rank to block those checks.",
+"ideas":["First push the defending king one file further away.","Lift your rook to the fourth rank.","Walk the king out and block the last check."],
+"exercises":[{"fen":"1K6/1P1k4/8/8/8/8/r7/2R5 w - - 0 1","prompt":"White to move: build the bridge.","solution":["Rd1+","Ke7","Rd4","Ra1","Kc7","Rc1+","Kb6","Rb1+","Kc6","Rc1+","Kb5","Rb1+","Rb4"],"hint":"Check the king away, then lift the rook to the fourth rank.","why":"The rook on b4 blocks the checks and the pawn promotes."}],
+"review":[{"q":"Which rank is the bridge built on?","options":["The fourth","The second","The eighth"],"answer":0,"why":"From there the rook can meet the checks next to the advancing king."}]},
+{"id":"philidor","title":"Philidor Position: the Third-Rank Defence","level":"intermediate","category":"Rook Endgames","summary":"The standard drawing technique.",
+"intro":"Hold your rook on your third rank to stop the enemy king advancing. Once the pawn steps there, drop the rook to the far end and check from behind.",
+"ideas":["Wait on the third rank.","After the pawn advances, the king has no shelter from checks."],
+"exercises":[
+{"fen":"4k3/7r/8/3KP3/8/8/8/R7 b - - 0 1","prompt":"Black to move: set up the defence.","solution":["Rh6"],"hint":"Stop the white king reaching the sixth rank.","why":"The rook on the sixth rank (Black's third) keeps the king out."},
+{"fen":"4k3/R7/4P2r/3K4/8/8/8/8 b - - 0 1","prompt":"The pawn has advanced. Black to move and draw.","solution":["Rh1"],"hint":"Get maximum checking distance.","why":"From h1 the rook checks from behind and the white king cannot hide."}],
+"review":[{"q":"When do you leave the third rank?","options":["When the pawn advances onto it","Immediately","Never"],"answer":0,"why":"Then the king loses its shelter."}]},
+{"id":"rook-behind-pawn","title":"Rooks Belong Behind Passed Pawns","level":"beginner","category":"Rook Endgames","summary":"Tarrasch's rule.",
+"intro":"Behind the pawn your rook gains space with each advance, while a rook in front loses it.",
+"ideas":["This applies to both your own and your opponent's passed pawns."],
+"exercises":[{"fen":"r5k1/8/8/P7/8/8/6K1/5R2 w - - 0 1","prompt":"White to move: support the passed pawn properly.","solution":["Ra1"],"hint":"Get behind the pawn.","why":"The rook on a1 protects the pawn and grows stronger as it advances."}],
+"review":[{"q":"Where does your rook belong?","options":["Behind the passed pawn","In front of it","Far from it"],"answer":0,"why":"Its activity increases as the pawn moves."}]},
+{"id":"cut-off","title":"Cutting Off the King","level":"intermediate","category":"Rook Endgames","summary":"Build a wall with your rook.",
+"intro":"A rook on a file can stop the enemy king from ever reaching your pawn.",
+"ideas":["The further the king is cut off, the easier the win."],
+"exercises":[{"fen":"8/8/2k5/8/8/4P3/4K3/7R w - - 0 1","prompt":"White to move and keep the black king away.","solution":["Rd1"],"hint":"Draw a line between the king and the pawn.","why":"The black king cannot cross the d-file, so White escorts the pawn."}],
+"review":[{"q":"Cutting off means...","options":["denying the king a file or rank","trading rooks","checking forever"],"answer":0,"why":"The king is shut out of the battle."}]}
+]

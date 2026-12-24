@@ -1,0 +1,1170 @@
+[
+ {
+  "id": "caro-kann",
+  "title": "Caro-Kann: Classical and Karpov",
+  "level": "intermediate",
+  "category": "Caro-Kann Defence",
+  "summary": "3.Nc3 dxe4 followed by 4...Bf5 or 4...Nd7.",
+  "ideas": [
+   "Black gets the light-squared bishop outside the pawn chain before playing ...e6.",
+   "The structure c6 and e6 against d4 is very hard to break.",
+   "Black's main break is ...c5, sometimes ...e5.",
+   "Position to remember: after h4-h5 the bishop rests on h7 and is traded on d3."
+  ],
+  "plans": {
+   "white": [
+    "Gain space with h4-h5 and castle queenside.",
+    "Put a knight on e5."
+   ],
+   "black": [
+    "Trade light-squared bishops, then develop with ...e6 and ...Ngf6.",
+    "Break with ...c5 once developed."
+   ]
+  },
+  "mistakes": [
+   "Forgetting ...h6 against h4-h5, so the bishop is trapped.",
+   "4...Nd7 followed by 5.Qe2 Ngf6?? which allows Nd6 mate.",
+   "7...h6?? in the Karpov line allows Nxe6."
+  ],
+  "tactics": [
+   "Smothered mate on d6",
+   "The Nxe6 sacrifice",
+   "Trapping the bishop with h5"
+  ],
+  "lines": [
+   {
+    "name": "1. Classical main line",
+    "moves": [
+     [
+      "e4",
+      "Takes the centre."
+     ],
+     [
+      "c6",
+      "The Caro-Kann: prepares ...d5 while keeping the c8 bishop free."
+     ],
+     [
+      "d4",
+      "White builds the ideal pawn pair."
+     ],
+     [
+      "d5",
+      "Challenges e4 at once."
+     ],
+     [
+      "Nc3",
+      "Defends e4."
+     ],
+     "dxe4",
+     "Nxe4",
+     [
+      "Bf5",
+      "The bishop gets out before ...e6 shuts it in."
+     ],
+     [
+      "Ng3",
+      "Gains time on the bishop."
+     ],
+     "Bg6",
+     [
+      "h4",
+      "Threatens h5, trapping the bishop."
+     ],
+     [
+      "h6",
+      "Creates a retreat on h7."
+     ],
+     "Nf3",
+     [
+      "Nd7",
+      "Stops Ne5."
+     ],
+     "h5",
+     "Bh7",
+     "Bd3",
+     "Bxd3",
+     "Qxd3",
+     "e6",
+     "Bf4",
+     "Qa5+",
+     "Bd2",
+     "Qc7",
+     "O-O-O",
+     "Ngf6"
+    ]
+   },
+   {
+    "name": "2. Classical: quiet development",
+    "moves": [
+     [
+      "e4",
+      "Takes the centre."
+     ],
+     [
+      "c6",
+      "The Caro-Kann: prepares ...d5 while keeping the c8 bishop free."
+     ],
+     [
+      "d4",
+      "White builds the ideal pawn pair."
+     ],
+     [
+      "d5",
+      "Challenges e4 at once."
+     ],
+     [
+      "Nc3",
+      "Defends e4."
+     ],
+     "dxe4",
+     "Nxe4",
+     "Bf5",
+     "Ng3",
+     "Bg6",
+     "Nf3",
+     "Nd7",
+     "Bc4",
+     "e6",
+     "O-O",
+     "Ngf6",
+     "Re1",
+     "Bd6"
+    ]
+   },
+   {
+    "name": "3. Classical: 6.Bc4 and Nf4",
+    "moves": [
+     [
+      "e4",
+      "Takes the centre."
+     ],
+     [
+      "c6",
+      "The Caro-Kann: prepares ...d5 while keeping the c8 bishop free."
+     ],
+     [
+      "d4",
+      "White builds the ideal pawn pair."
+     ],
+     [
+      "d5",
+      "Challenges e4 at once."
+     ],
+     [
+      "Nc3",
+      "Defends e4."
+     ],
+     "dxe4",
+     "Nxe4",
+     "Bf5",
+     "Ng3",
+     "Bg6",
+     "Bc4",
+     "e6",
+     "N1e2",
+     "Nf6",
+     "O-O",
+     "Bd6",
+     "f4",
+     [
+      "Qc7",
+      "Stops f5 ideas and watches the diagonal."
+     ]
+    ]
+   },
+   {
+    "name": "4. Karpov: 4...Nd7",
+    "moves": [
+     [
+      "e4",
+      "Takes the centre."
+     ],
+     [
+      "c6",
+      "The Caro-Kann: prepares ...d5 while keeping the c8 bishop free."
+     ],
+     [
+      "d4",
+      "White builds the ideal pawn pair."
+     ],
+     [
+      "d5",
+      "Challenges e4 at once."
+     ],
+     [
+      "Nc3",
+      "Defends e4."
+     ],
+     "dxe4",
+     "Nxe4",
+     [
+      "Nd7",
+      "Prepares ...Ngf6 without doubled pawns."
+     ],
+     "Ng5",
+     "Ngf6",
+     "Bd3",
+     "e6",
+     "N1f3",
+     "Bd6",
+     "Qe2",
+     "h6",
+     "Ne4",
+     "Nxe4",
+     "Qxe4",
+     "Nf6",
+     "Qe2",
+     "Qc7"
+    ]
+   },
+   {
+    "name": "5. Trap: the smothered mate",
+    "moves": [
+     [
+      "e4",
+      "Takes the centre."
+     ],
+     [
+      "c6",
+      "The Caro-Kann: prepares ...d5 while keeping the c8 bishop free."
+     ],
+     [
+      "d4",
+      "White builds the ideal pawn pair."
+     ],
+     [
+      "d5",
+      "Challenges e4 at once."
+     ],
+     [
+      "Nc3",
+      "Defends e4."
+     ],
+     "dxe4",
+     "Nxe4",
+     "Nd7",
+     [
+      "Qe2",
+      "Looks odd, but sets a trap."
+     ],
+     [
+      "Ngf6",
+      "Walks into it. ...Ndf6 was right."
+     ],
+     [
+      "Nd6#",
+      "The e7 pawn is pinned by the queen."
+     ]
+    ]
+   },
+   {
+    "name": "6. Trap: the e6 sacrifice",
+    "moves": [
+     [
+      "e4",
+      "Takes the centre."
+     ],
+     [
+      "c6",
+      "The Caro-Kann: prepares ...d5 while keeping the c8 bishop free."
+     ],
+     [
+      "d4",
+      "White builds the ideal pawn pair."
+     ],
+     [
+      "d5",
+      "Challenges e4 at once."
+     ],
+     [
+      "Nc3",
+      "Defends e4."
+     ],
+     "dxe4",
+     "Nxe4",
+     "Nd7",
+     "Ng5",
+     "Ngf6",
+     "Bd3",
+     "e6",
+     "N1f3",
+     [
+      "h6",
+      "Too soon: develop the bishop first."
+     ],
+     [
+      "Nxe6",
+      "The sacrifice wrecks Black's king."
+     ],
+     "Qe7",
+     "O-O",
+     "fxe6",
+     "Bg6+",
+     "Kd8",
+     "Bf4"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "caro-kann-tartakower",
+  "title": "Caro-Kann: Tartakower and Bronstein-Larsen",
+  "level": "intermediate",
+  "category": "Caro-Kann Defence",
+  "summary": "4...Nf6 5.Nxf6+: choose how to recapture and play for the structure.",
+  "ideas": [
+   "After 5...exf6 Black has open e- and d-lines and a safe king, but a weaker queenside majority for White to face.",
+   "White's four against three on the queenside can create a passed pawn, so Black wants piece activity.",
+   "5...gxf6 gives an open g-file and more dynamic play, with more risk."
+  ],
+  "plans": {
+   "white": [
+    "Head for an endgame: your queenside majority is the asset.",
+    "Develop with c3, Bd3 and Qc2, aiming at h7."
+   ],
+   "black": [
+    "After ...exf6: ...Bd6, ...O-O, ...Re8, and keep pieces active.",
+    "After ...gxf6: ...Bf5, ...e6, castle long."
+   ]
+  },
+  "mistakes": [
+   "As Black, drifting into a pawn endgame with the doubled f-pawns.",
+   "Allowing the Qc2 and Bd3 battery without ...g6 or ...h6."
+  ],
+  "tactics": [
+   "Checks on the e-file",
+   "The h7 battery",
+   "g-file pressure"
+  ],
+  "lines": [
+   {
+    "name": "1. Tartakower: 6.c3",
+    "moves": [
+     [
+      "e4",
+      "Takes the centre."
+     ],
+     [
+      "c6",
+      "The Caro-Kann: prepares ...d5 while keeping the c8 bishop free."
+     ],
+     [
+      "d4",
+      "White builds the ideal pawn pair."
+     ],
+     [
+      "d5",
+      "Challenges e4 at once."
+     ],
+     [
+      "Nc3",
+      "Defends e4."
+     ],
+     "dxe4",
+     "Nxe4",
+     "Nf6",
+     "Nxf6+",
+     [
+      "exf6",
+      "The Tartakower: fast, open development."
+     ],
+     "c3",
+     "Bd6",
+     "Bd3",
+     "O-O",
+     "Qc2",
+     [
+      "Re8+",
+      "Develops with check."
+     ],
+     "Ne2",
+     "g6",
+     "h4",
+     "Nd7"
+    ]
+   },
+   {
+    "name": "2. Tartakower: 6.Bc4",
+    "moves": [
+     [
+      "e4",
+      "Takes the centre."
+     ],
+     [
+      "c6",
+      "The Caro-Kann: prepares ...d5 while keeping the c8 bishop free."
+     ],
+     [
+      "d4",
+      "White builds the ideal pawn pair."
+     ],
+     [
+      "d5",
+      "Challenges e4 at once."
+     ],
+     [
+      "Nc3",
+      "Defends e4."
+     ],
+     "dxe4",
+     "Nxe4",
+     "Nf6",
+     "Nxf6+",
+     "exf6",
+     "Bc4",
+     "Bd6",
+     "Qe2+",
+     [
+      "Be7",
+      "Calmly blocks: an endgame here would favour White."
+     ],
+     "Nf3",
+     "O-O",
+     "O-O",
+     "Bd6"
+    ]
+   },
+   {
+    "name": "3. Bronstein-Larsen: 5...gxf6",
+    "moves": [
+     [
+      "e4",
+      "Takes the centre."
+     ],
+     [
+      "c6",
+      "The Caro-Kann: prepares ...d5 while keeping the c8 bishop free."
+     ],
+     [
+      "d4",
+      "White builds the ideal pawn pair."
+     ],
+     [
+      "d5",
+      "Challenges e4 at once."
+     ],
+     [
+      "Nc3",
+      "Defends e4."
+     ],
+     "dxe4",
+     "Nxe4",
+     "Nf6",
+     "Nxf6+",
+     [
+      "gxf6",
+      "Keeps a central majority and opens the g-file."
+     ],
+     "c3",
+     "Bf5",
+     "Nf3",
+     "e6",
+     "g3",
+     "Qc7",
+     "Bg2",
+     "Nd7"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "caro-kann-advance",
+  "title": "Caro-Kann: Advance Variation",
+  "level": "intermediate",
+  "category": "Caro-Kann Defence",
+  "summary": "3.e5 gains space. Black develops the bishop, then attacks the chain.",
+  "ideas": [
+   "Attack a pawn chain at its base: ...c5 hits d4.",
+   "The bishop goes to f5 first, only then ...e6.",
+   "The d7 and e7 knights support ...c5 and head to f5.",
+   "Position to remember: White pawns d4 and e5 against d5 and e6."
+  ],
+  "plans": {
+   "white": [
+    "Keep d4 supported and use your space to attack the kingside.",
+    "4.Nc3 with g4 is sharp; 4.Nf3 is positional."
+   ],
+   "black": [
+    "Play ...c5 as soon as it is safe.",
+    "Post a knight on f5."
+   ]
+  },
+  "mistakes": [
+   "Playing ...e6 before the bishop is out.",
+   "Against g4, forgetting that the bishop needs h5 or h7 squares."
+  ],
+  "tactics": [
+   "Pawn storm with g4 and h4",
+   "...Qb6 hitting b2 and d4",
+   "Knight jumps to f5"
+  ],
+  "lines": [
+   {
+    "name": "1. Short System: 4.Nf3",
+    "moves": [
+     [
+      "e4",
+      "Takes the centre."
+     ],
+     [
+      "c6",
+      "The Caro-Kann: prepares ...d5 while keeping the c8 bishop free."
+     ],
+     [
+      "d4",
+      "White builds the ideal pawn pair."
+     ],
+     [
+      "d5",
+      "Challenges e4 at once."
+     ],
+     [
+      "e5",
+      "Takes space."
+     ],
+     [
+      "Bf5",
+      "The bishop gets out first."
+     ],
+     "Nf3",
+     "e6",
+     "Be2",
+     [
+      "c5",
+      "Strikes at the base of the chain."
+     ],
+     "Be3",
+     "cxd4",
+     "Nxd4",
+     "Ne7",
+     "O-O",
+     "Nbc6"
+    ]
+   },
+   {
+    "name": "2. Short System: 5...Nd7",
+    "moves": [
+     [
+      "e4",
+      "Takes the centre."
+     ],
+     [
+      "c6",
+      "The Caro-Kann: prepares ...d5 while keeping the c8 bishop free."
+     ],
+     [
+      "d4",
+      "White builds the ideal pawn pair."
+     ],
+     [
+      "d5",
+      "Challenges e4 at once."
+     ],
+     "e5",
+     "Bf5",
+     "Nf3",
+     "e6",
+     "Be2",
+     "Nd7",
+     "O-O",
+     "Ne7",
+     "Nbd2",
+     "h6",
+     "Nb3",
+     "Qc7"
+    ]
+   },
+   {
+    "name": "3. Bayonet: 4.Nc3 and g4",
+    "moves": [
+     [
+      "e4",
+      "Takes the centre."
+     ],
+     [
+      "c6",
+      "The Caro-Kann: prepares ...d5 while keeping the c8 bishop free."
+     ],
+     [
+      "d4",
+      "White builds the ideal pawn pair."
+     ],
+     [
+      "d5",
+      "Challenges e4 at once."
+     ],
+     "e5",
+     "Bf5",
+     "Nc3",
+     "e6",
+     [
+      "g4",
+      "Sharp: White chases the bishop."
+     ],
+     "Bg6",
+     "Nge2",
+     [
+      "c5",
+      "Answer a flank attack in the centre."
+     ],
+     "h4",
+     "h5",
+     "Nf4",
+     "Bh7",
+     "Nxh5",
+     "Nc6"
+    ]
+   },
+   {
+    "name": "4. Tal: 4.h4",
+    "moves": [
+     [
+      "e4",
+      "Takes the centre."
+     ],
+     [
+      "c6",
+      "The Caro-Kann: prepares ...d5 while keeping the c8 bishop free."
+     ],
+     [
+      "d4",
+      "White builds the ideal pawn pair."
+     ],
+     [
+      "d5",
+      "Challenges e4 at once."
+     ],
+     "e5",
+     "Bf5",
+     "h4",
+     [
+      "h5",
+      "Stops White's pawn storm."
+     ],
+     "c4",
+     "e6",
+     "Nc3",
+     "Ne7",
+     "cxd5",
+     "Nxd5"
+    ]
+   },
+   {
+    "name": "5. 3...c5: the other break",
+    "moves": [
+     [
+      "e4",
+      "Takes the centre."
+     ],
+     [
+      "c6",
+      "The Caro-Kann: prepares ...d5 while keeping the c8 bishop free."
+     ],
+     [
+      "d4",
+      "White builds the ideal pawn pair."
+     ],
+     [
+      "d5",
+      "Challenges e4 at once."
+     ],
+     "e5",
+     [
+      "c5",
+      "An immediate strike."
+     ],
+     "dxc5",
+     "e6",
+     "Be3",
+     "Nd7",
+     "Nf3",
+     "Bxc5",
+     "Bxc5",
+     "Nxc5"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "caro-kann-exchange",
+  "title": "Caro-Kann: Exchange and Panov",
+  "level": "intermediate",
+  "category": "Caro-Kann Defence",
+  "summary": "3.exd5 cxd5: quiet Exchange with Bd3, or the open Panov with c4.",
+  "ideas": [
+   "The Exchange gives a Carlsbad structure: Black attacks on the queenside with ...b5-b4.",
+   "The Panov often leaves White with an isolated d-pawn: activity against a long-term weakness.",
+   "Against an isolated pawn, blockade the square in front of it (d5) and trade pieces.",
+   "White's break with the isolated pawn is d4-d5."
+  ],
+  "plans": {
+   "white": [
+    "Exchange: play Bf4, c3 and put a knight on e5.",
+    "Panov: attack the kingside before pieces come off."
+   ],
+   "black": [
+    "Exchange: develop ...Nc6, ...Bg4, then a minority attack.",
+    "Panov: control d5, then trade."
+   ]
+  },
+  "mistakes": [
+   "As Black in the Exchange, shutting the c8 bishop in with an early ...e6.",
+   "As Black in the Panov, giving up control of d5."
+  ],
+  "tactics": [
+   "Qb3 hitting b7 and d5",
+   "The d4-d5 breakthrough",
+   "The h7 battery Bd3 and Qc2"
+  ],
+  "lines": [
+   {
+    "name": "1. Exchange Variation",
+    "moves": [
+     [
+      "e4",
+      "Takes the centre."
+     ],
+     [
+      "c6",
+      "The Caro-Kann: prepares ...d5 while keeping the c8 bishop free."
+     ],
+     [
+      "d4",
+      "White builds the ideal pawn pair."
+     ],
+     [
+      "d5",
+      "Challenges e4 at once."
+     ],
+     "exd5",
+     "cxd5",
+     "Bd3",
+     "Nc6",
+     "c3",
+     "Nf6",
+     "Bf4",
+     [
+      "Bg4",
+      "Gets the bishop out before ...e6."
+     ],
+     "Qb3",
+     "Qd7",
+     "Nd2",
+     "e6",
+     "Ngf3",
+     "Bxf3",
+     "Nxf3",
+     "Bd6",
+     "Bxd6",
+     "Qxd6",
+     "O-O",
+     "O-O"
+    ]
+   },
+   {
+    "name": "2. Panov: 5...e6 and Be7",
+    "moves": [
+     [
+      "e4",
+      "Takes the centre."
+     ],
+     [
+      "c6",
+      "The Caro-Kann: prepares ...d5 while keeping the c8 bishop free."
+     ],
+     [
+      "d4",
+      "White builds the ideal pawn pair."
+     ],
+     [
+      "d5",
+      "Challenges e4 at once."
+     ],
+     "exd5",
+     "cxd5",
+     [
+      "c4",
+      "The Panov-Botvinnik Attack."
+     ],
+     "Nf6",
+     "Nc3",
+     "e6",
+     "Nf3",
+     "Be7",
+     "cxd5",
+     [
+      "Nxd5",
+      "The knight takes, leaving White with an isolated pawn."
+     ],
+     "Bd3",
+     "Nc6",
+     "O-O",
+     "O-O",
+     "Re1",
+     "Bf6"
+    ]
+   },
+   {
+    "name": "3. Panov: 6...Bb4",
+    "moves": [
+     [
+      "e4",
+      "Takes the centre."
+     ],
+     [
+      "c6",
+      "The Caro-Kann: prepares ...d5 while keeping the c8 bishop free."
+     ],
+     [
+      "d4",
+      "White builds the ideal pawn pair."
+     ],
+     [
+      "d5",
+      "Challenges e4 at once."
+     ],
+     "exd5",
+     "cxd5",
+     "c4",
+     "Nf6",
+     "Nc3",
+     "e6",
+     "Nf3",
+     "Bb4",
+     "cxd5",
+     "Nxd5",
+     "Bd2",
+     "Nc6",
+     "Bd3",
+     "Be7",
+     "O-O",
+     "O-O"
+    ]
+   },
+   {
+    "name": "4. Panov: 5...g6",
+    "moves": [
+     [
+      "e4",
+      "Takes the centre."
+     ],
+     [
+      "c6",
+      "The Caro-Kann: prepares ...d5 while keeping the c8 bishop free."
+     ],
+     [
+      "d4",
+      "White builds the ideal pawn pair."
+     ],
+     [
+      "d5",
+      "Challenges e4 at once."
+     ],
+     "exd5",
+     "cxd5",
+     "c4",
+     "Nf6",
+     "Nc3",
+     "g6",
+     [
+      "Qb3",
+      "Pressures d5."
+     ],
+     "Bg7",
+     "cxd5",
+     "O-O",
+     "Be2",
+     "Nbd7",
+     "Bf3",
+     "Nb6"
+    ]
+   },
+   {
+    "name": "5. Panov: 5...Nc6",
+    "moves": [
+     [
+      "e4",
+      "Takes the centre."
+     ],
+     [
+      "c6",
+      "The Caro-Kann: prepares ...d5 while keeping the c8 bishop free."
+     ],
+     [
+      "d4",
+      "White builds the ideal pawn pair."
+     ],
+     [
+      "d5",
+      "Challenges e4 at once."
+     ],
+     "exd5",
+     "cxd5",
+     "c4",
+     "Nf6",
+     "Nc3",
+     "Nc6",
+     "Nf3",
+     "Bg4",
+     "cxd5",
+     "Nxd5",
+     "Qb3",
+     "Bxf3",
+     "gxf3",
+     "e6",
+     "Qxb7",
+     "Nxd4",
+     "Bb5+",
+     "Nxb5",
+     "Qc6+",
+     "Ke7",
+     [
+      "Qxb5",
+      "Know this forcing line: it leads to an endgame after ...Qd7."
+     ],
+     "Qd7",
+     "Nxd5+",
+     "Qxd5"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "caro-kann-two-knights",
+  "title": "Caro-Kann: Two Knights and Fantasy",
+  "level": "intermediate",
+  "category": "Caro-Kann Defence",
+  "summary": "Two popular ways to avoid the main lines: 2.Nc3 with 3.Nf3, and 3.f3.",
+  "ideas": [
+   "Against the Two Knights, 3...Bg4 is reliable: trade on f3 and build a solid centre.",
+   "The natural 4...Bf5 is risky there because of Ne5.",
+   "The Fantasy (3.f3) keeps a big centre; Black hits it with ...e5 or ...e6 and pins.",
+   "When White weakens the king, open the centre."
+  ],
+  "plans": {
+   "white": [
+    "Two Knights: use the bishop pair after ...Bxf3.",
+    "Fantasy: castle early and use the f-file."
+   ],
+   "black": [
+    "Two Knights: ...e6, ...Nf6 and a solid wall.",
+    "Fantasy: punish f3 with ...dxe4 and ...e5 or with ...e6 and ...Bb4."
+   ]
+  },
+  "mistakes": [
+   "Copying the Classical with ...Bf5 against the Two Knights.",
+   "In the Fantasy, grabbing d4 with the queen without calculating."
+  ],
+  "tactics": [
+   "Qh5 and Qb3 double threats",
+   "Pins on the c3 knight",
+   "The a7-g1 diagonal"
+  ],
+  "lines": [
+   {
+    "name": "1. Two Knights: 3...Bg4",
+    "moves": [
+     [
+      "e4",
+      "Takes the centre."
+     ],
+     [
+      "c6",
+      "The Caro-Kann: prepares ...d5 while keeping the c8 bishop free."
+     ],
+     "Nc3",
+     "d5",
+     "Nf3",
+     [
+      "Bg4",
+      "Pins before White can use Ne5."
+     ],
+     "h3",
+     "Bxf3",
+     "Qxf3",
+     "Nf6",
+     "d3",
+     "e6",
+     "Bd2",
+     "Nbd7",
+     "g4",
+     "g6"
+    ]
+   },
+   {
+    "name": "2. Two Knights trap: 4...Bf5",
+    "moves": [
+     [
+      "e4",
+      "Takes the centre."
+     ],
+     [
+      "c6",
+      "The Caro-Kann: prepares ...d5 while keeping the c8 bishop free."
+     ],
+     "Nc3",
+     "d5",
+     "Nf3",
+     "dxe4",
+     "Nxe4",
+     [
+      "Bf5",
+      "Natural but inaccurate here."
+     ],
+     "Ng3",
+     "Bg6",
+     "h4",
+     "h6",
+     [
+      "Ne5",
+      "The point: White has not played d4."
+     ],
+     [
+      "Bh7",
+      "...Qd6 was the lesser evil."
+     ],
+     "Qh5",
+     "g6",
+     "Qf3",
+     "Nf6",
+     [
+      "Qb3",
+      "Double attack on f7 and b7."
+     ]
+    ]
+   },
+   {
+    "name": "3. Two Knights: 4...Nf6",
+    "moves": [
+     [
+      "e4",
+      "Takes the centre."
+     ],
+     [
+      "c6",
+      "The Caro-Kann: prepares ...d5 while keeping the c8 bishop free."
+     ],
+     "Nc3",
+     "d5",
+     "Nf3",
+     "dxe4",
+     "Nxe4",
+     "Nf6",
+     "Nxf6+",
+     "exf6",
+     "Bc4",
+     "Bd6",
+     "O-O",
+     "O-O",
+     "d4",
+     "Bg4"
+    ]
+   },
+   {
+    "name": "4. Fantasy: 3...dxe4",
+    "moves": [
+     [
+      "e4",
+      "Takes the centre."
+     ],
+     [
+      "c6",
+      "The Caro-Kann: prepares ...d5 while keeping the c8 bishop free."
+     ],
+     [
+      "d4",
+      "White builds the ideal pawn pair."
+     ],
+     [
+      "d5",
+      "Challenges e4 at once."
+     ],
+     [
+      "f3",
+      "The Fantasy: White keeps the big centre."
+     ],
+     "dxe4",
+     "fxe4",
+     [
+      "e5",
+      "Uses the weakened dark squares."
+     ],
+     "Nf3",
+     "Bg4",
+     "Bc4",
+     "Nd7",
+     "O-O",
+     "Ngf6",
+     "c3",
+     "Bd6"
+    ]
+   },
+   {
+    "name": "5. Fantasy: 3...e6",
+    "moves": [
+     [
+      "e4",
+      "Takes the centre."
+     ],
+     [
+      "c6",
+      "The Caro-Kann: prepares ...d5 while keeping the c8 bishop free."
+     ],
+     [
+      "d4",
+      "White builds the ideal pawn pair."
+     ],
+     [
+      "d5",
+      "Challenges e4 at once."
+     ],
+     "f3",
+     "e6",
+     "Nc3",
+     "Bb4",
+     "Bf4",
+     "Ne7",
+     "Qd3",
+     "b6"
+    ]
+   },
+   {
+    "name": "6. Fantasy: 3...g6",
+    "moves": [
+     [
+      "e4",
+      "Takes the centre."
+     ],
+     [
+      "c6",
+      "The Caro-Kann: prepares ...d5 while keeping the c8 bishop free."
+     ],
+     [
+      "d4",
+      "White builds the ideal pawn pair."
+     ],
+     [
+      "d5",
+      "Challenges e4 at once."
+     ],
+     "f3",
+     "g6",
+     "Nc3",
+     "Bg7",
+     "Be3",
+     [
+      "Qb6",
+      "Hits b2 and d4."
+     ],
+     "Qd2",
+     [
+      "Qxb2",
+      "The pawn can be taken, with care."
+     ],
+     "Rb1",
+     "Qa3"
+    ]
+   }
+  ]
+ }
+]

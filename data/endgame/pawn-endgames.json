@@ -1,0 +1,24 @@
+[
+{"id":"square-rule","title":"Rule of the Square","level":"beginner","category":"Basic Endgames","summary":"Can the king catch the passed pawn?",
+"intro":"Draw a square from the pawn to its promotion rank. If the defending king can step inside it, the pawn is caught.",
+"ideas":["A pawn on its starting rank can jump two squares, shrinking the square."],
+"exercises":[{"fen":"8/8/8/8/5k2/8/P7/7K w - - 0 1","prompt":"White to move and win.","solution":["a4"],"hint":"One step leaves the king inside the square.","why":"After a4 the black king is outside the square. After a3 it would catch the pawn."}],
+"review":[{"q":"What does stepping into the square mean?","options":["The king can catch the pawn","The pawn promotes","It is stalemate"],"answer":0,"why":"The king arrives in time."}]},
+{"id":"opposition","title":"Opposition and Key Squares","level":"beginner","category":"Basic Endgames","summary":"The king leads; the pawn follows.",
+"intro":"Kings face each other with one square between them. Whoever does not have to move holds the opposition and can force the other king aside.",
+"ideas":["Put your king in front of your pawn.","The defender holds by taking the opposition at the right moment."],
+"exercises":[
+{"fen":"8/4k3/8/8/4K3/8/4P3/8 w - - 0 1","prompt":"White to move and win.","solution":["Ke5"],"hint":"Advance the king, not the pawn.","why":"Ke5 takes the opposition with the king ahead of the pawn."},
+{"fen":"8/4k3/8/4P3/4K3/8/8/8 b - - 0 1","prompt":"Black to move and draw.","solution":["Ke6"],"hint":"Blockade and stay close.","why":"On e6 the king blockades and is ready to meet every white king move with the opposition."}],
+"review":[{"q":"Where should the attacking king be?","options":["In front of the pawn","Behind the pawn","In the corner"],"answer":0,"why":"It clears the path."}]},
+{"id":"promotion-care","title":"Promotion without Stalemate","level":"intermediate","category":"Basic Endgames","summary":"A queen is not always the right choice.",
+"intro":"Before promoting, check that your opponent will still have a legal move.",
+"ideas":["Underpromotion to a rook or knight can be the only win."],
+"exercises":[{"fen":"8/k1P5/2K5/8/8/8/8/8 w - - 0 1","prompt":"White to move and win.","solution":["c8=R"],"hint":"Count the black king's squares after c8=Q.","why":"A queen would stalemate. The rook leaves a6 free, and mate follows."}],
+"review":[{"q":"What is stalemate?","options":["No legal move and not in check","Check with no escape","Three repetitions"],"answer":0,"why":"It is a draw."}]},
+{"id":"wrong-bishop","title":"The Wrong Rook Pawn","level":"intermediate","category":"Minor Piece Endgames","summary":"A bishop that cannot control the corner.",
+"intro":"With a rook pawn and a bishop of the wrong colour, the defender draws by reaching the promotion corner.",
+"ideas":["h8 is a dark square, so a light-squared bishop can never chase the king from it."],
+"exercises":[{"fen":"8/5k2/8/7P/8/3B4/6K1/8 b - - 0 1","prompt":"Black to move and draw.","solution":["Kg7"],"accept":[["Kg8"],["Kf6"]],"hint":"Head for h8.","why":"Once the king controls the corner White cannot force it out."}],
+"review":[{"q":"Which bishop is wrong for an h-pawn (White)?","options":["The light-squared one","The dark-squared one","Either"],"answer":0,"why":"It cannot control h8."}]}
+]

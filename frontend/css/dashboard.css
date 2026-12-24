@@ -1,0 +1,10 @@
+.stats { display: grid; gap: var(--gap); grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); margin-bottom: var(--gap); }
+.stat strong { display: block; font: 600 1.8rem var(--serif); }
+.two { display: grid; gap: var(--gap); grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); margin-bottom: var(--gap); }
+.chart { display: flex; align-items: flex-end; gap: 4px; height: 120px; }
+.chart div { flex: 1; background: var(--accent); border-radius: 3px 3px 0 0; min-height: 2px; }
+.chart-labels { display: flex; justify-content: space-between; font-size: .75rem; color: var(--muted); }
+.meter { margin-bottom: 12px; }
+.meter .row { justify-content: space-between; }
+.badge { opacity: .55; }
+.badge.earned { opacity: 1; border-color: var(--accent); }

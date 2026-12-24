@@ -1,0 +1,582 @@
+[
+ {
+  "id": "sicilian-defense",
+  "title": "Sicilian Defense",
+  "level": "intermediate",
+  "category": "Semi-Open Games",
+  "summary": "Black fights for d4 from the flank and plays to win.",
+  "ideas": [
+   "...c5 controls d4 without mirroring White.",
+   "Black trades the c-pawn for White's d-pawn and keeps a central majority.",
+   "The half-open c-file is Black's highway."
+  ],
+  "plans": {
+   "white": [
+    "Develop fast and attack on the kingside."
+   ],
+   "black": [
+    "Queenside play on the c-file with ...a6 and ...b5.",
+    "Break with ...d5 or ...e5 when ready."
+   ]
+  },
+  "mistakes": [
+   "Black neglecting development to push queenside pawns.",
+   "White playing slowly and letting Black's pawn majority roll."
+  ],
+  "tactics": [
+   "The ...Rxc3 exchange sacrifice",
+   "The Nd5 knight sacrifice"
+  ],
+  "lines": [
+   {
+    "name": "Najdorf",
+    "moves": [
+     [
+      "e4",
+      ""
+     ],
+     [
+      "c5",
+      "The Sicilian: an asymmetrical fight for d4."
+     ],
+     [
+      "Nf3",
+      "Prepares d4."
+     ],
+     [
+      "d6",
+      "Controls e5 and frees the c8 bishop."
+     ],
+     [
+      "d4",
+      "Opens the centre."
+     ],
+     [
+      "cxd4",
+      "A flank pawn for a centre pawn."
+     ],
+     [
+      "Nxd4",
+      ""
+     ],
+     [
+      "Nf6",
+      "Forces White to defend e4."
+     ],
+     [
+      "Nc3",
+      ""
+     ],
+     [
+      "a6",
+      "The Najdorf: stops pieces landing on b5 and prepares ...b5."
+     ],
+     [
+      "Be3",
+      "The English Attack set-up."
+     ],
+     [
+      "e5",
+      "Gains space and kicks the knight."
+     ],
+     [
+      "Nb3",
+      ""
+     ],
+     [
+      "Be6",
+      "Fights for the d5 square."
+     ]
+    ]
+   },
+   {
+    "name": "Dragon",
+    "moves": [
+     "e4",
+     "c5",
+     "Nf3",
+     "d6",
+     "d4",
+     "cxd4",
+     "Nxd4",
+     "Nf6",
+     "Nc3",
+     [
+      "g6",
+      "The Dragon: the bishop will rake the long diagonal."
+     ],
+     [
+      "Be3",
+      ""
+     ],
+     [
+      "Bg7",
+      ""
+     ],
+     [
+      "f3",
+      "Secures e4 and prepares Qd2 and long castling."
+     ],
+     [
+      "O-O",
+      ""
+     ],
+     [
+      "Qd2",
+      ""
+     ],
+     [
+      "Nc6",
+      "Opposite-side castling leads to a pawn-storm race."
+     ]
+    ]
+   },
+   {
+    "name": "Alapin 2.c3",
+    "moves": [
+     "e4",
+     "c5",
+     [
+      "c3",
+      "White plans d4 with a pawn recapture."
+     ],
+     [
+      "d5",
+      "The most direct reply, since c3 is not available to the white knight."
+     ],
+     [
+      "exd5",
+      ""
+     ],
+     [
+      "Qxd5",
+      "Safe here, as there is no Nc3 to attack the queen."
+     ],
+     [
+      "d4",
+      ""
+     ],
+     [
+      "Nf6",
+      ""
+     ],
+     [
+      "Nf3",
+      ""
+     ],
+     [
+      "Bg4",
+      "Active development before ...e6."
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "french-defense",
+  "title": "French Defense",
+  "level": "intermediate",
+  "category": "Semi-Open Games",
+  "summary": "A sturdy pawn chain and counterplay against d4.",
+  "ideas": [
+   "...e6 and ...d5 challenge e4 at once.",
+   "Attack the base of White's chain with ...c5.",
+   "The c8 bishop is Black's problem piece."
+  ],
+  "plans": {
+   "white": [
+    "Use the e5 space wedge for a kingside attack."
+   ],
+   "black": [
+    "...c5, ...Nc6, ...Qb6 against d4.",
+    "Later ...f6 to break the front of the chain."
+   ]
+  },
+  "mistakes": [
+   "Black never playing ...c5 and being squeezed.",
+   "Forgetting the c8 bishop needs a role."
+  ],
+  "tactics": [
+   "Pressure on d4",
+   "The Greek gift Bxh7+"
+  ],
+  "lines": [
+   {
+    "name": "Advance Variation",
+    "moves": [
+     [
+      "e4",
+      ""
+     ],
+     [
+      "e6",
+      "Prepares ...d5 with support."
+     ],
+     [
+      "d4",
+      ""
+     ],
+     [
+      "d5",
+      "Challenges e4."
+     ],
+     [
+      "e5",
+      "White gains space and closes the centre."
+     ],
+     [
+      "c5",
+      "Strikes at the base of the chain."
+     ],
+     [
+      "c3",
+      "Holds d4."
+     ],
+     [
+      "Nc6",
+      "Adds pressure to d4."
+     ],
+     [
+      "Nf3",
+      ""
+     ],
+     [
+      "Qb6",
+      "A third attacker on d4 that also eyes b2."
+     ],
+     [
+      "a3",
+      "Prepares b4."
+     ],
+     [
+      "c4",
+      "Fixes the queenside."
+     ]
+    ]
+   },
+   {
+    "name": "Winawer",
+    "moves": [
+     "e4",
+     "e6",
+     "d4",
+     "d5",
+     [
+      "Nc3",
+      "Defends e4 with a piece."
+     ],
+     [
+      "Bb4",
+      "The Winawer: pins the defender."
+     ],
+     [
+      "e5",
+      ""
+     ],
+     [
+      "c5",
+      ""
+     ],
+     [
+      "a3",
+      "Forces the bishop to decide."
+     ],
+     [
+      "Bxc3+",
+      ""
+     ],
+     [
+      "bxc3",
+      "White has the bishop pair; Black has targets on c3 and c2."
+     ],
+     [
+      "Ne7",
+      ""
+     ],
+     [
+      "Qg4",
+      "Targets g7, which lost its dark-squared defender."
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "scandinavian-defense",
+  "title": "Scandinavian Defense",
+  "level": "beginner",
+  "category": "Semi-Open Games",
+  "summary": "An immediate challenge to e4 with an easy-to-learn structure.",
+  "ideas": [
+   "...d5 removes e4 on move one.",
+   "The queen comes out early and must find a safe square.",
+   "Black's structure resembles the Caro-Kann."
+  ],
+  "plans": {
+   "white": [
+    "Gain time on the queen and use the d4 space."
+   ],
+   "black": [
+    "...c6, ...Bf5, ...e6 and solid development."
+   ]
+  },
+  "mistakes": [
+   "Leaving the queen where Bd2 creates a discovered attack.",
+   "Black making repeated queen moves without developing."
+  ],
+  "tactics": [
+   "Discovered attack on the a5 queen",
+   "Long-diagonal pressure on b7"
+  ],
+  "lines": [
+   {
+    "name": "Main line 3...Qa5",
+    "moves": [
+     [
+      "e4",
+      ""
+     ],
+     [
+      "d5",
+      "Challenges e4 immediately."
+     ],
+     [
+      "exd5",
+      ""
+     ],
+     [
+      "Qxd5",
+      "Regains the pawn."
+     ],
+     [
+      "Nc3",
+      "Develops with tempo."
+     ],
+     [
+      "Qa5",
+      "The safest active square."
+     ],
+     [
+      "d4",
+      ""
+     ],
+     [
+      "Nf6",
+      ""
+     ],
+     [
+      "Nf3",
+      ""
+     ],
+     [
+      "c6",
+      "Gives the queen a retreat to c7."
+     ],
+     [
+      "Bc4",
+      ""
+     ],
+     [
+      "Bf5",
+      "Develops before ...e6."
+     ],
+     [
+      "Bd2",
+      "Threatens a discovery against the queen."
+     ],
+     [
+      "e6",
+      ""
+     ]
+    ]
+   },
+   {
+    "name": "Modern 2...Nf6",
+    "moves": [
+     "e4",
+     "d5",
+     "exd5",
+     [
+      "Nf6",
+      "Delays the recapture to avoid losing time with the queen."
+     ],
+     [
+      "d4",
+      ""
+     ],
+     [
+      "Nxd5",
+      ""
+     ],
+     [
+      "Nf3",
+      ""
+     ],
+     [
+      "g6",
+      ""
+     ],
+     [
+      "Be2",
+      ""
+     ],
+     [
+      "Bg7",
+      ""
+     ],
+     [
+      "O-O",
+      ""
+     ],
+     [
+      "O-O",
+      ""
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "alekhine-defense",
+  "title": "Alekhine Defense",
+  "level": "advanced",
+  "category": "Semi-Open Games",
+  "summary": "Lure White's pawns forward, then attack them.",
+  "history": "Introduced to master play by Alexander Alekhine in 1921.",
+  "ideas": [
+   "...Nf6 invites e5.",
+   "A large centre can become a target.",
+   "Black undermines it with ...d6 and pieces."
+  ],
+  "plans": {
+   "white": [
+    "Keep the space without overextending."
+   ],
+   "black": [
+    "Hit the centre with ...d6, ...Nc6, ...Bg4."
+   ]
+  },
+  "mistakes": [
+   "White pushing every centre pawn without development.",
+   "Black's knight running out of squares."
+  ],
+  "tactics": [
+   "Knight traps",
+   "Pressure on d4"
+  ],
+  "lines": [
+   {
+    "name": "Modern Variation",
+    "moves": [
+     [
+      "e4",
+      ""
+     ],
+     [
+      "Nf6",
+      "Attacks e4 and provokes."
+     ],
+     [
+      "e5",
+      "Accepts the space."
+     ],
+     [
+      "Nd5",
+      "The knight stays central."
+     ],
+     [
+      "d4",
+      ""
+     ],
+     [
+      "d6",
+      "Begins to undermine the centre."
+     ],
+     [
+      "Nf3",
+      "The calm Modern Variation."
+     ],
+     [
+      "Bg4",
+      "Pins a defender of d4."
+     ],
+     [
+      "Be2",
+      ""
+     ],
+     [
+      "e6",
+      ""
+     ],
+     [
+      "O-O",
+      ""
+     ],
+     [
+      "Be7",
+      ""
+     ],
+     [
+      "c4",
+      ""
+     ],
+     [
+      "Nb6",
+      ""
+     ]
+    ]
+   },
+   {
+    "name": "Four Pawns Attack",
+    "moves": [
+     "e4",
+     "Nf6",
+     "e5",
+     "Nd5",
+     "d4",
+     "d6",
+     [
+      "c4",
+      ""
+     ],
+     [
+      "Nb6",
+      ""
+     ],
+     [
+      "f4",
+      "The most ambitious try: four central pawns."
+     ],
+     [
+      "dxe5",
+      ""
+     ],
+     [
+      "fxe5",
+      ""
+     ],
+     [
+      "Nc6",
+      ""
+     ],
+     [
+      "Be3",
+      ""
+     ],
+     [
+      "Bf5",
+      ""
+     ],
+     [
+      "Nc3",
+      ""
+     ],
+     [
+      "e6",
+      "The big centre now needs constant care."
+     ]
+    ]
+   }
+  ]
+ }
+]

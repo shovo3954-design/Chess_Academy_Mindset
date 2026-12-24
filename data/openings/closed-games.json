@@ -1,0 +1,49 @@
+[
+{"id":"queens-gambit","title":"Queen's Gambit","level":"beginner","category":"Closed Games","summary":"Offer the c-pawn to pull Black's d-pawn out of the centre.",
+"ideas":["c4 attacks d5; the pawn can almost always be regained.","Central control gives White lasting pressure.","Black must solve the c8 bishop."],
+"plans":{"white":["Minority attack with b4-b5 in the Exchange structure.","The e4 break."],"black":["Free the game with ...c5 or ...e5."]},
+"mistakes":["Black trying to keep the c4 pawn with ...b5 and losing material.","White blocking the c-pawn with Nc3 before c4."],
+"tactics":["The Elephant Trap","a4 breaking up ...b5"],
+"lines":[
+{"name":"Declined: Orthodox","moves":[["d4",""],["d5",""],["c4","The Queen's Gambit."],["e6","Declines and keeps a strong point on d5."],["Nc3",""],["Nf6",""],["Bg5","Pins the knight that defends d5."],["Be7","Breaks the pin."],["e3",""],["O-O",""],["Nf3",""],["Nbd7",""],["Rc1","Prepares for an open c-file."],["c6",""]]},
+{"name":"Accepted","moves":["d4","d5","c4",["dxc4","Accepted: Black gives up the centre for free piece play."],["Nf3",""],["Nf6",""],["e3","Regains the pawn."],["e6",""],["Bxc4",""],["c5","The key counter in the centre."],["O-O",""],["a6","Prepares ...b5."]]}
+]},
+{"id":"slav-defense","title":"Slav Defense","level":"intermediate","category":"Closed Games","summary":"Support d5 with the c-pawn and keep the bishop free.",
+"ideas":["...c6 holds d5 and leaves the c8 bishop open.","...dxc4 can be played to develop the bishop actively.","The structure is very resilient."],
+"plans":{"white":["Regain c4 and push e4."],"black":["...Bf5, ...e6, ...Bb4 and the ...e5 or ...c5 break."]},
+"mistakes":["Playing ...Bf5 too early when Qb3 hits b7.","White forgetting to play a4 to stop ...b5."],
+"tactics":["Pins on c3","The fight for e4"],
+"lines":[
+{"name":"Main line","moves":[["d4",""],["d5",""],["c4",""],["c6","The Slav."],["Nf3",""],["Nf6",""],["Nc3",""],["dxc4","Takes now that ...b5 can be threatened."],["a4","Stops ...b5."],["Bf5","The bishop comes out freely."],["e3",""],["e6",""],["Bxc4",""],["Bb4","Fights for e4."],["O-O",""],["O-O",""]]},
+{"name":"Exchange Variation","moves":["d4","d5","c4","c6",["cxd5","A symmetrical, safe structure."],["cxd5",""],["Nc3",""],["Nf6",""],["Nf3",""],["Nc6",""],["Bf4",""],["Bf5",""],["e3",""],["e6",""]]}
+]},
+{"id":"kings-indian-defense","title":"King's Indian Defense","level":"intermediate","category":"Closed Games","summary":"Concede the centre, fianchetto, then counter-attack.",
+"ideas":["Black lets White occupy the centre to attack it later.","...e5 or ...c5 is the critical break.","In closed centres each side attacks on its own wing."],
+"plans":{"white":["Queenside expansion with b4 and c5."],"black":["...f5-f4 and a kingside pawn storm."]},
+"mistakes":["Black delaying a central break and being smothered.","White ignoring the kingside storm."],
+"tactics":["Long diagonal discoveries","Kingside sacrifices on h3 and g2"],
+"lines":[
+{"name":"Classical Mar del Plata","moves":[["d4",""],["Nf6",""],["c4",""],["g6","Prepares the fianchetto."],["Nc3",""],["Bg7",""],["e4","White takes the whole centre."],["d6","Stops e5."],["Nf3",""],["O-O",""],["Be2",""],["e5","The counter-strike."],["O-O",""],["Nc6",""],["d5","Closes the centre."],["Ne7","Heads for the kingside, preparing ...f5."]]},
+{"name":"Saemisch","moves":["d4","Nf6","c4","g6","Nc3","Bg7","e4","d6",["f3","A solid wall that supports e4."],["O-O",""],["Be3",""],["c5","The flank break."],["d5",""],["e6","Opens lines against the centre."]]}
+]},
+{"id":"nimzo-indian","title":"Nimzo-Indian Defense","level":"advanced","category":"Closed Games","summary":"Pin the c3 knight to control e4.",
+"history":"Developed by Aron Nimzowitsch in the early 20th century.",
+"ideas":["...Bb4 stops an easy e4.","Black is ready to trade bishop for knight to damage White's pawns.","White gains the bishop pair."],
+"plans":{"white":["Use the bishop pair and push e4."],"black":["Blockade on light squares and target c4."]},
+"mistakes":["Opening the position for White's bishops after ...Bxc3.","White allowing ...Ne4 with no answer."],
+"tactics":["...Ne4 piling up on c3","Attacks on the doubled c-pawns"],
+"lines":[
+{"name":"Rubinstein 4.e3","moves":[["d4",""],["Nf6",""],["c4",""],["e6",""],["Nc3",""],["Bb4","The Nimzo-Indian pin."],["e3","Solid development."],["O-O",""],["Bd3",""],["d5",""],["Nf3",""],["c5","Full pressure on the centre."],["O-O",""],["Nc6",""]]},
+{"name":"Classical 4.Qc2","moves":["d4","Nf6","c4","e6","Nc3","Bb4",["Qc2","Avoids doubled pawns."],["O-O",""],["a3",""],["Bxc3+",""],["Qxc3",""],["b6","The bishop heads for b7 to control e4."],["Bg5",""],["Bb7",""]]}
+]},
+{"id":"grunfeld-defense","title":"Grünfeld Defense","level":"advanced","category":"Closed Games","summary":"Invite a huge centre and dismantle it.",
+"history":"Introduced by Ernst Grünfeld in the 1920s.",
+"ideas":["...d5 challenges c4 at once.","After exchanges White owns the centre; Black attacks it.","The g7 bishop and ...c5 are the main weapons."],
+"plans":{"white":["Support d4 and advance it into a passed pawn."],"black":["...c5, ...Nc6, ...Bg4 against d4."]},
+"mistakes":["Black playing passively and letting the centre advance."],
+"tactics":["Long-diagonal shots","Overloading d4"],
+"lines":[
+{"name":"Exchange Variation","moves":[["d4",""],["Nf6",""],["c4",""],["g6",""],["Nc3",""],["d5","The Grünfeld."],["cxd5",""],["Nxd5",""],["e4",""],["Nxc3",""],["bxc3","White has a broad pawn centre."],["Bg7",""],["Bc4",""],["c5","The essential blow."],["Ne2","Keeps the f-pawn free and avoids a ...Bg4 pin."],["Nc6",""],["Be3",""],["O-O",""]]},
+{"name":"Russian System","moves":["d4","Nf6","c4","g6","Nc3","d5",["Nf3",""],["Bg7",""],["Qb3","Extra pressure on d5."],["dxc4",""],["Qxc4",""],["O-O",""],["e4",""],["a6","Prepares ...b5 with tempo on the queen."]]}
+]}
+]
